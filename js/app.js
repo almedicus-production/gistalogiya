@@ -9,10 +9,15 @@
   'use strict';
 
   // Telegram Mini App Handshake & Auto-Expand
-  if (window.Telegram && window.Telegram.WebApp) {
+  // initData bo'sh bo'lsa, sahifa oddiy brauzerda ochilgan (Telegram skripti baribir yuklanadi)
+  const TG = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData) ? window.Telegram.WebApp : null;
+  const tgAtLeast = v => { try { return !!(TG && TG.isVersionAtLeast && TG.isVersionAtLeast(v)); } catch (e) { return false; } };
+  if (TG) {
     try {
-      window.Telegram.WebApp.ready();
-      window.Telegram.WebApp.expand();
+      TG.ready();
+      TG.expand();
+      // Ro'yxatni yuqoriga surganda mini app tasodifan yopilib qolmasin
+      if (tgAtLeast('7.7') && TG.disableVerticalSwipes) TG.disableVerticalSwipes();
     } catch (e) {
       console.warn('Telegram WebApp notice:', e);
     }
@@ -94,6 +99,7 @@
       brandTitle: "Gistologiya Imtihon Ekspert",
       brandSubtitle: "Tibbiyot OTMlari Og'zaki Imtihoniga To'liq Tayyorgarlik",
       tabQuestions: "Nazariy Savollar",
+      shortQuestions: "Savollar", shortCases: "Masalalar", shortPreparations: "Preparatlar", shortSchemes: "Sxemalar", shortSimulator: "Bilet",
       tabCases: "Vaziyatli Masalalar",
       tabPreparations: "Mikroskopik Preparatlar",
       tabSchemes: "Sxemalar",
@@ -101,6 +107,10 @@
       tabProfile: "Profil & Yutuqlar",
       tabFavorites: "Sevimlilar",
       searchPlaceholder: "Savol, masala, preparat yoki kalit so'zlarni qidiring...",
+      searchPrepPlaceholder: "A'zo yoki preparat nomi: buyrak, jigar, o'pka...",
+      prepQuickFind: "Tez topish",
+      prepAlsoMentioned: "Tavsifida uchraydiganlar",
+      prepNotFound: "Bunday preparat topilmadi. A'zo nomini boshqacha yozib ko'ring yoki tugmalardan birini tanlang.",
       hideAnswers: "Yodlash rejimi (Javoblarni yashirish)",
       staining: "Bo'yalishi",
       diagKey: "Diagnostik kalit",
@@ -151,6 +161,7 @@
       brandTitle: "Гистология Имтиҳон Эксперт",
       brandSubtitle: "Тиббиёт ОТМлари Оғзаки Имтиҳонига Тўлиқ Тайёргарлик",
       tabQuestions: "Назарий Саволлар",
+      shortQuestions: "Саволлар", shortCases: "Масалалар", shortPreparations: "Препаратлар", shortSchemes: "Схемалар", shortSimulator: "Билет",
       tabCases: "Вазиятли Масалалар",
       tabPreparations: "Микроскопик Препаратлар",
       tabSchemes: "Схемалар",
@@ -158,6 +169,10 @@
       tabProfile: "Профил ва Ютуқлар",
       tabFavorites: "Севимлилар",
       searchPlaceholder: "Савол, масала, препарат ёки калит сўзларни қидиринг...",
+      searchPrepPlaceholder: "Аъзо ёки препарат номи: буйрак, жигар, ўпка...",
+      prepQuickFind: "Тез топиш",
+      prepAlsoMentioned: "Тавсифида учрайдиганлар",
+      prepNotFound: "Бундай препарат топилмади. Аъзо номини бошқача ёзиб кўринг ёки тугмалардан бирини танланг.",
       hideAnswers: "Ёдлаш режими (Жавобларни яшириш)",
       staining: "Бўялиши",
       diagKey: "Диагностик калит",
@@ -208,6 +223,7 @@
       brandTitle: "Гистология Экзамен Эксперт",
       brandSubtitle: "Полная подготовка к устному экзамену медицинских вузов",
       tabQuestions: "Теоретические Вопросы",
+      shortQuestions: "Вопросы", shortCases: "Задачи", shortPreparations: "Препараты", shortSchemes: "Схемы", shortSimulator: "Билет",
       tabCases: "Ситуационные Задачи",
       tabPreparations: "Микропрепараты",
       tabSchemes: "Схемы",
@@ -215,6 +231,10 @@
       tabProfile: "Профиль и Достижения",
       tabFavorites: "Избранное",
       searchPlaceholder: "Поиск вопросов, задач, препаратов или ключевых слов...",
+      searchPrepPlaceholder: "Орган или препарат: почка, печень, легкое...",
+      prepQuickFind: "Быстрый поиск",
+      prepAlsoMentioned: "Упоминается в описании",
+      prepNotFound: "Препарат не найден. Попробуйте написать название органа иначе или выберите кнопку ниже.",
       hideAnswers: "Режим запоминания (Скрыть ответы)",
       staining: "Окраска",
       diagKey: "Диагностический ключ",
@@ -265,6 +285,7 @@
       brandTitle: "Histology Exam Expert",
       brandSubtitle: "Comprehensive Preparation Platform for Medical Oral Exams",
       tabQuestions: "Theory Questions",
+      shortQuestions: "Questions", shortCases: "Cases", shortPreparations: "Slides", shortSchemes: "Schemes", shortSimulator: "Ticket",
       tabCases: "Clinical Cases",
       tabPreparations: "Microscopic Slides",
       tabSchemes: "Schematic Diagrams",
@@ -272,6 +293,10 @@
       tabProfile: "Profile & Achievements",
       tabFavorites: "Favorites",
       searchPlaceholder: "Search questions, cases, slides or key histological terms...",
+      searchPrepPlaceholder: "Organ or slide name: kidney, liver, lung...",
+      prepQuickFind: "Quick find",
+      prepAlsoMentioned: "Mentioned in the description",
+      prepNotFound: "No slide found. Try another spelling of the organ or pick a button below.",
       hideAnswers: "Study mode (Hide answers)",
       staining: "Staining",
       diagKey: "Diagnostic Key",
@@ -480,7 +505,8 @@
     pageLimit: 25,
     favorites: safeStorage.getJSON('histo_favorites', { questions: [], cases: [], preparations: [] }),
     customSchemes: safeStorage.getJSON('histo_custom_schemes', []),
-    theme: safeStorage.get('histo_theme', 'light'),
+    // Foydalanuvchi o'zi tanlamagan bo'lsa, Telegram rejimiga (tungi/yorug') moslashadi
+    theme: safeStorage.get('histo_theme', null) || (TG && TG.colorScheme === 'dark' ? 'dark' : 'light'),
     currentTicket: null,
     cardModes: {}, // 'micro' or 'atlas'
     profile: safeStorage.getJSON('histo_user_profile', {
@@ -502,6 +528,53 @@
   }
 
   // Localize Preparation Name
+  // Qidiruv uchun qo'shimcha (xalq tilidagi va boshqa) nomlar
+  const HISTO_PREP_ALIASES = {
+    1: "nerv tuguni ganglion", 2: "miya nerv sistemasi", 3: "miya brain мозг", 4: "miya brain мозг nerv",
+    5: "ko'z eye глаз", 6: "ko'z eye глаз", 7: "quloq ichki quloq ear ухо",
+    8: "qon tomir tomir sosud vessel сосуд", 9: "qon tomir tomir vessel сосуд", 10: "qon tomir tomir vessel сосуд",
+    11: "qon tomir tomir kapillyar vessel сосуд", 12: "yurak miokard heart сердце",
+    13: "bez limfoid", 14: "limfa bez limfoid", 15: "limfoid",
+    16: "bez endokrin", 17: "bez endokrin", 18: "bez endokrin", 19: "bez endokrin",
+    20: "teri skin кожа", 21: "teri soch skin кожа",
+    22: "nafas", 23: "nafas alveola", 24: "til", 25: "til",
+    26: "tish", 27: "tish", 28: "murtak bodomcha", 29: "so'lak bez", 30: "so'lak bez", 31: "so'lak bez",
+    32: "ovqat hazm", 33: "oshqozon ovqat hazm", 34: "oshqozon stomach", 35: "oshqozon stomach",
+    36: "ichak intestine кишка", 37: "ichak intestine кишка", 38: "ichak intestine кишка",
+    39: "oshqozon osti bezi pankreas bez", 40: "gepatotsit", 41: "nefron",
+    42: "siydik", 43: "siydik", 44: "moyak jinsiy", 45: "jinsiy", 46: "jinsiy bez", 47: "jinsiy", 48: "jinsiy", 49: "ko'krak bez",
+    50: "platsenta", 51: "platsenta"
+  };
+
+  // Preparatlar bo'limidagi tezkor a'zo tugmalari
+  const PREP_QUICK_ORGANS = [
+    { uz: "Buyrak", cyr: "Буйрак", ru: "Почка", en: "Kidney" },
+    { uz: "Jigar", cyr: "Жигар", ru: "Печень", en: "Liver" },
+    { uz: "O'pka", cyr: "Ўпка", ru: "Легкое", en: "Lung" },
+    { uz: "Yurak", cyr: "Юрак", ru: "Сердце", en: "Heart" },
+    { uz: "Me'da", cyr: "Меъда", ru: "Желудок", en: "Stomach" },
+    { uz: "Ichak", cyr: "Ичак", ru: "Кишка", en: "Intestine" },
+    { uz: "Taloq", cyr: "Талоқ", ru: "Селезенка", en: "Spleen" },
+    { uz: "Teri", cyr: "Тери", ru: "Кожа", en: "Skin" },
+    { uz: "Miya", cyr: "Мия", ru: "Мозг", en: "Brain" },
+    { uz: "Ko'z", cyr: "Кўз", ru: "Глаз", en: "Eye" },
+    { uz: "Tomir", cyr: "Томир", ru: "Сосуд", en: "Vessel" },
+    { uz: "Bez", cyr: "Без", ru: "Железа", en: "Gland" }
+  ];
+
+  // Har bir so'rov so'zi matndagi biror so'zning boshiga mos kelishi kerak ("teri" -> "terisi", lekin "arteriya" emas)
+  function matchesWordPrefix(text, query) {
+    const words = String(query || '').toLowerCase().split(/\s+/).map(normalizeText).filter(Boolean);
+    if (!words.length) return true;
+    const textWords = String(text || '').toLowerCase().split(/[\s\-–—(),.;:\/«»"]+/).map(normalizeText).filter(Boolean);
+    return words.every(w => textWords.some(tw => tw.startsWith(w)));
+  }
+
+  function getPrepSearchName(p) {
+    const tr = HISTO_PREP_TRANSLATIONS[p.id] || {};
+    return [p.name, p.name_lat, tr.uz_lat, tr.uz_cyr, tr.ru, tr.en, tr.lat, HISTO_PREP_ALIASES[p.id]].filter(Boolean).join(' ');
+  }
+
   function getPrepName(p) {
     const tr = HISTO_PREP_TRANSLATIONS[p.id];
     if (tr) {
@@ -580,20 +653,24 @@
     return (state.profile[key] || []).includes(id);
   }
 
+  // Kirill (o'zbek va rus) harflarini lotinga o'giradi: "буйрак" va "buyrak" bir xil qidiriladi
+  const CYR2LAT = { 'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'j','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'x','ц':'ts','ч':'ch','ш':'sh','щ':'sh','ъ':'','ы':'i','ь':'','э':'e','ю':'yu','я':'ya','ў':'o','қ':'q','ғ':'g','ҳ':'h' };
   function normalizeText(text) {
     if (!text) return '';
-    return text.toLowerCase()
-      .replace(/ў/g, "o'").replace(/ғ/g, "g'").replace(/ш/g, 'sh').replace(/ч/g, 'ch').replace(/х/g, 'x').replace(/ҳ/g, 'h')
-      .replace(/[^a-z0-9а-яё]/gi, '');
+    return String(text).toLowerCase()
+      .replace(/[а-яёўқғҳ]/g, ch => (ch in CYR2LAT ? CYR2LAT[ch] : ch))
+      .replace(/[^a-z0-9]/g, '');
   }
 
   function matchesQuery(itemText, query) {
     if (!query) return true;
     const cleanQuery = query.toLowerCase().trim();
+    if (!cleanQuery) return true;
     if (itemText.toLowerCase().includes(cleanQuery)) return true;
     const normText = normalizeText(itemText);
-    const normQuery = normalizeText(cleanQuery);
-    return normText.includes(normQuery);
+    // Har bir so'z alohida topilishi kerak ("me'da tubi" -> "meda" va "tubi")
+    const words = cleanQuery.split(/\s+/).map(normalizeText).filter(Boolean);
+    return words.length > 0 && words.every(w => normText.includes(w));
   }
 
   // DOM Elements
@@ -764,6 +841,30 @@
     return `images/atlas/atlas_${prepId}.png`;
   }
 
+  // Rasm topilmasa: mikroskop -> atlas (yoki aksincha) -> neytral "rasm yo'q" belgisi.
+  // Boshqa a'zoga tegishli tasodifiy rasm hech qachon ko'rsatilmaydi.
+  const IMG_PLACEHOLDER = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">' +
+    '<rect width="640" height="480" fill="#eef1f5"/>' +
+    '<circle cx="320" cy="200" r="54" fill="none" stroke="#9aa5b4" stroke-width="8"/>' +
+    '<line x1="282" y1="238" x2="358" y2="162" stroke="#9aa5b4" stroke-width="8"/>' +
+    '<text x="320" y="310" font-family="Arial, sans-serif" font-size="26" fill="#6b7686" text-anchor="middle">Rasm hozircha mavjud emas</text>' +
+    '</svg>');
+
+  window.histoImgFail = function (img) {
+    const id = img.dataset.prep;
+    const src = img.getAttribute('src') || '';
+    if (src === IMG_PLACEHOLDER) return;
+    const tried = img.dataset.tried ? img.dataset.tried.split('|') : [];
+    tried.push(src);
+    let next = IMG_PLACEHOLDER;
+    if (id && src.indexOf('images/slides/') === 0) next = getAtlasImgSrc(id);
+    else if (id && src.indexOf('images/atlas/') === 0) next = getSlideImgSrc(id);
+    if (tried.indexOf(next) !== -1) next = IMG_PLACEHOLDER;
+    img.dataset.tried = tried.join('|');
+    img.src = next;
+  };
+
   function hasAtlas(prepId) {
     return (window.HISTO_ATLAS_IMAGES && !!window.HISTO_ATLAS_IMAGES[prepId]);
   }
@@ -797,6 +898,7 @@
 
     if (img && wrap) {
       const src = mode === 'micro' ? getSlideImgSrc(prepId) : getAtlasImgSrc(prepId);
+      img.dataset.tried = '';
       img.src = src;
       if (badge) {
         badge.innerHTML = mode === 'micro'
@@ -1055,23 +1157,57 @@
   // --------------------------------------------------------
   function renderPreparations() {
     const list = window.HISTO_PREPARATIONS || [];
-    const filtered = list.filter(item => {
-      const matchCat = state.selectedCategory === 'all' || item.category === state.selectedCategory;
-      const localizedName = getPrepName(item);
-      const textToMatch = item.name + ' ' + (item.name_lat || '') + ' ' + localizedName + ' ' + item.diagnostic_key + ' ' + item.staining;
-      return matchCat && matchesQuery(textToMatch, state.searchQuery);
-    });
+    const query = (state.searchQuery || '').trim();
+    const numQuery = query.replace(/^[#№\s]+/, '');
+    const inCat = list.filter(item => state.selectedCategory === 'all' || item.category === state.selectedCategory);
+    let nameHits = [], otherHits = [];
+    if (!query) {
+      nameHits = inCat;
+    } else if (/^\d{1,2}$/.test(numQuery)) {
+      nameHits = inCat.filter(item => String(item.id) === numQuery);
+    } else {
+      inCat.forEach(item => {
+        if (matchesWordPrefix(getPrepSearchName(item), query)) nameHits.push(item);
+        else if (matchesWordPrefix([item.diagnostic_key, item.staining, item.category, item.atlas_fig].filter(Boolean).join(' '), query)) otherHits.push(item);
+      });
+    }
+    if (query) {
+      // Nomi aynan so'rovga teng preparat birinchi chiqadi ("buyrak" -> avval "Buyrak", keyin "Buyrak usti bezi")
+      const nq = normalizeText(query);
+      const exact = item => {
+        const tr = HISTO_PREP_TRANSLATIONS[item.id] || {};
+        return [tr.uz_lat, tr.uz_cyr, tr.ru, tr.en, tr.lat].some(n => normalizeText(n) === nq) ? 0 : 1;
+      };
+      nameHits.sort((a, b) => exact(a) - exact(b));
+    }
+    const filtered = nameHits.concat(otherHits);
 
     statsSummary.textContent = `${filtered.length} / ${list.length} ${t('tabPreparations').toLowerCase()}`;
 
+    const langKey = state.lang === 'uz-cyr' ? 'cyr' : (state.lang === 'ru' ? 'ru' : (state.lang === 'en' ? 'en' : 'uz'));
+    const normQ = normalizeText(query);
+    let html = `<div class="prep-quick-find" role="group" aria-label="${t('prepQuickFind')}">
+        <span class="prep-quick-label">${t('prepQuickFind')}:</span>
+        ${PREP_QUICK_ORGANS.map(o => {
+          const label = o[langKey];
+          const active = normQ && normalizeText(label) === normQ;
+          return `<button type="button" class="prep-quick-btn ${active ? 'active' : ''}" aria-pressed="${active}" data-q="${active ? '' : label.replace(/"/g, '&quot;')}">${label}</button>`;
+        }).join('')}
+      </div>`;
+
     if (filtered.length === 0) {
-      contentArea.innerHTML = `<div class="empty-state">${ICONS.search}<p>${t('searchPlaceholder')}</p></div>`;
+      html += `<div class="empty-state">${ICONS.search}<p>${t('prepNotFound')}</p></div>`;
+      contentArea.innerHTML = html;
+      bindPrepQuickFind();
       return;
     }
 
-    let html = `<div class="cards-grid">`;
+    html += `<div class="cards-grid">`;
 
-    filtered.forEach(item => {
+    filtered.forEach((item, idx) => {
+      if (idx === nameHits.length && otherHits.length) {
+        html += `<h4 class="prep-also-title">${t('prepAlsoMentioned')} (${otherHits.length})</h4>`;
+      }
       const isFav = (state.favorites.preparations || []).includes(item.id);
       const isLearned = isMastered('preparations', item.id);
       const hasAt = hasAtlas(item.id);
@@ -1119,9 +1255,9 @@
           
           <!-- Prep Image Wrap -->
           <div class="prep-card-image-wrap" id="prep-wrap-${item.id}" 
-               onclick="window.openSlideViewer(${item.id}, (state.cardModes && state.cardModes[${item.id}]) || 'micro', false)" 
+               onclick="window.openSlideViewer(${item.id}, null, false)" 
                title="To'liq ekranda ochish">
-            <img id="prep-img-${item.id}" loading="lazy" decoding="async" src="${imgSrc}" alt="${prepTitle}" class="prep-card-image" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Histology_micrograph.jpg/640px-Histology_micrograph.jpg';" />
+            <img id="prep-img-${item.id}" data-prep="${item.id}" loading="lazy" decoding="async" src="${imgSrc}" alt="${prepTitle}" class="prep-card-image" onerror="histoImgFail(this)" />
             <div class="prep-image-overlay">
               <span id="prep-badge-${item.id}" style="font-size:0.82rem; font-weight:600; text-shadow:0 1px 3px rgba(0,0,0,0.85); display:inline-flex; align-items:center; gap:5px;">
                 ${cardMode === 'micro' ? `${ICONS.microscope} ${t('microscopePhoto')}` : `${ICONS.book} ${t('atlasDiagram')}`}
@@ -1182,6 +1318,19 @@
 
     html += `</div>`;
     contentArea.innerHTML = html;
+    bindPrepQuickFind();
+  }
+
+  function bindPrepQuickFind() {
+    contentArea.querySelectorAll('.prep-quick-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const q = btn.getAttribute('data-q') || '';
+        state.searchQuery = q;
+        state.pageLimit = 25;
+        if (mainSearchInput) mainSearchInput.value = q;
+        renderPreparations();
+      });
+    });
   }
 
   // --------------------------------------------------------
@@ -1420,7 +1569,7 @@
           <div class="sim-sec-title">${sec3Title}</div>
           <div class="sim-prep-card-layout">
             <div class="sim-prep-thumb" onclick="window.openSlideViewer(${p.id}, 'micro', false)">
-              <img src="${getSlideImgSrc(p.id)}" alt="${prepTitle}" style="width:100%; height:100%; object-fit:cover;" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Histology_micrograph.jpg/640px-Histology_micrograph.jpg';" />
+              <img src="${getSlideImgSrc(p.id)}" data-prep="${p.id}" alt="${prepTitle}" style="width:100%; height:100%; object-fit:cover;" onerror="histoImgFail(this)" />
               <div style="position:absolute; bottom:0; left:0; right:0; background:rgba(0,0,0,0.65); color:#38bdf8; font-size:0.75rem; text-align:center; padding:3px; font-weight:600;">${ICONS.expand} ${t('zoom')}</div>
             </div>
             <div class="sim-prep-info">
@@ -1751,7 +1900,7 @@
           </div>
           <h3 class="card-title">${prepTitle}</h3>
           <div class="prep-card-image-wrap" onclick="window.openSlideViewer(${p.id}, 'micro', false)">
-            <img src="${getSlideImgSrc(p.id)}" alt="${prepTitle}" class="prep-card-image" onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Histology_micrograph.jpg/640px-Histology_micrograph.jpg';" />
+            <img src="${getSlideImgSrc(p.id)}" data-prep="${p.id}" alt="${prepTitle}" class="prep-card-image" onerror="histoImgFail(this)" />
             <div class="prep-image-overlay">
               <span class="prep-zoom-pill">${ICONS.expand} ${t('zoom')}</span>
             </div>
@@ -1859,6 +2008,8 @@
   }
 
   function renderCurrentTab() {
+    document.body.setAttribute('data-tab', state.activeTab);
+    if (mainSearchInput) mainSearchInput.placeholder = t(state.activeTab === 'preparations' ? 'searchPrepPlaceholder' : 'searchPlaceholder');
     switch (state.activeTab) {
       case 'questions': renderQuestions(); break;
       case 'cases': renderCases(); break;
@@ -1876,6 +2027,7 @@
   // TEZKOR QUICKBAR (100%, 200%, 250%, 300%), DOCK (+/-) VA DOUBLE-TAP
   // ========================================================
   window.openSlideViewer = function (prepId, initialMode = 'micro', autoZoom = false) {
+    if (!initialMode) initialMode = (state.cardModes && state.cardModes[prepId]) || 'micro';
     const list = window.HISTO_PREPARATIONS || [];
     let currentIdx = list.findIndex(p => p.id === prepId);
     if (currentIdx === -1) currentIdx = 0;
@@ -1958,8 +2110,9 @@
               class="lightbox-img" 
               src="${imgSrc}" 
               alt="${prepTitle}" 
+              data-prep="${p.id}"
               style="transform: translate3d(${panX}px, ${panY}px, 0) scale(${zoomLevel}); cursor: ${zoomLevel > 1 ? 'grab' : 'zoom-in'};"
-              onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Histology_micrograph.jpg/640px-Histology_micrograph.jpg';" 
+              onerror="histoImgFail(this)" 
             />
           </div>
 
@@ -2835,6 +2988,15 @@
     });
   }
 
+  // Telegram rejimi o'zgarsa va foydalanuvchi o'zi tanlamagan bo'lsa, ilova ham o'zgaradi
+  if (TG && TG.onEvent) {
+    TG.onEvent('themeChanged', () => {
+      if (safeStorage.get('histo_theme', null)) return;
+      state.theme = TG.colorScheme === 'dark' ? 'dark' : 'light';
+      applyTheme();
+    });
+  }
+
   if (themeToggleBtn) {
     themeToggleBtn.addEventListener('click', () => {
       const nextTheme = state.theme === 'light' ? 'dark' : 'light';
@@ -2846,6 +3008,16 @@
 
   function applyTheme() {
     document.documentElement.setAttribute('data-theme', state.theme);
+    // Telegram paneli, fon va brauzer rangini ilova foni bilan bir xil qilish
+    const bgHex = state.theme === 'dark' ? '#17212b' : '#ffffff';
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', bgHex);
+    if (TG) {
+      try {
+        if (tgAtLeast('6.1')) { TG.setHeaderColor(bgHex); TG.setBackgroundColor(bgHex); }
+        if (tgAtLeast('7.10') && TG.setBottomBarColor) TG.setBottomBarColor(bgHex);
+      } catch (e) { /* eski Telegram versiyalari */ }
+    }
     const iconSvg = document.getElementById('themeIconSvg');
     if (iconSvg) {
       iconSvg.innerHTML = state.theme === 'dark' ? ICONS.sun : ICONS.moon;
@@ -2855,6 +3027,13 @@
   if (headerProfileBtn) {
     headerProfileBtn.addEventListener('click', () => {
       switchTab('profile');
+    });
+  }
+
+  const headerFavBtn = document.getElementById('headerFavBtn');
+  if (headerFavBtn) {
+    headerFavBtn.addEventListener('click', () => {
+      switchTab('favorites');
     });
   }
 
@@ -3001,8 +3180,8 @@
       }
     } catch (err) {
       if (alertEl) {
-        alertEl.innerHTML = "⚠️ Tahrir saqlandi! Shuningdek to'g'ridan-to'g'ri <a href='https://t.me/Gistalogiya_bot' target='_blank' style='color:#0284c7; font-weight:700;'>@Gistalogiya_bot</a> yoki <a href='https://t.me/xazratkulovvm' target='_blank' style='color:#0284c7; font-weight:700;'>@xazratkulovvm</a> ga yuborishingiz mumkin.";
-        alertEl.className = 'correction-alert success';
+        alertEl.innerHTML = "⚠️ Tahrir yuborilmadi (server bilan aloqa yo'q). Iltimos, birozdan so'ng qayta urinib ko'ring yoki matnni to'g'ridan-to'g'ri <a href='https://t.me/Gistalogiya_bot' target='_blank' style='color:#0284c7; font-weight:700;'>@Gistalogiya_bot</a> yoki <a href='https://t.me/xazratkulovvm' target='_blank' style='color:#0284c7; font-weight:700;'>@xazratkulovvm</a> ga yuboring.";
+        alertEl.className = 'correction-alert error';
         alertEl.style.display = 'block';
       }
       if (submitBtn) {

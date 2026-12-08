@@ -1,0 +1,926 @@
+/* Gistologiya Imtihon — light, minimal theme (loaded after style.css).
+ *
+ * The same visual language as Anatomiya Yordamchi (anatomiya, "dizayn-oq"):
+ * white background, ink text, thin lines, serif titles, no glass, no glow, no shadows,
+ * a bottom tab bar with one raised disc in the middle.
+ * The histology twist: accents are the stains of the slides themselves —
+ * hematoxylin (nuclei), eosin (cytoplasm), orcein (elastic fibres), toluidine blue.
+ * Only the look changes here: no content, no data, no behaviour.
+ */
+
+:root {
+  /* Telegram ranglari ishlatilmaydi: rejimni ilova o'zi boshqaradi (Telegram rejimi bilan sinxronlanadi) */
+  --bg: #ffffff;
+  --ink: #16202a;
+  --quiet: #66727f;
+  --fill: #f2f4f7;
+  --line: rgba(22, 32, 42, 0.13);
+
+  --hema: #3f4796;      /* hematoxylin: savollar, links, answer headings */
+  --eosin: #b23c68;     /* eosin: masalalar, the Bilet disc */
+  --orcein: #8a4a2c;    /* orcein: preparatlar */
+  --toluidine: #2b6f78; /* toluidine blue: sxemalar */
+  --ok: #2a735e;
+  --warn: #8a6200;
+  --bad: #b0432c;
+
+  --serif: Charter, "Iowan Old Style", "Noto Serif", Cambria, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --tabs-h: 56px;
+  --safe-b: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* the variables style.css and app.js use, mapped onto that palette */
+  --primary: var(--hema);
+  --primary-hover: var(--ink);
+  --primary-light: var(--fill);
+  --accent: var(--ok);
+  --accent-light: var(--fill);
+  --danger: var(--bad);
+  --danger-light: var(--fill);
+  --warning: var(--warn);
+  --warning-light: var(--fill);
+  --bg-main: var(--bg);
+  --bg-card: var(--bg);
+  --bg-card-solid: var(--bg);
+  --bg-subtle: var(--fill);
+  --border: var(--line);
+  --border-focus: var(--ink);
+  --glass-border: var(--line);
+  --glass-shadow: none;
+  --text-main: var(--ink);
+  --text-muted: var(--quiet);
+  --text-dim: var(--quiet);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 12px;
+}
+
+[data-theme="dark"] {
+  --bg: #17212b;
+  --ink: #eef1f4;
+  --quiet: #8d9aa8;
+  --fill: #202b36;
+  --line: rgba(255, 255, 255, 0.15);
+  --hema: #9ea6ec;
+  --eosin: #ec8fb1;
+  --orcein: #d69a78;
+  --toluidine: #79c1c9;
+  --ok: #6fc6ab;
+  --warn: #e2c043;
+  --bad: #ec9079;
+}
+
+* { font-family: var(--sans); }
+
+body,
+[data-theme="dark"] body {
+  background: var(--bg);
+  background-image: none;
+  color: var(--ink);
+  line-height: 1.5;
+  padding-bottom: calc(var(--tabs-h) + var(--safe-b) + 16px);
+}
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+/* ------------------------------------------------------------------ header */
+
+.site-header,
+[data-theme="dark"] .site-header {
+  background: var(--bg);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-bottom: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.header-inner {
+  max-width: 720px;
+  padding: 10px 16px;
+  gap: 10px;
+}
+
+.brand { gap: 10px; min-width: 0; text-decoration: none; }
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--fill);
+  border: 0;
+  box-shadow: none;
+  color: var(--ink);
+}
+
+.brand-text { min-width: 0; }
+
+.brand-text h1 {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-text p {
+  color: var(--quiet);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* the count pill repeats what the list already shows */
+.stats-pill { display: none; }
+
+.header-controls { gap: 6px; flex-wrap: nowrap; }
+
+.btn-icon,
+.lang-btn {
+  background: var(--fill);
+  border: 0;
+  color: var(--ink);
+  box-shadow: none;
+  border-radius: 999px;
+  height: 34px;
+  min-width: 34px;
+}
+
+.btn-icon:hover,
+.lang-btn:hover { background: var(--fill); color: var(--ink); transform: none; box-shadow: none; }
+
+#headerScore { color: var(--ink) !important; }
+
+.lang-dropdown-menu {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 32px rgba(22, 32, 42, 0.12);
+  border-radius: 12px;
+}
+
+.lang-option-btn { color: var(--ink); border-radius: 8px; }
+.lang-option-btn:hover { background: var(--fill); }
+.lang-option-btn.active { background: var(--ink); color: var(--bg); }
+.lang-flag { background: var(--fill); color: var(--ink); }
+.lang-option-btn.active .lang-flag { background: transparent; color: inherit; }
+
+@media (max-width: 520px) {
+  .brand-icon, .brand-text p { display: none; }
+  .brand-text h1 {
+    font-size: 16px;
+    line-height: 1.2;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  #currentLangLabel { display: none; }
+}
+
+/* ------------------------------------------------------------------ layout */
+
+.main-content {
+  max-width: 720px;
+  padding: 16px;
+}
+
+/* ------------------------------------------------------------------ bottom tab bar
+ * The top tab strip becomes the bar: Savollar, Masalalar, [Bilet], Preparatlar, Sxemalar.
+ * Profil and Sevimlilar are reached from the header. */
+
+.nav-tabs-wrapper,
+[data-theme="dark"] .nav-tabs-wrapper {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: auto;
+  z-index: 200;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  padding-bottom: var(--safe-b);
+}
+
+.nav-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+  gap: 0;
+  overflow: visible;
+}
+
+.tab-btn {
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  height: var(--tabs-h);
+  min-width: 0;
+  padding: 0 2px;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: var(--quiet);
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: none;
+  transform: none;
+}
+
+.tab-btn svg { width: 21px; height: 21px; flex: none; }
+.tab-btn .tab-label,
+.tab-btn .tab-badge { display: none; }
+
+.tab-short {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tab-btn:hover { background: none; color: var(--ink); transform: none; }
+
+.tab-btn.active,
+[data-theme="dark"] .tab-btn.active {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  transform: none;
+  color: var(--ink);
+}
+
+.tab-btn.active::before,
+.tab-btn.active::after { display: none; }
+
+.tab-btn[data-tab="questions"] { order: 1; }
+.tab-btn[data-tab="cases"] { order: 2; }
+.tab-btn[data-tab="simulator"] { order: 3; }
+.tab-btn[data-tab="preparations"] { order: 4; }
+.tab-btn[data-tab="schemes"] { order: 5; }
+.tab-btn[data-tab="profile"],
+.tab-btn[data-tab="favorites"] { display: none; }
+
+/* the exam ticket: a raised eosin disc, the one loud thing on the page */
+.tab-btn[data-tab="simulator"] {
+  justify-content: flex-end;
+  padding-bottom: 7px;
+  color: var(--eosin);
+}
+
+.tab-btn[data-tab="simulator"] svg {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  width: 50px;
+  height: 50px;
+  margin-left: -25px;
+  padding: 13px;
+  border-radius: 50%;
+  background: var(--eosin);
+  color: #fff;
+  box-shadow: 0 0 0 4px var(--bg);
+  transition: transform 0.25s var(--ease);
+}
+
+.tab-btn[data-tab="simulator"].active { color: var(--eosin); }
+
+.tab-btn[data-tab="simulator"].active svg {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 7px rgba(178, 60, 104, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tab-btn[data-tab="simulator"] svg { transition: none; }
+}
+
+/* ------------------------------------------------------------------ search and filters */
+
+.search-filter-bar {
+  background: var(--bg);
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 8px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.search-filter-bar > * + * { margin-top: 10px; }
+
+.main-search-input {
+  background: var(--fill);
+  border: 0;
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 16px;
+  padding: 12px 14px 12px 42px;
+}
+
+.main-search-input:focus { border: 0; box-shadow: 0 0 0 2px var(--ink); background: var(--fill); }
+.search-icon { color: var(--quiet); }
+
+.chip-btn {
+  background: var(--fill);
+  border: 0;
+  color: var(--quiet);
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.chip-btn:hover { background: var(--fill); color: var(--ink); transform: none; }
+
+.chip-btn.active,
+[data-theme="dark"] .chip-btn.active {
+  background: var(--ink);
+  border: 0;
+  color: var(--bg);
+  box-shadow: none;
+  transform: none;
+}
+
+.chip-btn svg { display: none; }
+
+.toggle-switch-label {
+  background: none;
+  border: 0;
+  padding: 2px 0;
+  color: var(--quiet);
+  font-size: 14px;
+}
+
+.toggle-switch-label input { accent-color: var(--ink); }
+
+/* ------------------------------------------------------------------ list items (questions, cases, preparations, schemes)
+ * Like Anatomiya's question rows: no boxes, a hairline between items. */
+
+.cards-grid { gap: 0; }
+
+.item-card,
+.item-card:hover,
+[data-theme="dark"] .item-card:hover {
+  background: var(--bg);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 18px 0 20px;
+  box-shadow: none;
+  transform: none;
+}
+
+.item-card:last-child { border-bottom: 1px solid var(--line); }
+
+.item-card::before,
+.item-card::after { display: none; }
+
+.card-header-bar { margin-bottom: 6px; }
+
+.badge-id {
+  background: none;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--hema);
+}
+
+body[data-tab="cases"] .badge-id { color: var(--eosin); }
+body[data-tab="preparations"] .badge-id { color: var(--orcein); }
+body[data-tab="schemes"] .badge-id { color: var(--toluidine); }
+
+.badge-cat {
+  background: none;
+  padding: 0;
+  font-size: 12px;
+  color: var(--quiet);
+}
+
+.card-title {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.btn-card-action,
+.btn-mastered {
+  background: var(--fill);
+  border: 0;
+  color: var(--quiet);
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.btn-card-action:hover,
+.btn-mastered:hover { background: var(--fill); color: var(--ink); transform: none; }
+
+.btn-mastered.active,
+[data-theme="dark"] .btn-mastered.active { background: var(--ok); color: #fff; border: 0; }
+
+.btn-card-action.active { color: var(--warn); }
+
+.ans-toggle-btn {
+  background: var(--fill);
+  border: 0;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 999px;
+  padding: 8px 14px;
+  box-shadow: none;
+}
+
+.ans-toggle-btn:hover { background: var(--fill); transform: none; }
+
+/* ------------------------------------------------------------------ answers */
+
+.answer-container {
+  border-top: 0;
+  padding-top: 4px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.ans-block h4 {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 18px 0 6px;
+}
+
+.ans-block h4:first-child { margin-top: 4px; }
+
+.ans-block b,
+.ans-block strong { color: var(--ink); }
+
+.ans-block i { color: var(--hema); }
+
+.ans-block table,
+.data-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+.ans-block th,
+.ans-block td,
+.data-table th,
+.data-table td { border-bottom: 1px solid var(--line) !important; }
+
+.ans-block th,
+.data-table th { background: var(--fill); color: var(--ink); }
+
+.card-highlight,
+.case-question-box,
+.sol-item,
+.prep-box-sec,
+.prep-exam-qa,
+.scheme-answer-box,
+.scheme-task-card,
+.scheme-answer-card {
+  background: var(--fill);
+  border: 0;
+  border-left: 0;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.sol-item b:first-child { color: var(--eosin); }
+
+.sub-q-list li::marker { color: var(--quiet); }
+
+/* ------------------------------------------------------------------ correction bar */
+
+.card-edit-bar { border-top: 1px solid var(--line); background: none; }
+
+.btn-card-edit-fix {
+  background: none;
+  border: 0;
+  color: var(--quiet);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  box-shadow: none;
+}
+
+.btn-card-edit-fix:hover { color: var(--ink); background: none; }
+
+/* ------------------------------------------------------------------ preparations and schemes */
+
+.prep-card-image-wrap,
+.scheme-card-image-wrap {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.prep-image-overlay { background: linear-gradient(to top, rgba(13, 15, 18, 0.55), transparent 45%); }
+
+.prep-view-toggle {
+  background: var(--fill);
+  border: 0;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.prep-toggle-btn {
+  background: none;
+  border: 0;
+  color: var(--quiet);
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.prep-toggle-btn.active { background: var(--bg); color: var(--ink); box-shadow: none; }
+
+.quick-zoom-btn,
+.prep-zoom-pill {
+  background: var(--fill);
+  border: 0;
+  color: var(--ink);
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.prep-quick-bar {
+  background: var(--bg);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.prep-num-pill {
+  background: var(--fill);
+  border: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+.prep-num-pill:hover { background: var(--ink); color: var(--bg); transform: none; }
+
+.prep-num-pill.is-mastered,
+[data-theme="dark"] .prep-num-pill.is-mastered { background: var(--fill); color: var(--ok); box-shadow: inset 0 0 0 1.5px var(--ok); }
+
+.schema-badge { background: var(--fill); color: var(--ink); border: 0; }
+
+/* ------------------------------------------------------------------ exam ticket (simulator) */
+
+.sim-ticket-card {
+  background: var(--bg);
+  border: 0;
+  border-radius: 0;
+  padding: 4px 0 0;
+  box-shadow: none;
+}
+
+.ticket-header { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+
+.ticket-title {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+/* the start screen ("Rasmiy Imtihon Bileti"): a page title, not a centred box */
+body[data-tab="simulator"] #contentArea > div[style*="text-align:center"] {
+  text-align: left !important;
+  padding: 8px 0 0 !important;
+  max-width: none !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+body[data-tab="simulator"] #contentArea > div[style*="text-align:center"] > div:first-child { display: none; }
+
+body[data-tab="simulator"] #contentArea h2 {
+  font-family: var(--serif);
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+body[data-tab="simulator"] #contentArea p { font-size: 15px !important; }
+
+#btnGenTicket {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0 !important;
+  background: var(--eosin);
+  color: #fff;
+  border-radius: 12px !important;
+}
+
+#btnGenTicket:hover { background: var(--eosin); color: #fff; }
+
+.sim-section-box {
+  background: var(--bg);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 16px 0;
+  box-shadow: none;
+}
+
+.sim-badge {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--quiet);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sim-ticket-card > div:first-child h3 {
+  font-family: var(--serif);
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  line-height: 1.2;
+}
+
+#btnGenAnotherTicket { background: var(--eosin); color: #fff; border-radius: 999px; }
+
+/* the three parts of a ticket, each in its own stain */
+.sim-sec-title {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--hema);
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-bottom: 4px;
+}
+
+.sim-section-box:nth-of-type(3) .sim-sec-title { color: var(--eosin); }
+.sim-section-box:nth-of-type(4) .sim-sec-title { color: var(--orcein); }
+
+.sim-section-box > h4 {
+  font-family: var(--serif);
+  font-size: 19px !important;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.btn-primary,
+.btn-generate {
+  background: var(--ink);
+  color: var(--bg);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: none;
+  font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn-generate:hover { background: var(--ink); color: var(--bg); transform: none; box-shadow: none; }
+
+.btn-secondary {
+  background: var(--fill);
+  color: var(--ink);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+/* ------------------------------------------------------------------ profile */
+
+.profile-hero-card,
+.profile-card,
+.profile-stat-tile,
+.stat-metric-card,
+.achievement-card,
+.leaderboard-card,
+.profile-group {
+  background: var(--fill);
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.profile-name,
+.leaderboard-title { font-family: var(--serif); color: var(--ink); }
+
+.profile-score-val,
+.stat-tile-val,
+.stat-metric-val { font-family: var(--serif); color: var(--ink); background: none; -webkit-text-fill-color: currentColor; }
+
+.profile-avatar-big,
+.profile-avatar-circle,
+.leaderboard-avatar { background: var(--bg); border: 1px solid var(--line); box-shadow: none; }
+
+.xp-bar-track,
+.stat-tile-bar { background: var(--bg); }
+.xp-bar-fill,
+.stat-tile-progress,
+.stat-metric-progress { background: var(--ink); box-shadow: none; }
+
+.rank-badge,
+.profile-rank-badge,
+[data-theme="dark"] .rank-badge { background: var(--bg); color: var(--ink); border: 0; }
+
+.leaderboard-row { border-bottom: 1px solid var(--line); background: none; }
+
+.form-input,
+.correction-input,
+.correction-textarea {
+  background: var(--fill);
+  border: 0;
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.form-input:focus,
+.correction-input:focus,
+.correction-textarea:focus { box-shadow: 0 0 0 2px var(--ink); border: 0; }
+
+/* ------------------------------------------------------------------ modals */
+
+.correction-modal-card,
+.modal-content {
+  background: var(--bg);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 20px 48px rgba(22, 32, 42, 0.18);
+}
+
+.correction-modal-header,
+.modal-header { border-bottom: 1px solid var(--line); background: var(--bg); }
+
+.correction-modal-footer,
+.modal-footer { border-top: 1px solid var(--line); background: var(--bg); }
+
+.correction-header-title h3 { font-family: var(--serif); color: var(--ink); }
+.correction-header-title svg { stroke: var(--ink); }
+
+.correction-item-info { background: var(--fill); border: 0; border-radius: 12px; }
+.corr-badge { color: var(--hema) !important; text-transform: none !important; }
+
+.btn-corr-submit { background: var(--ink); color: var(--bg); border: 0; border-radius: 999px; box-shadow: none; }
+.btn-corr-cancel { background: var(--fill); color: var(--ink); border: 0; border-radius: 999px; }
+
+.correction-alert.success { background: var(--fill); color: var(--ok); border: 0; }
+.correction-alert.error { background: var(--fill); color: var(--bad); border: 0; }
+
+/* the image viewer stays dark, as in Anatomiya */
+.slide-lightbox-modal,
+.scheme-lightbox-container { background: #0d0f12 !important; }
+
+/* ------------------------------------------------------------------ back to top: sits above the tab bar */
+
+.back-to-top-btn {
+  bottom: calc(var(--tabs-h) + var(--safe-b) + 16px);
+  background: var(--ink);
+  color: var(--bg);
+  border: 0;
+  box-shadow: none;
+}
+
+/* ------------------------------------------------------------------ footer */
+
+body > footer {
+  background: var(--bg) !important;
+  border-top: 1px solid var(--line) !important;
+  color: var(--quiet) !important;
+  font-size: 13px !important;
+}
+
+/* ------------------------------------------------------------------ inline colours written by app.js templates */
+
+main [style*="background:#0284c7"],
+main [style*="background: #0284c7"] { background: var(--ink) !important; color: var(--bg) !important; }
+
+main [style*="background:#059669"],
+main [style*="background:#10b981"] { background: var(--ok) !important; }
+
+main [style*="background:#ef4444"] { background: var(--bad) !important; }
+
+main [style*="background:#f59e0b"] { background: var(--warn) !important; }
+
+main [style*="background:#8b5cf6"] { background: var(--hema) !important; }
+
+main [style*="background:rgba(16,185,129,0.06)"],
+main [style*="background:rgba(16,185,129,0.08)"] { background: var(--fill) !important; border-color: transparent !important; }
+
+main [style*="color:#0284c7"],
+main [style*="color: #0284c7"],
+main [style*="color:#38bdf8"] { color: var(--hema) !important; }
+
+main [style*="color:#059669"],
+main [style*="color:#10b981"] { color: var(--ok) !important; }
+
+main [style*="color:#d97706"],
+main [style*="color:#78350f"] { color: var(--warn) !important; }
+
+main [style*="color:#7c3aed"] { color: var(--hema) !important; }
+
+main [style*="linear-gradient"] { background-image: none !important; }
+
+/* tinted blue boxes and borders of the earlier sky-blue theme */
+main [style*="rgba(2,132,199"],
+main [style*="rgba(2, 132, 199"] {
+  border-color: transparent !important;
+  background-color: var(--fill) !important;
+  box-shadow: none !important;
+}
+
+main .btn-secondary[style],
+main .btn-primary[style] {
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+main .btn-secondary[style] { background: var(--fill) !important; color: var(--ink) !important; }
+main .btn-primary[style] { background: var(--ink) !important; color: var(--bg) !important; }
+
+/* ---------- Preparatlar: tezkor a'zo qidiruvi ---------- */
+.prep-quick-find {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0 14px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+}
+.prep-quick-find::-webkit-scrollbar { display: none; }
+.prep-quick-label {
+  flex: none;
+  font-size: 13px;
+  color: var(--quiet);
+  margin-right: 2px;
+}
+.prep-quick-btn {
+  flex: none;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.prep-quick-btn:hover { border-color: var(--orcein); color: var(--orcein); }
+.prep-quick-btn.active { background: var(--orcein); border-color: var(--orcein); color: #fff; }
+.prep-quick-btn:focus-visible { outline: 2px solid var(--orcein); outline-offset: 2px; }
+.prep-also-title {
+  grid-column: 1 / -1;
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+}
+[data-theme="dark"] .prep-quick-btn.active { color: #fff; }
+
+/* Tashqi rasm muallifi va litsenziyasi */
+.img-credit { display: block; margin-top: 10px; font-size: 12px; line-height: 1.4; color: var(--quiet); }
+.img-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

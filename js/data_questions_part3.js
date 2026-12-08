@@ -16,13 +16,13 @@ window.HISTO_Q_PART3 = [
 <h4>2. Tuzilishi</h4>
 <p>Retikulyar to'qima <b>retikulyar hujayralar</b> va <b>retikulyar tolalar</b>dan iborat bo'lib, ular o'zaro birikib uch o'lchovli to'r (lot. <i>reticulum</i> — to'r) hosil qiladi:</p>
 <ul>
-<li><b>Retikulyar hujayralar:</b> Yulduzsimon shaklda bo'lib, uzun o'simtalari bir-birining o'simtalari bilan tutashib to'r hosil qiladi (sinsitiy emas, kontaktlar orqali). Yadrosi yirik, oval yoki dumaloq, och bo'yaladi; sitoplazmasida donador endoplazmatik to'r va qisqaruvchan mikrofilamentlar mavjud. Ba'zi retikulyar hujayralar fagotsitar faollikka ega bo'lmagan fibroblastik xususiyatli bo'lsa, boshqalari antijen taqdim etuvchi hujayralar va makrofaglar bilan chambarchas hamkorlik qiladi.</li>
+<li><b>Retikulyar hujayralar:</b> Yulduzsimon shaklda bo'lib, uzun o'simtalari bir-birining o'simtalari bilan tutashib to'r hosil qiladi (sinsitiy emas, kontaktlar orqali). Yadrosi yirik, oval yoki dumaloq, och bo'yaladi; sitoplazmasida donador endoplazmatik to'r va qisqaruvchan mikrofilamentlar mavjud. Ba'zi retikulyar hujayralar fagotsitar faollikka ega bo'lmagan fibroblastik xususiyatli bo'lsa, boshqalari antigen taqdim etuvchi hujayralar va makrofaglar bilan chambarchas hamkorlik qiladi.</li>
 <li><b>Retikulyar tolalar:</b> Diametri 0,5–2 mkm bo'lgan ingichka, tarmoqlangan tolalar bo'lib, asosan <b>III tip kollagen</b>dan tuzilgan. Kumush tuzlari bilan singdirib bo'yalganda qora yoki to'q jigarrang rangga bo'yaladi, shu bois ular <b>argirofil tolalar</b> deb ham ataladi. Uglevodlarga boy bo'lgani uchun SHIK-musbat reaksiya beradi. Tolalar retikulyar hujayralar tomonidan sintezlanadi va ularning o'simtalari yuzasida yotadi.</li>
 </ul>
 <h4>3. Funksiyalari</h4>
 <ul>
 <li><b>Tayanch (stromal):</b> Qon yaratuvchi a'zolar va hujayralar uchun mustahkam to'rsimon karkas hosil qiladi.</li>
-<li><b>Mikroatrof-muhit yaratish:</b> Qon hujayralarining ko'payishi va differensiallanishini ta'minlaydigan o'ziga xos gemopoetik mikrooyna (nish) va sitokinlarni ajratadi.</li>
+<li><b>Mikroatrof-muhit yaratish:</b> Qon hujayralarining ko'payishi va differensiallanishini ta'minlaydigan o'ziga xos gemopoetik mikromuhit (nisha) va sitokinlarni ajratadi.</li>
 <li><b>Trofik va himoya:</b> To'qima suyuqligi almashinuvida qatnashadi hamda makrofaglar bilan birga yot zarrachalarni tutib qolish va zararsizlantirishda ishtirok etadi.</li>
 </ul>
 </div>
@@ -192,14 +192,14 @@ window.HISTO_Q_PART3 = [
 <h4>2. Elastik tolalarining tavsifi</h4>
 <ul>
 <li><b>Kimyoviy tarkibi:</b> Markazi amorf <b>elastin</b> oqsilidan, periferiyasi esa <b>fibrillin</b> oqsilidan tuzilgan mikrofibrillalardan iborat.</li>
-<li><b>Tuzilishi va o'lchami:</b> Yangi holatda sarg'ish rangli, diametri 0,2–2 mkm (ingichka), ko'ndalang chiziqliligi yo'q. Tolalar tarmoqlanadi va bir-biri bilan qo'shilib elastik to'r hosil qiladi.</li>
+<li><b>Tuzilishi va o'lchami:</b> Yangi holatda sarg'ish rangli, diametri 0,2–1 mkm (ingichka; elastik boylamlarda yo'g'onroq), ko'ndalang chiziqliligi yo'q. Tolalar tarmoqlanadi va bir-biri bilan qo'shilib elastik to'r hosil qiladi.</li>
 <li><b>Fizik xususiyati:</b> Yuqori darajada <b>egiluvchan va cho'ziluvchan</b> (uzunligidan 1,5–2 baravar cho'zilib, yana asl holiga qaytadi).</li>
 </ul>
 <h4>3. Farqli belgilari (qiyosiy jadval)</h4>
 <table class="cmp-table">
 <tr><th>Belgi</th><th>Kollagen tolalar</th><th>Elastik tolalar</th></tr>
 <tr><td><b>Asosiy oqsil</b></td><td>Kollagen</td><td>Elastin + fibrillin</td></tr>
-<tr><td><b>Rangi va yo'g'onligi</b></td><td>Oq rangli, 1–10 mkm</td><td>Sarg'ish rangli, 0,2–2 mkm</td></tr>
+<tr><td><b>Rangi va yo'g'onligi</b></td><td>Oq rangli, 1–10 mkm</td><td>Sarg'ish rangli, 0,2–1 mkm</td></tr>
 <tr><td><b>Joylashishi</b></td><td>To'lqinsimon tutamlar, tarmoqlanmaydi</td><td>Tarmoqlanadi, o'zaro anastomozlanuvchi to'r</td></tr>
 <tr><td><b>Ko'ndalang chiziqlilik</b></td><td>Mavjud (64–67 nm davr bilan)</td><td>Yo'q (markazi amorf)</td></tr>
 <tr><td><b>Mexanik xususiyati</b></td><td>O'ta pishiq, cho'zilmaydi</td><td>Qayishqoq, cho'ziluvchan</td></tr>
@@ -521,7 +521,7 @@ window.HISTO_Q_PART3 = [
 <ul>
 <li><b>Gofrirovka qilingan (burmali) jiyak:</b> Suyakka qaragan qismidagi ko'plab membranoz burmalar. Bu yerda <b>H<sup>+</sup>-ATFaza (proton nasosi)</b> joylashib, rezorbsiya bo'shlig'iga protonlar haydaydi; sitoplazmadagi <b>karbonangidraza II</b> fermenti H<sub>2</sub>CO<sub>3</sub> hosil qilib, bo'shliqda pH ni ~4,0 gacha pasaytiradi.</li>
 <li><b>Zich (muhrlovchi) zona:</b> Burmali jiyak atrofida F-aktin halqasi va &alpha;<sub>v</sub>&beta;<sub>3</sub>-integrinlar yordamida suyak yuzasiga germetik yopishib, kislotali ferment muhitini izolyatsiya qiladi.</li>
-<li><b>Vezikulyar va bazal zona:</b> Lizosomalarda sintezlangan kollagenaza, <b>katepsin K</b> va kislotali fosfataza ekzotsitoz orqali chiqariladi; parchalangan mahsulotlar esa transsitoz bilan bazal yuzaga o'tkaziladi.</li>
+<li><b>Vezikulyar va bazal zona:</b> Donador ET va Golji kompleksida sintezlanib, lizosomalarda (sekretor pufakchalarda) to'plangan kollagenaza, <b>katepsin K</b> va kislotali fosfataza ekzotsitoz orqali chiqariladi; parchalangan mahsulotlar esa transsitoz bilan bazal yuzaga o'tkaziladi.</li>
 </ul>
 <h4>2. Rezorbsiya mexanizmi (2 bosqichli)</h4>
 <ol>

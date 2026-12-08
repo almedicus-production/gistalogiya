@@ -50,7 +50,7 @@ window.HISTO_Q_PART1 = [
         <h4>1. Plazmolemma tuzilishi (3 ta zona):</h4>
         <p><b>Plazmolemma (hujayra qobig'i, plazmatik membrana, sitolemma)</b> — hujayrani mustaqil yashash birligi sifatida chegaralovchi, ichki muhit gomeostazini saqlovchi qobiqdir (qalinligi ~8–10 nm). Ko'pchilik hujayralarda u <b>uch zonadan</b> tashkil topadi:</p>
         <ul>
-          <li><b>Tashqi zona — Glikokaliks:</b> Plazmolemma yuzasidagi glikoprotein va glikolipidlarning karbonsuv zanjirlaridan hosil bo'lgan uzluksiz qatlam. Fermentativ (masalan, ichak enterotsitlarida parietal hazm), retseptor (yoz va o'z hujayralarni tanish), antigеnlik va hujayralararo adgeziya vazifalarini bajaradi.</li>
+          <li><b>Tashqi zona — Glikokaliks:</b> Plazmolemma yuzasidagi glikoprotein va glikolipidlarning karbonsuv zanjirlaridan hosil bo'lgan uzluksiz qatlam. Fermentativ (masalan, ichak enterotsitlarida parietal hazm), retseptor (yot va o'z hujayralarni tanish), antigеnlik va hujayralararo adgeziya vazifalarini bajaradi.</li>
           <li><b>O'rta zona — Biologik membrananing o'zi:</b> Lipidlar qo'shqavati va undagi integral, yarim integral hamda periferik oqsillardan iborat suyuqlik-mozaik qavat. Maxsus <i>integrin</i> oqsillari sitoskeletni hujayralararo modda makromolekulalari bilan bog'laydi.</li>
           <li><b>Ichki zona (kortikal yoki submembrana zona):</b> Bevosita plazmolemma ostida joylashgan aktin mikrofilamentlari, oraliq filamentlar va bog'lovchi oqsillardan (spektrin, ankirin) tuzilgan tayanch qavat.</li>
         </ul>
@@ -59,8 +59,8 @@ window.HISTO_Q_PART1 = [
         <ul>
           <li><b>Transmembranal diffuziya (mikromolekulalar):</b>
             <ul>
-              <li><i>Oddiy (passiv) diffuziya:</i> konsentratsiya gradiyenti bo'yicha energiya sarfisiz (masalan, akvaporinlar orqali suv o'tishi).</li>
-              <li><i>Yengillashtirilgan diffuziya:</i> maxsus tashuvchi (yuk) oqsillar yordamida energiya sarfisiz.</li>
+              <li><i>Oddiy (passiv) diffuziya:</i> konsentratsiya gradiyenti bo'yicha energiya sarfisiz (masalan, O₂, CO₂, mochevina kabi kichik qutbsiz molekulalar).</li>
+              <li><i>Yengillashtirilgan diffuziya:</i> maxsus tashuvchi (yuk) oqsillar yoki kanal oqsillari yordamida energiya sarfisiz (masalan, akvaporinlar orqali suv o'tishi).</li>
               <li><i>Aktiv transport:</i> konsentratsiya gradiyentiga qarshi Na+, K+ va Ca2+ ATF-aza ion nasoslari yordamida ATF energiyasi sarflab o'tkazish.</li>
             </ul>
           </li>
@@ -111,7 +111,7 @@ window.HISTO_Q_PART1 = [
     answer: `
       <div class="ans-block">
         <h4>1. Hujayralarning yon yuzasidagi birikish turlari:</h4>
-        <p>Prof. Q.R. To'xtayev darsligida qo'shni hujayralar yon yuzasida 6 xil birikish farqlanadi: <b>oddiy birikish</b> (~20 nm oraliq), <b>zich birikish</b> (yopuvchi zona — moddalarning paratsellyulyar o'tishiga to'sqinlik qiladi), <b>yelimlovchi belbog'</b>, <b>desmosomalar</b>, <b>tirqishli tutashish (neksus)</b>, <b>interdigitatsiyalar</b> va <b>sinapslar</b>.</p>
+        <p>Prof. Q.R. To'xtayev darsligida qo'shni hujayralar yon yuzasida 7 xil birikish farqlanadi: <b>oddiy birikish</b> (~20 nm oraliq), <b>zich birikish</b> (yopuvchi zona — moddalarning paratsellyulyar o'tishiga to'sqinlik qiladi), <b>yelimlovchi belbog'</b>, <b>desmosomalar</b>, <b>tirqishli tutashish (neksus)</b>, <b>interdigitatsiyalar</b> va <b>sinapslar</b>.</p>
 
         <h4>2. Desmosoma tuzilishi:</h4>
         <p><b>Desmosoma (yopishqoq dog', macula adherens)</b> — epiteliy va yurak mushak hujayralari orasida o'ta mustahkam mexanik birikishni ta'minlovchi nuqtali kontaktdir.</p>
@@ -246,8 +246,8 @@ window.HISTO_Q_PART1 = [
 
         <h4>2. Turlari, subbirliklari va hosil bo'lishi:</h4>
         <ul>
-          <li><b>Sitoplazmatik ribosomalar (80S):</b> Katta va kichik subbirliklardan (prokariotlarda 50S va 30S; eukariotlarda 60S va 40S) iborat bo'lib, orasida yoriq bor.</li>
-          <li><b>Mitoxondrial ribosomalar (60S/55S):</b> Mitoxondriya matriksida joylashgan mayda ribosomalar.</li>
+          <li><b>Sitoplazmatik ribosomalar (eukariotlarda 80S):</b> Katta (60S) va kichik (40S) subbirliklardan iborat bo'lib, orasida yoriq bor. (Prokariotlarda ribosomalar 70S bo'lib, 50S va 30S subbirliklardan tuzilgan.)</li>
+          <li><b>Mitoxondrial ribosomalar (55S):</b> Mitoxondriya matriksida joylashgan mayda ribosomalar.</li>
           <li><b>Hosil bo'lishi:</b> rRNK va ribosomal oqsillar <b>yadrochada</b> birikib kichik va katta subbirliklarni hosil qiladi, so'ngra yadro teshiklari kompleksi orqali sitoplazmaga chiqadi va translyatsiya paytida birlashadi.</li>
         </ul>
 
@@ -336,7 +336,7 @@ window.HISTO_Q_PART1 = [
           <li><b>Tashqi membrana (~6 nm):</b> Tekis, ko'p miqdorda kanalchali <b>porin</b> oqsillariga ega («g'alvir» kabi kichik molekulalarni oson o'tkazadi).</li>
           <li><b>Membranalararo bo'shliq:</b> Matriksdan chiqqan H+ (protonlar) to'planib, proton gradiyentini hosil qiladi; shuningdek apoptozni boshlovchi <b>sitoxrom S</b> shu yerda saqlanadi.</li>
           <li><b>Ichki membrana (~6 nm):</b> Tanlab o'tkazuvchi. Ichkariga botib <b>kristalar</b> hosil qiladi (ko'pchilik hujayralarda <i>plastinkasimon</i>, steroid sintezlovchi hujayralarda — buyrak usti bezi va urug'don interstitsial hujayralarida esa <i>naysimon</i> kristalar). Kristalar yuzasida <b>globulyar tuzilmalar</b> (6–10 nm boshcha + 3–5 nm oyoqcha — <b>ATF-sintetaza</b>) hamda elektron transporti zanjiri va suksinatdegidrogenaza (SDG) joylashgan.</li>
-          <li><b>Matriks:</b> Ca2+ va Mg2+ ionlariga bog'liq elektron-zich granulalar, Krebs sikli fermentlari (SDG dan tashqari), yog' kislotalari oksidlanish fermentlari, <b>halqasimon ikki zanjirli DNK</b>, 3 xil RNK va <b>mayda mitoxondrial ribosomalar (60S)</b> saqlaydi (endosimbiotik nazariyaga asos).</li>
+          <li><b>Matriks:</b> Ca2+ va Mg2+ ionlariga bog'liq elektron-zich granulalar, Krebs sikli fermentlari (SDG dan tashqari), yog' kislotalari oksidlanish fermentlari, <b>halqasimon ikki zanjirli DNK</b>, 3 xil RNK va <b>mayda mitoxondrial ribosomalar (55S)</b> saqlaydi (endosimbiotik nazariyaga asos).</li>
         </ul>
 
         <h4>3. Asosiy vazifalari:</h4>
@@ -388,7 +388,7 @@ window.HISTO_Q_PART1 = [
     answer: `
       <div class="ans-block">
         <h4>1. Hujayra markazi (Sentrosoma) tavsifi:</h4>
-        <p><b>Hujayra markazi (sentrosoma)</b> 1875 yilda <b>Gertvig</b> tomonidan ochilgan membranasiz organella bo'lib, hayvon hujayralarining barchasida uchraydi (faqat yetilgan tuxum hujayrada yo'qoladi). Interfaza holatida u bir-biriga to'g'ri burchak ostida joylashgan ikkita silindrsimon tanachadan — <b>sentriolalardan (diplosoma)</b> va ular atrofidagi nurafshon zonadan (<b>astrosfera</b> / sentrosfera) iborat.</p>
+        <p><b>Hujayra markazi (sentrosoma)</b> 1875 yilda <b>V. Flemming</b> tomonidan ta'riflangan (1876 yilda E. van Beneden ham kuzatgan, «sentrosoma» atamasini 1888 yilda T. Boveri kiritgan) membranasiz organella bo'lib, hayvon hujayralarining barchasida uchraydi (faqat yetilgan tuxum hujayrada yo'qoladi). Interfaza holatida u bir-biriga to'g'ri burchak ostida joylashgan ikkita silindrsimon tanachadan — <b>sentriolalardan (diplosoma)</b> va ular atrofidagi nurafshon zonadan (<b>astrosfera</b> / sentrosfera) iborat.</p>
 
         <h4>2. Sentriolaning ultrastruktur tuzilishi:</h4>
         <ul>
@@ -472,7 +472,7 @@ window.HISTO_Q_PART1 = [
     answer: `
       <div class="ans-block">
         <h4>1. Gistologik preparat turlari va talablari:</h4>
-        <p>Prof. Q.R. To'xtayev darsligiga ko'ra, mikroskopda o'rganiladigan gistologik preparat juda yupqa (yorug'lik mikroskopida <b>5–50 mkm</b>, elektron mikroskopda ultramikrotomda <b>20–40 nm</b>), tiniq va yorug'lik nurini yaxshi o'tkazishi lozim. Asosiy turlari: a'zolarning yupqa <b>kesmalari</b>, <b>total (butun) preparatlar</b> (miya yumshoq pardasi) va <b>surtmalar</b> (qon yoki suyak ko'migi surtmasi).</p>
+        <p>Prof. Q.R. To'xtayev darsligiga ko'ra, mikroskopda o'rganiladigan gistologik preparat juda yupqa (yorug'lik mikroskopida <b>5–50 mkm</b>, elektron mikroskopda ultramikrotomda <b>50–100 nm</b>), tiniq va yorug'lik nurini yaxshi o'tkazishi lozim. Asosiy turlari: a'zolarning yupqa <b>kesmalari</b>, <b>total (butun) preparatlar</b> (miya yumshoq pardasi) va <b>surtmalar</b> (qon yoki suyak ko'migi surtmasi).</p>
 
         <h4>2. Klassik doimiy gistologik preparat tayyorlashning asosiy bosqichlari:</h4>
         <ol>
@@ -507,7 +507,7 @@ window.HISTO_Q_PART1 = [
           <li><b>1) Epiteliy hujayralaridagi yelimlovchi (adgeziv) belbog' (Zonula adherens):</b> Hujayralarning apikal qismida, zich birikish ostida hujayrani har tomondan belbog' shaklida o'rab oluvchi kontakt. Qo'shni hujayralar orasidagi tirqishda (15–20 nm) kalsiyga bog'liq transmembran <b>kadgerin</b> oqsillari tutashadi. Sitoplazma tomonida esa bog'lovchi oqsillar (kateninlar, vinkulin, α-aktinin) orqali sitoskeletning <b>aktin mikrofilamentlari</b> to'plamiga birikadi va hujayralar adgeziyasini ta'minlaydi.</li>
           <li><b>2) Yurak mushak to'qimasidagi oraliq disk (plastinka, discus intercalatus):</b> Qo'shni kardiomiotsitlarni uchma-uch birlashtiruvchi murakkab zinapoyasimon birikish kompleksi. Uning tarkibiga 3 xil kontakt kiradi:
             <ul>
-              <li><i>Ko'ndalang (mexanik) qismida:</i> <b>fashsiya adherens (fascia adherens)</b> — sarkomer aktin iplari kelib birikadigan yopishqoq plastinka, hamda mustahkam <b>desmosomalar</b> (qisqarish kuchini uzatadi).</li>
+              <li><i>Ko'ndalang (mexanik) qismida:</i> <b>fastsiya adherens (fascia adherens)</b> — sarkomer aktin iplari kelib birikadigan yopishqoq plastinka, hamda mustahkam <b>desmosomalar</b> (qisqarish kuchini uzatadi).</li>
               <li><i>Bo'ylama qismida:</i> Ko'p sonli <b>tirqishli kontaktlar (neksuslar)</b> — konnekson kanallari orqali ionlar va qo'zg'alish impulslarining bir kardiomiotsitdan ikkinchisiga tez o'tishini ta'minlab, yurakni funksional sinsitiy sifatida qisqartiradi.</li>
             </ul>
           </li>
@@ -552,13 +552,13 @@ window.HISTO_Q_PART1 = [
         <ul>
           <li><b>Kolxitsin alkaloidi:</b> Tubulin dimerlariga birikib, mikronaychalarning polimerlanish jarayonini to'xtatadi; natijada mikronaychalar yemirilib mitoz bo'linish duki hosil bo'lmaydi va mitoz metafaza bosqichida to'xtab qoladi (kariotip tahlilida va podagra yallig'lanishini to'xtatishda qo'llanadi).</li>
           <li><b>O'smaga qarshi ximioterapevtik preparatlar (Vinkristin, Vinblastin, Taksol):</b> Tubulin polimerizatsiyasi (vinka-alkaloidlar) yoki depolimerizatsiyasini (taksol/paklitaksel) izdan chiqarib, shiddat bilan bo'linayotgan o'sma hujayralarining mitozini to'xtatadi. <i>Nojo'ya ta'siri:</i> sog'lom, tez ko'payuvchi (qon yaratuvchi suyak ko'migi, ichak epiteliysi, soch follikulasi) hujayralarga ham salbiy ta'sir ko'rsatishi mumkin.</li>
-          <li><b>Aktin mikrofilamentlari zaharlari (Sitoxalazin, Falloidin):</b> Aktin iplarining polimerlanishini to'xtatadi yoki bloklaydi; natijada hujayraning harakatchanligi, leykotsitlar fagotsitozi va sitokinez jarayonlari izdan chiqadi.</li>
+          <li><b>Aktin mikrofilamentlari zaharlari (Sitoxalazin, Falloidin):</b> Sitoxalazin aktin iplarining polimerlanishini bloklaydi, falloidin esa F-aktinni barqarorlashtirib, uning depolimerlanishiga yo'l qo'ymaydi — ikkala holda ham mikrofilamentlar dinamikasi buziladi; natijada hujayraning harakatchanligi, leykotsitlar fagotsitozi va sitokinez jarayonlari izdan chiqadi.</li>
         </ul>
 
         <h4>2. Klinik genetik patologiyalar:</h4>
         <ul>
           <li><b>Kartagener (harakatsiz kiprikchalar) sindromi:</b> Aksonema <i>dinein</i> oqsili nuqsoni tufayli nafas yo'li kiprikchalari va spermatozoid xivchinlari harakatlanmaydi (surunkali bronxit/bronxoektaz, sinusit va erkak bepushtligi).</li>
-          <li><b>Irsiy sferotsitoz:</b> Eritrotsit membranasi ostidagi <i>spektrin-ankirin-aktin</i> karkasi nuqsoni tufayli hujayra biconcav shaklini yo'qotib sharsimon (sferotsit) bo'ladi va taloqda tez gemolizga uchraydi.</li>
+          <li><b>Irsiy sferotsitoz:</b> Eritrotsit membranasi ostidagi <i>spektrin-ankirin-aktin</i> karkasi nuqsoni tufayli hujayra ikki tomoni botiq (diskotsit) shaklini yo'qotib sharsimon (sferotsit) bo'ladi va taloqda tez gemolizga uchraydi.</li>
         </ul>
       </div>
     
@@ -662,7 +662,7 @@ window.HISTO_Q_PART1 = [
         <p><b>Taraqqiyot manbalari:</b> Nafas yo'llarida prexordal plastinka va entodermadan; erkak jinsiy yo'llarida mezoderma (Volf kanali) dan rivojlanadi.</p>
 
         <h4>2. Joylashishi:</h4>
-        <p>Yuqori va quyi <b>nafas o'tkazish yo'llarida</b> (burun bo'shlig'i, hiqildoq, traxeya, bronxlar), eshitish nayida hamda erkaklar jinsiy tizimining urug' chiqaruvchi yo'llarida joylashadi.</p>
+        <p>Yuqori va quyi <b>nafas o'tkazish yo'llarida</b> (burun bo'shlig'i, hiqildoq, traxeya, bronxlar), eshitish nayida hamda erkaklar jinsiy tizimining urug' chiqaruvchi yo'llarida joylashadi (urug'don ortig'i nayida harakatchan kiprikchalar o'rniga <b>stereotsiliyalar</b> bo'ladi).</p>
 
         <h4>3. Hujayraviy tarkibi va tuzilishi:</h4>
         <ul>
@@ -684,7 +684,7 @@ window.HISTO_Q_PART1 = [
     answer: `
       <div class="ans-block">
         <h4>1. Rivojlanish manbai va tarqalishi:</h4>
-        <p><b>Ko'p qavatli yassi muguzlanmaydigan epiteliy</b> asosan <b>ektodermadan</b> (og'iz bo'shlig'i, ko'z muguz pardasi) va qisman entodermadan (qizilo'ngach) rivojlanadi. Doimiy nam muhitda bo'lgan va mexanik ishqalanishga uchraydigan a'zolar — og'iz bo'shlig'ining ichki yuzasini, qizilo'ngach shilliq qavatini, ko'zning muguz pardasini (kornea) va qinni qoplab himoya qiladi.</p>
+        <p><b>Ko'p qavatli yassi muguzlanmaydigan epiteliy</b> asosan <b>ektodermadan</b> (og'iz bo'shlig'i, ko'z muguz pardasi) va prexordal plastinkadan (qizilo'ngach) rivojlanadi. Doimiy nam muhitda bo'lgan va mexanik ishqalanishga uchraydigan a'zolar — og'iz bo'shlig'ining ichki yuzasini, qizilo'ngach shilliq qavatini, ko'zning muguz pardasini (kornea) va qinni qoplab himoya qiladi.</p>
 
         <h4>2. Tuzilishi (3 ta qavat):</h4>
         <ul>
@@ -995,7 +995,7 @@ window.HISTO_Q_PART1 = [
     answer: `
       <div class="ans-block">
         <h4>1. Taraqqiyot manbalari va organizmda tarqalishi:</h4>
-        <p><b>Ko'p qavatli yassi muguzlanmaydigan epiteliy</b> embrional davrda <b>ektoderma</b> (ko'zning muguz pardasi, og'iz bo'shlig'i, qin/tashqi jinsiy yo'llar) va <b>entoderma</b> (qizilo'ngach) dan rivojlanadi. U tananing doimiy nam muhitga ega va mexanik himoyaga muhtoj shilliq pardalarini qoplaydi: <b>og'iz bo'shlig'i, halqum, qizilo'ngach, ko'zning muguz pardasi (kornea), qin</b> hamda siydik chiqaruv kanalining distal qismi.</p>
+        <p><b>Ko'p qavatli yassi muguzlanmaydigan epiteliy</b> embrional davrda <b>ektoderma</b> (ko'zning muguz pardasi, og'iz bo'shlig'i, qin/tashqi jinsiy yo'llar) va <b>prexordal plastinka</b> (qizilo'ngach) dan rivojlanadi. U tananing doimiy nam muhitga ega va mexanik himoyaga muhtoj shilliq pardalarini qoplaydi: <b>og'iz bo'shlig'i, halqum, qizilo'ngach, ko'zning muguz pardasi (kornea), qin</b> hamda siydik chiqaruv kanalining distal qismi.</p>
 
         <h4>2. Qavatli tuzilishi (3 ta qavat):</h4>
         <ul>

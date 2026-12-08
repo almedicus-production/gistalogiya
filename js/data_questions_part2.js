@@ -12,12 +12,12 @@ window.HISTO_Q_PART2 = [
     answer: `
       <div class="ans-block">
         <h4>1. Umumiy tavsifi va miqdori (Prof. Q.R. To'xtayev darsligi asosida):</h4>
-        <p><b>Eritrotsitlar (qizil qon tanachalari)</b> — yuqori darajada differensiallashgan postsellyular tuzilmalar bo'lib, ularda <b>yadro va hujayra organellalari bo'lmaydi</b>. Sog'lom erkaklarda 1 mm³ qonda <b>4,0–5,5 × 10^12/l</b>, ayollarda esa <b>3,9–5,0 × 10^12/l</b> (o'rtacha jami ~25 trillion). Sonining ko'payishi <i>politsitemiya</i>, kamayishi <i>eritrotsitopeniya</i> (kamqonlik belgisi) deyiladi.</p>
+        <p><b>Eritrotsitlar (qizil qon tanachalari)</b> — yuqori darajada differensiallashgan postsellyular tuzilmalar bo'lib, ularda <b>yadro va hujayra organellalari bo'lmaydi</b>. Sog'lom erkaklarda qonda <b>4,0–5,5 × 10^12/l</b>, ayollarda esa <b>3,9–5,0 × 10^12/l</b> (o'rtacha jami ~25 trillion). Sonining ko'payishi <i>politsitemiya</i>, kamayishi <i>eritrotsitopeniya</i> (kamqonlik belgisi) deyiladi.</p>
 
         <h4>2. Shakli, o'lchamlari va bo'yalishi:</h4>
         <ul>
           <li><b>Shakli:</b> 80% i ikki tomoni botiq disk — <b>diskotsitlar</b>dan iborat (qolganlari sferotsit, stomatotsit, exinotsitlar). Bu shakl diffuziya sirtini oshiradi va kapillyarlardan egiluvchan o'tishini ta'minlaydi. Patologik shakllarning (urchuqsimon, noksimon, o'roqsimon) paydo bo'lishi <b>poykilotsitoz</b> deyiladi.</li>
-          <li><b>O'lchami:</b> O'rtacha diametri <b>7,2 mkm (7,1–8,0 mkm) — normotsitlar</b>; 6 mkm dan kichiklari — <i>mikrotsitlar</i>; 9 mkm dan yiriklari — <i>makrotsitlar</i>. O'lchamlarning o'zgarishi <b>anizotsitoz</b> deyiladi. O'rtacha hajmi 88 mkm³, yuzasi 125 mkm².</li>
+          <li><b>O'lchami:</b> O'rtacha diametri <b>7,2 mkm (7,1–8,0 mkm) — normotsitlar</b>; 6 mkm dan kichiklari — <i>mikrotsitlar</i>; 8 mkm dan yiriklari — <i>makrotsitlar</i>. O'lchamlarning o'zgarishi <b>anizotsitoz</b> deyiladi. O'rtacha hajmi 88 mkm³, yuzasi 125 mkm².</li>
           <li><b>Bo'yalishi:</b> Romanovskiy usulida azur-eozin bilan <b>oksifil</b> (pushti) bo'yaladi; 2–3% i polixromatofil. Supravital (brilliant-krezil ko'ki) bo'yalganda <b>1–6%</b> yosh eritrotsitlarda donador-to'r modda (<i>substantia reticulo-filamentosa</i>) ko'rinadi — bular <b>gemoretikulotsitlar</b>dir.</li>
         </ul>
 
@@ -78,7 +78,7 @@ window.HISTO_Q_PART2 = [
             <ul>
               <li>Sariqlik xaltasi devoridagi mezenxima hujayralaridan <b>qon orolchalari</b> ajralib chiqadi. Chetki hujayralar yassilashib tomir <i>endoteliysini</i>, markaziydagi yumaloqlashganlari esa qonning <i>o'zak hujayralarini</i> beradi.</li>
               <li>O'zak hujayralardan <b>birlamchi qon hujayralari → megaloblastlar → megalotsitlar</b> (birlamchi yirik eritrotsitlar) rivojlanadi (<i>megaloblastik eritropoez</i> — faqat embrionda norma, kattalarda B12-tanqis anemiyada uchraydi). Shuningdek <i>ikkilamchi eritrotsitlar</i> ham normotsit bosqichidan o'tib shakllanadi.</li>
-              <li><b>Xususiyati:</b> Eritrotsitlar rivojlanishi tomir ichida (<b>intravaskulyar</b>), granulotsitlar taraqqiyoti esa tomir tashqarisida (<b>ekstravaskulyar</b>) kechadi. 4–5-haftada sariqlik xaltasi atrofiyalanadi.</li>
+              <li><b>Xususiyati:</b> Eritrotsitlar rivojlanishi tomir ichida (<b>intravaskulyar</b>), granulotsitlar taraqqiyoti esa tomir tashqarisida (<b>ekstravaskulyar</b>) kechadi. Sariqlik xaltasidagi qon yaratilish 3-haftadan boshlanib, bu vazifani jigar o'z zimmasiga olgach (taxminan 3-oy oxirigacha) to'xtaydi va sariqlik xaltasi reduksiyaga uchraydi.</li>
             </ul>
           </li>
           <li><b>Ikkinchi — Jigar (gepatolienal) davri (5-haftadan):</b>
@@ -103,7 +103,7 @@ window.HISTO_Q_PART2 = [
     answer: `
       <div class="ans-block">
         <h4>1. Trombotsitlar (qon plastinkalari) ta'rifi va normasi:</h4>
-        <p><b>Qon plastinkalari</b> haqiqiy hujayralar bo'lmay (haqiqiy yadroli trombotsitlar — Reklengauzen hujayralari faqat qush va amfibiylarda bo'ladi), suyak ko'migidagi gigant <b>megakariotsitlar sitoplazmasining mayda fragmentlari</b>dir (kattaligi <b>2–5 mkm</b>). Sog'lom odam 1 mm³ qonida <b>200–300 × 10^9/l</b> bo'ladi. Yosh, yetuk, degenerativ, qari va gigant (7–9 mkm) shakllari farqlanadi. Yashash muddati <b>5–8 kun</b> (taloqda yemiriladi).</p>
+        <p><b>Qon plastinkalari</b> haqiqiy hujayralar bo'lmay (haqiqiy yadroli trombotsitlar — Reklengauzen hujayralari faqat qush va amfibiylarda bo'ladi), suyak ko'migidagi gigant <b>megakariotsitlar sitoplazmasining mayda fragmentlari</b>dir (kattaligi <b>2–5 mkm</b>). Sog'lom odam qonida <b>200–300 × 10^9/l</b> bo'ladi. Yosh, yetuk, degenerativ, qari va gigant (7–9 mkm) shakllari farqlanadi. Yashash muddati <b>5–8 kun</b> (taloqda yemiriladi).</p>
 
         <h4>2. Ultrastruktur tuzilishi (2 ta zona):</h4>
         <ul>
@@ -206,7 +206,7 @@ window.HISTO_Q_PART2 = [
     answer: `
       <div class="ans-block">
         <h4>1. Postembrional gemopoez a'zolari va Unitar nazariya:</h4>
-        <p>Voyaga yetgan organizmda qon yaratish organlari: <b>qizil suyak ko'migi</b> (miyeloid to'qima — eritro-, granulo-, mono-, megakariotsitopoez va B-limfotsitopoez), <b>timus</b> (T-limfotsitlar), <b>taloq</b> va <b>limfa tugunlari</b> (limfoid to'qima). Zamonaviy tan olingan <b>Unitar nazariya</b> (A.A. Maksimov ilgari surgan, 1960 yilda kanadalik olimlar Mak Kullox va Till isbotlagan) bo'yicha barcha qon shaklli elementlari yagona boshlang'ich <b>qonning o'zak hujayrasidan (QO'H)</b> taraqqiy etadi.</p>
+        <p>Voyaga yetgan organizmda qon yaratish organlari: <b>qizil suyak ko'migi</b> (miyeloid to'qima — eritro-, granulo-, mono-, megakariotsitopoez va B-limfotsitopoez), <b>timus</b> (T-limfotsitlar), <b>taloq</b> va <b>limfa tugunlari</b> (limfoid to'qima). Zamonaviy tan olingan <b>Unitar nazariya</b> (A.A. Maksimov ilgari surgan, 1961 yilda kanadalik olimlar Mak Kullox va Till isbotlagan) bo'yicha barcha qon shaklli elementlari yagona boshlang'ich <b>qonning o'zak hujayrasidan (QO'H)</b> taraqqiy etadi.</p>
 
         <h4>2. Gemopoez hujayra sinflari (o'zak hujayra turlari):</h4>
         <ol>
@@ -246,7 +246,7 @@ window.HISTO_Q_PART2 = [
             </ul>
           </li>
           <li><b>B-limfotsitlar (~10–15%, qisqa yashovchi):</b> Odamda markaziy organi — <b>qizil suyak ko'migi</b> (qushlarda Fabritsiy xaltachasi). Yuzasida ko'plab <b>mikrovorsinkalar</b> va immunoglobulin retseptorlari (<b>CD19, CD20, CD22</b>) bor. Antigenga duch kelgach B-zona (follikula)da B-blastga, so'ngra immunoglobulin (antitela) ishlab chiqaruvchi <b>plazmatik hujayralarga</b> aylanib, <b>gumoral immunitet</b>ni ta'minlaydi.</li>
-          <li><b>NK-hujayralar (Tabiiy killerlar / 0-limfotsitlar, ~10%):</b> «Yirik donador limfotsitlar» bo'lib, <b>CD2, CD7, CD16</b> markerlariga ega. Antigensiz ham o'sma va virus bilan zararlangan hujayralarga sitotoksik ta'sir ko'rsatadi.</li>
+          <li><b>NK-hujayralar (Tabiiy killerlar / 0-limfotsitlar, ~10%):</b> «Yirik donador limfotsitlar» bo'lib, <b>CD16 va CD56</b> (shuningdek CD2, CD7) markerlariga ega. Antigensiz ham o'sma va virus bilan zararlangan hujayralarga sitotoksik ta'sir ko'rsatadi.</li>
         </ul>
       </div>
     
@@ -291,7 +291,7 @@ window.HISTO_Q_PART2 = [
         <p><b>Gemogramma</b> — qonning shaklli elementlari soni va miqdoriy nisbati, gemoglobin miqdori, eritrotsitlarning cho'kish tezligi (SOE / EChT) hamda gematokrit ko'rsatkichi (plazma : shaklli elementlar nisbati sog'lom odamda <b>55 : 45</b>) kabi klinik-diagnostik ko'rsatkichlar yig'indisidir.</p>
 
         <h4>2. Leykotsitar formula (Shilling formulasi):</h4>
-        <p>Voyaga yetgan sog'lom odam 1 mm³ qonida leykotsitlar miqdori <b>3,8–9,0 × 10^9/l</b> bo'lib, ularning foiz nisbati quyidagicha:</p>
+        <p>Voyaga yetgan sog'lom odam qonida leykotsitlar miqdori <b>3,8–9,0 × 10^9/l</b> bo'lib, ularning foiz nisbati quyidagicha:</p>
         <ul>
           <li><b>Neytrofillar — 65–70%:</b>
             <ul>
@@ -349,7 +349,7 @@ window.HISTO_Q_PART2 = [
     answer: `
       <div class="ans-block">
         <h4>1. Agranulotsitlar tushunchasi:</h4>
-        <p><b>Agranulotsitlar (donasiz leykotsitlar)</b> — sitoplazmasida granulotsitlarga xos maxsus (spetsifik) donachalar saqlamaydigan, ammo yadroviy segmentatsiyasi bo'lmagan (yaxlit yadroli) oq qon tanachalaridir. (Darslikda ta'kidlanishicha, ularda kam miqdorda lizosomalar — azurofil donachalar mavjud bo'lgani uchun «donasiz» termini shartlidir.) Ular ikki turga bo'linadi:</p>
+        <p><b>Agranulotsitlar (donasiz leykotsitlar)</b> — sitoplazmasida granulotsitlarga xos maxsus (spetsifik) donachalar saqlamaydigan va yadrosi segmentlarga bo'linmagan (yaxlit yadroli) oq qon tanachalaridir. (Darslikda ta'kidlanishicha, ularda kam miqdorda lizosomalar — azurofil donachalar mavjud bo'lgani uchun «donasiz» termini shartlidir.) Ular ikki turga bo'linadi:</p>
 
         <h4>2. Agranulotsitlarning turlari va ahamiyati:</h4>
         <ul>
@@ -390,7 +390,7 @@ window.HISTO_Q_PART2 = [
         </ul>
 
         <h4>3. Qon plastinkalarining ajralishi va boshqarilishi:</h4>
-        <p>Megakariotsit sitoplazmasida <b>demarkatsion membranalar</b> kengayib, uni 2–5 mkm li alohida bo'lakchalarga ajratadi. Bitta megakariotsitdan <b>16 mingtagacha</b> qon plastinkasi suyak ko'migining sinusoid kapillyarlari bo'shlig'iga ajralib chiqadi. Jarayon jigarda ishlanuvchi <b>trombopoetin</b>, interleykinlar va KSF lar orqali boshqariladi.</p>
+        <p>Megakariotsit sitoplazmasida <b>demarkatsion membranalar</b> kengayib, uni 2–5 mkm li alohida bo'lakchalarga ajratadi. Bitta megakariotsitdan o'rtacha <b>3–4 ming</b> (8 mingtagacha) qon plastinkasi suyak ko'migining sinusoid kapillyarlari bo'shlig'iga ajralib chiqadi. Jarayon jigarda ishlanuvchi <b>trombopoetin</b>, interleykinlar va KSF lar orqali boshqariladi.</p>
       </div>
     
     `
@@ -527,7 +527,8 @@ window.HISTO_Q_PART2 = [
         <ol>
           <li><b>Birlamchi tartibli tutamlar:</b> Har bir parallel kollagen tolalar tutami atrofdan pay fibrotsitlari bilan chegaralanib, birlamchi tutamni hosil qiladi.</li>
           <li><b>Ikkilamchi tartibli tutamlar:</b> Bir nechta birlamchi tutamlar qo'shilib, tashqaridan siyrak tolali biriktiruvchi to'qimaning yupqa pardasi — <b>endotenoniy</b> bilan o'raladi va ikkilamchi tutamni tashkil qiladi.</li>
-          <li><b>Uchlamchi tartibli tutamlar (butun pay):</b> Ikkilamchi tutamlar birlashib uchlamchi tutamni hosil qiladi va tashqaridan siyrak tolali biriktiruvchi to'qima pardasi — <b>peritenoniy</b> bilan qoplanadi.</li>
+          <li><b>Uchlamchi tartibli tutamlar:</b> Ikkilamchi tutamlar birlashib uchlamchi tutamni hosil qiladi va tashqaridan siyrak tolali biriktiruvchi to'qima pardasi — <b>peritenoniy</b> bilan qoplanadi.</li>
+          <li><b>Butun pay:</b> Tashqaridan zich tolali biriktiruvchi to'qimadan iborat umumiy parda — <b>epitenoniy</b> bilan o'ralgan.</li>
         </ol>
         <p><i>Oziqlanishi va innervatsiyasi:</i> Payning kollagen tutamlari ichida tomir bo'lmaydi; oziqlantiruvchi qon tomirlar hamda sezuvchi nerv tolalari va nerv oxirlari aynan <b>endotenoniy va peritenoniy</b> qavatlarida joylashadi.</p>
       </div>
@@ -634,7 +635,7 @@ window.HISTO_Q_PART2 = [
           <tr style="border-bottom:1px solid var(--border);">
             <td style="padding:6px;"><b>Tuzilishi va qalinligi</b></td>
             <td style="padding:6px;">Shoxlanmaydigan to'lqinsimon dastalar (1–10 mkm); 4 bosqichda tropokollagendan yig'iladi.</td>
-            <td style="padding:6px;">Tarmoqlanib to'r hosil qiladi (siyrak to'qimada 1–3 mkm, bog'lamlarda 8–10 mkm).</td>
+            <td style="padding:6px;">Tarmoqlanib to'r hosil qiladi (siyrak to'qimada 0,2–1 mkm, elastik boylamlarda bir necha mkm gacha).</td>
           </tr>
           <tr style="border-bottom:1px solid var(--border);">
             <td style="padding:6px;"><b>Ko'ndalang chiziqlilik</b></td>
@@ -676,7 +677,7 @@ window.HISTO_Q_PART2 = [
           </li>
           <li><b>Elastik tolalar:</b>
             <ul>
-              <li>Qalinligi 1–3 mkm (elastik bog'lamlarda 8–10 mkm); ko'ndalang chiziqsiz. Tarkibida <b>elastin</b> (desmozin va izodesmozin tutadi) va fibrillin oqsillari bor. Tarmoqlanib elastik to'r hosil qiladi, to'qimaga qayishqoqlik beradi (chin tovush boylamlari, elastik tip arteriya darchali membranalari). Orsein va rezorsin-fuksin bilan bo'yaladi.</li>
+              <li>Qalinligi 0,2–1 mkm (elastik boylamlarda bir necha mkm gacha); ko'ndalang chiziqsiz. Tarkibida <b>elastin</b> (desmozin va izodesmozin tutadi) va fibrillin oqsillari bor. Tarmoqlanib elastik to'r hosil qiladi, to'qimaga qayishqoqlik beradi (chin tovush boylamlari, elastik tip arteriya darchali membranalari). Orsein va rezorsin-fuksin bilan bo'yaladi.</li>
             </ul>
           </li>
           <li><b>Retikulyar (argirofil) tolalar:</b>
@@ -705,12 +706,12 @@ window.HISTO_Q_PART2 = [
         <ul>
           <li><b>Glikozaminoglikanlar (GAG — polisaxaridlar):</b>
             <ul>
-              <li><i>Sulfatlangan GAGlar:</i> <b>xondroitinsulfat</b> (tog'ay, teri, ko'zda), <b>dermatansulfat</b> (teri, paylar, tomir devorida), <b>keratansulfat</b> va <b>geparinsulfat</b> (bazal membranalarda).</li>
+              <li><i>Sulfatlangan GAGlar:</i> <b>xondroitinsulfat</b> (tog'ay, teri, ko'zda), <b>dermatansulfat</b> (teri, paylar, tomir devorida), <b>keratansulfat</b> (tog'ay, ko'z muguz pardasi) va <b>geparansulfat</b> (bazal membranalarda).</li>
               <li><i>Sulfatlanmagan GAG:</i> <b>gialuron kislotasi</b> (suvni bog'lab, asosiy moddaning qovushqoqligini va to'siqligini ta'minlaydi).</li>
             </ul>
           </li>
-          <li><b>Proteoglikanlar:</b> Sulfatlangan GAGlarning nofibrillyar oqsil o'qi bilan kovalent birikkan yirik makromolekulyar komplekslari (to'qima turgorini va suv muvozanatini ushlab turadi).</li>
-          <li><b>Glikoproteinlar (GP — 90–95% uglevodli):</b> <b>Fibronektin</b> (hujayrani kollagenga yopishtiruvchi), <b>laminin</b> (bazal membranada), <b>fibrillin</b> (mikrofibrillalar shakllantiruvchi), <b>xondronektin</b> (tog'ayda).</li>
+          <li><b>Proteoglikanlar (90–95% uglevod qismidan iborat):</b> Sulfatlangan GAGlarning nofibrillyar oqsil o'qi bilan kovalent birikkan yirik makromolekulyar komplekslari (to'qima turgorini va suv muvozanatini ushlab turadi).</li>
+          <li><b>Glikoproteinlar (GP — asosan oqsildan iborat, uglevod qismi kam):</b> <b>Fibronektin</b> (hujayrani kollagenga yopishtiruvchi), <b>laminin</b> (bazal membranada), <b>fibrillin</b> (mikrofibrillalar shakllantiruvchi), <b>xondronektin</b> (tog'ayda).</li>
         </ul>
 
         <h4>3. Funksional ahamiyati:</h4>
@@ -778,7 +779,7 @@ window.HISTO_Q_PART2 = [
 
         <h4>2. Turli tog'ay turlaridagi o'ziga xosliklar:</h4>
         <ul>
-          <li><b>Gialin tog'ay:</b> Ko'kimtir shishasimon; izogen guruhlar atrofida bazofil va oksifil zonalar bor; II tip kollagen. (Qari kishilarda kalsiy cho'kib <i>asbestli distrofiya</i>ga uchraydi).</li>
+          <li><b>Gialin tog'ay:</b> Ko'kimtir shishasimon; izogen guruhlar atrofida bazofil va oksifil zonalar bor; II tip kollagen. (Qari kishilarda proteoglikanlar kamayib, kollagen fibrillalar niqobsizlanishi natijasida <i>asbestli distrofiya</i> kuzatiladi; bundan tashqari kalsiy tuzlari cho'kib, tog'ay ohaklanadi).</li>
           <li><b>Elastik tog'ay:</b> Sarg'ish xira; hujayralarda yog' va glikogen kam; matritsda kollagendan tashqari zich <b>elastik tolalar to'ri</b> bor; <b>ohaklanmaydi</b>.</li>
           <li><b>Tolali tog'ay:</b> Pay-tog'ay o'tish joylarida; parallel yo'nalgan I tip kollagen tolalari orasida qator joylashgan yassi xondrotsitlar.</li>
         </ul>

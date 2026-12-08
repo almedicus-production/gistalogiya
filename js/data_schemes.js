@@ -1,6 +1,6 @@
 ﻿/**
  * RASMIY IMTIHON SXEMALARI VA DIAGRAMMALARI (83 TA SXEMA)
- * Manba: Rasmiy imtihon sxemalari (РЇРќ СЃС…РµРјР°.docx)
+ * Manba: Rasmiy imtihon sxemalari (ЯН схема.docx)
  * To'liq imtihon javoblari, belgilangan raqamlar va tuzilmalar tahlili
  * 2.2x High-Quality Bicubic yuqori aniqlikdagi rasmlar bilan
  */
@@ -103,7 +103,7 @@ window.HISTO_SCHEMES = [
         "question_uz":  "Taloq qizil pulpasining tarkibiy tuzilmalarini va qon aylanish xususiyatini ko\u0027rsating.",
         "question_cyr":  "Талоқ қизил пульпасининг таркибий тузилмаларини ва қон айланишини кўрсатинг.",
         "question_ru":  "Обозначьте структуры красной пульпы селезенки и особенности гемоциркуляции.",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eTaloq qizil pulpasi tuzilmalari:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Billrot iplari (pulpa iplari):\u003c/b\u003e Retikulyar to\u0027qima to\u0027ri bo\u0027lib, makrofaglar, eritrotsitlar va plazmositlar bilan to\u0027lgan.\u003cbr/\u003e• \u003cb\u003e2 - Venoz sinuslar:\u003c/b\u003e Keng lümenli teshikli endoteliyga ega venoz kapillyarlar.\u003cbr/\u003e• \u003cb\u003e3 - Qalamcha (penitsillyar) arteriolalari:\u003c/b\u003e Pulpa arteriyalaridan tarmoqlanuvchi mayda arteriolalar.\u003cbr/\u003e• \u003cb\u003e4 - Gilofli arteriolalar (ellipsoidlar):\u003c/b\u003e Makrofaglar qini bilan o\u0027ralgan kapillyaroldi tomirlari.\u003cbr/\u003e• \u003cb\u003e5 - Ochiq qon aylanishi:\u003c/b\u003e Qonning retikulyar stroma bo\u0027shliqlariga quyilishi qariydigan eritrotsitlarning utilizatsiyasini ta\u0027minlaydi.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Taloq qizil pulpasi tuzilmalari:</b><br/>• <b>1 - Billrot iplari (pulpa iplari):</b> Retikulyar to'qima to'ri bo'lib, makrofaglar, eritrotsitlar va plazmositlar bilan to'lgan.<br/>• <b>2 - Venoz sinuslar:</b> Keng bo'shliqli, endoteliotsitlari orasida tirqishlari bor endoteliyga ega venoz kapillyarlar.<br/>• <b>3 - Qalamcha (penitsillyar) arteriolalari:</b> Pulpa arteriyalaridan tarmoqlanuvchi mayda arteriolalar.<br/>• <b>4 - Gilofli arteriolalar (ellipsoidlar):</b> Makrofaglar qini bilan o'ralgan kapillyaroldi tomirlari.<br/>• <b>5 - Ochiq qon aylanishi:</b> Qonning retikulyar stroma bo'shliqlariga quyilishi qarigan eritrotsitlarning utilizatsiyasini ta'minlaydi.</div>",
         "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eҚизил пульпа тузилмалари:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Билльрот (пульпа) иплари:\u003c/b\u003e Ретикуляр тўр ва макрофаглар.\u003cbr/\u003e• \u003cb\u003e2 - Веноз синуслар:\u003c/b\u003e Эритроцитлар ўтувчи ёриқларга эга.\u003cbr/\u003e• \u003cb\u003e3 - Пеницилляр артериолалари.\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e4 - Эллипсоид (ғилофли) артериолалар.\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e5 - Фильтрация:\u003c/b\u003e Қари эритроцитлар утилизацияси.\u003c/div\u003e",
         "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСтруктуры красной пульпы селезенки:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Селезеночные тяжи (Бильрота):\u003c/b\u003e Ретикулярная строма с макрофагами и эритроцитами.\u003cbr/\u003e• \u003cb\u003e2 - Венозные синусы:\u003c/b\u003e Синусоидные сосуды с щелями между эндотелиоцитами.\u003cbr/\u003e• \u003cb\u003e3 - Пенициллярные артериолы.\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e4 - Эллипсоидные (гильзовые) капилляры:\u003c/b\u003e Окружены муфтами из макрофагов.\u003cbr/\u003e• \u003cb\u003e5 - Открытый кровоток:\u003c/b\u003e Секвестрация старых эритроцитов.\u003c/div\u003e",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
@@ -205,9 +205,9 @@ window.HISTO_SCHEMES = [
         "question_uz":  "6 raqami bilan nima belgilangan? Soch o\u0027sishini ta\u0027minlovchi matriks qayerda joylashgan?",
         "question_cyr":  "6 рақами билан нима белгиланган? Соч ўсишини таъминловчи тузилма қайси?",
         "question_ru":  "Что обозначено цифрой 6? Какая структура обеспечивает рост волоса?",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eSochning gistologik tuzilishi:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e6 raqami:\u003c/b\u003e Soch so\u0027rg\u0027ichi (papilla pili) - qon tomirlar va nervlarga boy biriktiruvchi to\u0027qima; sochni oziqlantiradi.\u003cbr/\u003e• \u003cb\u003eSoch o\u0027sishi:\u003c/b\u003e Soch lampochkasi (bulbus pili) va uning \u003cb\u003esoch matritsasi (matrix pili)\u003c/b\u003e poya hujayralari hisobiga ta\u0027minlanadi.\u003cbr/\u003e• Boshqa qismlar: soch poyasi (mag\u0027iz, po\u0027stloq, kutikula), ichki va tashqi epitelial ildiz qinlari va soch xaltachasi.\u003c/div\u003e",
-        "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСоч тузилиши:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e6 рақами:\u003c/b\u003e Соч сўрғичи (papilla pili) — қон томирли бириктирувчи тўқима бўлиб, сочни озиқлантиради.\u003cbr/\u003e• \u003cb\u003eСоч ўсиши:\u003c/b\u003e Соч лампаси ва унинг камбиал \u003cb\u003eсоч матрицаси (matrix pili)\u003c/b\u003e ҳисобига амалга ошади.\u003c/div\u003e",
-        "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСтроение волосяного фолликула:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003eЦифра 6:\u003c/b\u003e Волосяной сосочек (papilla pili) — трофика волоса.\u003cbr/\u003e• \u003cb\u003eРост волоса:\u003c/b\u003e Обеспечивает матрикс волосяной луковицы (matrix pili) — зона делящихся камбиальных клеток.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Sochning gistologik tuzilishi:</b><br/>• <b>6 raqami:</b> Sochni ko'taruvchi muskul (m. arrector pili) - silliq muskul tutami; qisqarganda sochni tikka qiladi va yog' bezi sekretini siqib chiqaradi. (Soch so'rg'ichi - papilla pili - 13 raqami bilan belgilangan: sochni oziqlantiruvchi tomirli biriktiruvchi to'qima.)<br/>• <b>Soch o'sishi:</b> Soch lampochkasi (bulbus pili) va uning <b>soch matritsasi (matrix pili)</b> poya hujayralari hisobiga ta'minlanadi.<br/>• Boshqa qismlar: soch poyasi (mag'iz, po'stloq, kutikula), ichki va tashqi epitelial ildiz qinlari va soch xaltachasi.</div>",
+        "answer_cyr":  "<div class='scheme-ans-content'><b>Соч тузилиши:</b><br/>• <b>6 рақами:</b> Сочни кўтарувчи мушак (m. arrector pili) — силлиқ мушак тутами; қисқарганда сочни тикка қилади ва ёғ бези секретини сиқиб чиқаради. (Соч сўрғичи — papilla pili — 13 рақами билан белгиланган.)<br/>• <b>Соч ўсиши:</b> Соч лампаси ва унинг камбиал <b>соч матрицаси (matrix pili)</b> ҳисобига амалга ошади.</div>",
+        "answer_ru":  "<div class='scheme-ans-content'><b>Строение волосяного фолликула:</b><br/>• <b>Цифра 6:</b> Мышца, поднимающая волос (m. arrector pili) — пучок гладких миоцитов; при сокращении выпрямляет волос и выдавливает секрет сальной железы. (Волосяной сосочек — papilla pili — обозначен цифрой 13.)<br/>• <b>Рост волоса:</b> Обеспечивает матрикс волосяной луковицы (matrix pili) — зона делящихся камбиальных клеток.</div>",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
     },
     {
@@ -467,7 +467,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  28,
-        "category":  "Umumiy gistologiya",
+        "category":  "Hazm qilish tizimi",
         "image":  "images/schemes/image24.png",
         "title":  "Emal sekretsiyasi jarayoni (Amelogenez).",
         "title_uz":  "Emal sekretsiyasi jarayoni (Amelogenez).",
@@ -494,9 +494,9 @@ window.HISTO_SCHEMES = [
         "question_uz":  "Tish pulpasi qavatlarini (odontoblastlar, Veyl zonasi, hujayraga boy, markaziy) ko\u0027rsating va ta\u0027riflang.",
         "question_cyr":  "Тиш пульпаси қаватларини кўрсатинг ва таърифланг.",
         "question_ru":  "Опишите 4 слоя пульпы зуба.",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eTish pulpasi qavatlari:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Odontoblastlar qavati:\u003c/b\u003e Dentin hosil qiluvchi hujayralar qavati.\u003cbr/\u003e• \u003cb\u003e2 - Veyl hujayrasiz zonasi:\u003c/b\u003e Yupqa oraliq, Rashkov nerv tolalari o\u0027tadi.\u003cbr/\u003e• \u003cb\u003e3 - Hujayralarga boy zona:\u003c/b\u003e Zich fibroblastlar va poya hujayralar.\u003cbr/\u003e• \u003cb\u003e4 - Markaziy pulpa:\u003c/b\u003e Yirik qon tomirlar va Rashkov nerv chigali.\u003c/div\u003e",
-        "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eПульпа қаватлари:\u003c/b\u003e\u003cbr/\u003e• 1 - Одонтобластлар қавати.\u003cbr/\u003e• 2 - Вейль ҳужайрасиз зонаси.\u003cbr/\u003e• 3 - Ҳужайраларга бой зона.\u003cbr/\u003e• 4 - Марказий пульпа (қон томирлар ва Рашков чигали).\u003c/div\u003e",
-        "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСлои пульпы зуба:\u003c/b\u003e\u003cbr/\u003e• 1 - Одонтобластический слой.\u003cbr/\u003e• 2 - Бесклеточная зона Вейля.\u003cbr/\u003e• 3 - Клеточная зона.\u003cbr/\u003e• 4 - Центральный слой с сосудами и сплетением Рашкова.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Tish pulpasi qavatlari:</b><br/>• <b>1 - Odontoblastlar qavati:</b> Dentin hosil qiluvchi hujayralar qavati.<br/>• <b>2 - Veyl hujayrasiz zonasi:</b> Yupqa oraliq qatlam; unda Rashkov nerv chigali (subodontoblastik chigal) va kapillyarlar to'ri joylashadi.<br/>• <b>3 - Hujayralarga boy zona:</b> Zich fibroblastlar va poya hujayralar.<br/>• <b>4 - Markaziy pulpa:</b> Yirik qon tomirlar va nerv tutamlari.</div>",
+        "answer_cyr":  "<div class='scheme-ans-content'><b>Пульпа қаватлари:</b><br/>• 1 - Одонтобластлар қавати.<br/>• 2 - Вейль ҳужайрасиз зонаси (Рашков нерв чигали).<br/>• 3 - Ҳужайраларга бой зона.<br/>• 4 - Марказий пульпа (йирик қон томирлар ва нерв тутамлари).</div>",
+        "answer_ru":  "<div class='scheme-ans-content'><b>Слои пульпы зуба:</b><br/>• 1 - Одонтобластический слой.<br/>• 2 - Бесклеточная зона Вейля (нервное сплетение Рашкова).<br/>• 3 - Клеточная зона.<br/>• 4 - Центральный слой с крупными сосудами и нервными стволиками.</div>",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
     },
     {
@@ -553,7 +553,7 @@ window.HISTO_SCHEMES = [
     {
         "id":  33,
         "category":  "Hazm qilish tizimi",
-        "image":  "images/schemes/image29.png",
+        "image":  "images/schemes/image30.png",
         "title":  "So\u0027lak bezi bo\u0027lakcha ichi naylari hujayralari (Chiziqli nay).",
         "title_uz":  "So\u0027lak bezi bo\u0027lakcha ichi naylari hujayralari (Chiziqli nay).",
         "title_cyr":  "Сўлак безининг бўлакчалар ичи чиқарув найларини ҳужайралари. Ушбу ҳужайралар қайси чиқарув найига тегишли? Тузилмаларни белгиланг.",
@@ -620,7 +620,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  37,
-        "category":  "Asab tizimi",
+        "category":  "Hazm qilish tizimi",
         "image":  "images/schemes/image34.png",
         "title":  "Me\u0027da muskul pardasi, pilorik sfinkter va Auerbax nerv chigali.",
         "title_uz":  "Me\u0027da muskul pardasi, pilorik sfinkter va Auerbax nerv chigali.",
@@ -638,7 +638,7 @@ window.HISTO_SCHEMES = [
     {
         "id":  38,
         "category":  "Hazm qilish tizimi",
-        "image":  "images/schemes/image35.png",
+        "image":  "images/schemes/image35_36.png",
         "title":  "Me\u0027daning fundal va pilorik qismlari solishtirma tavsifi.",
         "title_uz":  "Me\u0027daning fundal va pilorik qismlari solishtirma tavsifi.",
         "title_cyr":  "Меъданинг 2та турли қисмлари. Ушбу қисмларни фарқланг. Жавобингизни асослаб беринг.",
@@ -672,7 +672,7 @@ window.HISTO_SCHEMES = [
     {
         "id":  40,
         "category":  "Hazm qilish tizimi",
-        "image":  "images/schemes/image38.png",
+        "image":  "images/schemes/image38_39.png",
         "title":  "Ingichka ichak qismlari (12 barmoqli ichak va Yonbosh ichak).",
         "title_uz":  "Ingichka ichak qismlari (12 barmoqli ichak va Yonbosh ichak).",
         "title_cyr":  "Схемада ингичка ичакнинг 2та турли қисмлари берилган. Ушбу қисмларни аниқланг. Жавобингизни асослаб беринг.",
@@ -745,11 +745,11 @@ window.HISTO_SCHEMES = [
         "title_uz":  "Jigar bo\u0027lakchasi fragmenti. Disse bo\u0027shlig\u0027i.",
         "title_cyr":  "Жигар бўлакчасининг фрагменти. Тузилмаларни белгиланг. 6 рақами билан белгиланган тузилманинг тузилишини тушунтиринг.",
         "title_ru":  "Фрагмент печеночной дольки. Пространство Диссе и синусоид.",
-        "question":  "Jigar sinusoiti, gepatotsitlar va 6 raqamidagi Disse bo\u0027shlig\u0027i tuzilishini tushuntiring.",
-        "question_uz":  "Jigar sinusoiti, gepatotsitlar va 6 raqamidagi Disse bo\u0027shlig\u0027i tuzilishini tushuntiring.",
+        "question":  "Jigar sinusoidi, gepatotsitlar va 6 raqamidagi Disse bo'shlig'i tuzilishini tushuntiring.",
+        "question_uz":  "Jigar sinusoidi, gepatotsitlar va 6 raqamidagi Disse bo'shlig'i tuzilishini tushuntiring.",
         "question_cyr":  "Жигар синусоиди ва 6 рақамидаги Диссе бўшлиғи тузилишини тушунтиринг.",
         "question_ru":  "Опишите структуры синусоида печени и строение пространства Диссе (6).",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eJigar sinusoiti va Disse bo\u0027shlig\u0027i (6):\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003eDisse perisinusoidal bo\u0027shlig\u0027i:\u003c/b\u003e Sinusoid endoteliysi bilan gepatotsitlarning mikrovorsinkali plazmolemmasi orasidagi mikrotirqish.\u003cbr/\u003e• Qon plazmasi gepatotsitlar bilan bevosita almashinadi.\u003cbr/\u003e• Tarkibida \u003cb\u003eIto hujayralari (A vitamini depnosi va kollagen manbai)\u003c/b\u003e, Pit-hujayralar va retikulyar tolalar yotadi.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Jigar sinusoidi va Disse bo'shlig'i (6):</b><br/>• <b>Disse perisinusoidal bo'shlig'i:</b> Sinusoid endoteliysi bilan gepatotsitlarning mikrovorsinkali plazmolemmasi orasidagi mikrotirqish.<br/>• Qon plazmasi gepatotsitlar bilan bevosita almashinadi.<br/>• Tarkibida <b>Ito hujayralari (A vitamini deposi va kollagen manbai)</b>, Pit-hujayralar va retikulyar tolalar yotadi.</div>",
         "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eДиссе бўшлиғи (6):\u003c/b\u003e\u003cbr/\u003e• Синусоид эндотелийси ва гепатоцитлар микроворсинкалари орасидаги бўшлиқ.\u003cbr/\u003e• Таркибида Ито ҳужайралари (А витамини захираси) ва ретикуляр толалар жойлашган.\u003cbr/\u003e• Тўғридан-тўғри модда алмашинувини таъминлайди.\u003c/div\u003e",
         "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eПространство Диссе (6):\u003c/b\u003e\u003cbr/\u003e• Субмикроскопическое пространство между синусоидным эндотелием и микроворсинками гепатоцитов.\u003cbr/\u003e• Содержит клетки Ито (депо витамина А), ретикулярные волокна и плазму крови.\u003c/div\u003e",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
@@ -790,7 +790,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  47,
-        "category":  "Yurak-qon tomir tizimi",
+        "category":  "Hazm qilish tizimi",
         "image":  "images/schemes/image45.png",
         "title":  "Gepatotsit ultrastrukturasi va o\u0027t kapillyari hosil bo\u0027lishi.",
         "title_uz":  "Gepatotsit ultrastrukturasi va o\u0027t kapillyari hosil bo\u0027lishi.",
@@ -807,7 +807,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  48,
-        "category":  "Yurak-qon tomir tizimi",
+        "category":  "Siydik-tanosil tizimi",
         "image":  "images/schemes/image46.png",
         "title":  "Buyrakda qon aylanishi va \u0027Ajoyib tomirlar to\u0027ri\u0027 (Rete mirabile).",
         "title_uz":  "Buyrakda qon aylanishi va \u0027Ajoyib tomirlar to\u0027ri\u0027 (Rete mirabile).",
@@ -943,7 +943,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  56,
-        "category":  "Nafas olish tizimi",
+        "category":  "Siydik-tanosil tizimi",
         "image":  "images/schemes/image54.png",
         "title":  "Sut bezi alveolasi tuzilishi va sekretsiya mexanizmi.",
         "title_uz":  "Sut bezi alveolasi tuzilishi va sekretsiya mexanizmi.",
@@ -1079,7 +1079,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  64,
-        "category":  "Umumiy gistologiya",
+        "category":  "Sezgi a'zolari",
         "image":  "images/schemes/image62.png",
         "title":  "Tayoqchasimon va kolbachasimon fotoretseptorlar ultrastrukturasi.",
         "title_uz":  "Tayoqchasimon va kolbachasimon fotoretseptorlar ultrastrukturasi.",
@@ -1096,7 +1096,7 @@ window.HISTO_SCHEMES = [
     },
     {
         "id":  65,
-        "category":  "Umumiy gistologiya",
+        "category":  "Sezgi a'zolari",
         "image":  "images/schemes/image63.png",
         "title":  "Ko\u0027z muguz pardasi (Cornea) 5 ta qavati.",
         "title_uz":  "Ko\u0027z muguz pardasi (Cornea) 5 ta qavati.",
@@ -1327,7 +1327,7 @@ window.HISTO_SCHEMES = [
         "question_uz":  "Ichak vorsinkasining epiteliysi va stromasi (limfa sinusi, kapillyar, muskul)ni ayting.",
         "question_cyr":  "Ичак ворсинкаси эпителийси ва томирларини айтинг.",
         "question_ru":  "Обозначьте структуры ворсинки тонкой кишки.",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eIchak vorsinkasi:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Epiteliy:\u003c/b\u003e Cho\u0027tkasimon hoshiyali enterotsitlar (so\u0027rilish) va qadaxsimon hujayralar (shilliq).\u003cbr/\u003e• \u003cb\u003e2 - Markaziy limfa sinusi (xileus kapillyari):\u003c/b\u003e Yog\u0027lar (xilomikronlar) so\u0027riladi.\u003cbr/\u003e• \u003cb\u003e3 - Fenestratsiyalangan qon kapillyarlari:\u003c/b\u003e Oqsillar va uglevodlar so\u0027riladi.\u003cbr/\u003e• \u003cb\u003e4 - Silliq muskul tolalari:\u003c/b\u003e Vorsinkani qisqartirib, suyuqlikni haydaydi.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Ichak vorsinkasi:</b><br/>• <b>1 - Epiteliy:</b> Cho'tkasimon hoshiyali enterotsitlar (so'rilish) va qadaxsimon hujayralar (shilliq).<br/>• <b>2 - Markaziy limfa sinusi (sutsimon limfa kapillyari):</b> Yog'lar (xilomikronlar) so'riladi.<br/>• <b>3 - Fenestratsiyalangan qon kapillyarlari:</b> Aminokislotalar va monosaxaridlar (oqsil va uglevodlarning parchalanish mahsulotlari) so'riladi.<br/>• <b>4 - Silliq muskul tolalari:</b> Vorsinkani qisqartirib, suyuqlikni haydaydi.</div>",
         "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eИчак ворсинкаси:\u003c/b\u003e\u003cbr/\u003e• Чўткасимон энтероцитлар ва қадаҳсимон ҳужайралар.\u003cbr/\u003e• Марказий лимфа синуси (ёғлар сўрилади).\u003cbr/\u003e• Қон капиллярлари (оқсил ва углеводлар).\u003cbr/\u003e• Силлиқ мушак толалари.\u003c/div\u003e",
         "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eКишечная ворсинка:\u003c/b\u003e\u003cbr/\u003e• Каемчатые энтероциты и бокаловидные клетки.\u003cbr/\u003e• Центральный млечный синус (всасывание липидов).\u003cbr/\u003e• Сеть гемокапилляров (аминокислоты, глюкоза).\u003cbr/\u003e• Гладкие миоциты стромы.\u003c/div\u003e",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
@@ -1335,7 +1335,7 @@ window.HISTO_SCHEMES = [
     {
         "id":  79,
         "category":  "Umumiy gistologiya",
-        "image":  "images/schemes/image76.png",
+        "image":  "images/schemes/axoneme_9x2_2.svg",
         "title":  "Kiprikcha (Aksonema) ultrastrukturasi.",
         "title_uz":  "Kiprikcha (Aksonema) ultrastrukturasi.",
         "title_cyr":  "Расмдаги тузилмани аниқланг. Унинг таркибий қисмларини рақамлари билан айтинг.",
@@ -1378,7 +1378,7 @@ window.HISTO_SCHEMES = [
         "question_uz":  "Traxeya devorining A, B, C, D qavatlari (shilliq, shilliqosti, fibroz-tog\u0027ay, adventitsiya)ni ko\u0027rsating.",
         "question_cyr":  "Трахея деворининг 4 та пардасини (А-D) кўрсатинг.",
         "question_ru":  "Охарактеризуйте 4 оболочки трахеи: слизистую (А), подслизистую (В), волокнисто-хрящевую (С) и адвентицию (D).",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eTraxeya devori qavatlari:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003eA - Shilliq parda:\u003c/b\u003e Bir qavatli ko\u0027p qatorli xilpillovchi (kiprikli) epiteliy.\u003cbr/\u003e• \u003cb\u003eB - Shilliqosti pardasi:\u003c/b\u003e Traxeyaning murakkab aralash (oqsil-shilliq) bezlari joylashadi.\u003cbr/\u003e• \u003cb\u003eC - Fibroz-tog\u0027ay pardasi:\u003c/b\u003e Gialin tog\u0027aydan iborat C-simon taqasimon yarim halqalar; orqa devorida silliq muskul tolalari yotadi.\u003cbr/\u003e• \u003cb\u003eD - Adventitsial parda:\u003c/b\u003e Bo\u0027shashgan biriktiruvchi to\u0027qima.\u003c/div\u003e",
+        "answer_uz":  "<div class='scheme-ans-content'><b>Traxeya devori qavatlari:</b><br/>• <b>A - Shilliq parda:</b> Bir qavatli ko'p qatorli xilpillovchi (kiprikli) epiteliy.<br/>• <b>B - Shilliqosti pardasi:</b> Traxeyaning murakkab aralash (oqsil-shilliq) bezlari joylashadi.<br/>• <b>C - Fibroz-tog'ay pardasi:</b> Gialin tog'aydan iborat C-simon taqasimon yarim halqalar; orqa devorida silliq muskul tolalari yotadi.<br/>• <b>D - Adventitsial parda:</b> Siyrak tolali biriktiruvchi to'qima.</div>",
         "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eТрахея қаватлари:\u003c/b\u003e\u003cbr/\u003e• А - Бир қаватли кўп қаторли хилпилловчи эпителий.\u003cbr/\u003e• В - Шиллиқости асоси ва аралаш безлар.\u003cbr/\u003e• С - Гиалин тоғайли С-симон ярим халқалар.\u003cbr/\u003e• D - Адвентиция.\u003c/div\u003e",
         "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eОболочки трахеи:\u003c/b\u003e\u003cbr/\u003e• А - Слизистая оболочка (многорядный реснитчатый эпителий).\u003cbr/\u003e• В - Подслизистая основа со смешанными железами.\u003cbr/\u003e• С - Волокнисто-хрящевая (С-образные кольца гиалинового хряща).\u003cbr/\u003e• D - Адвентиция.\u003c/div\u003e",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
@@ -1386,7 +1386,7 @@ window.HISTO_SCHEMES = [
     {
         "id":  82,
         "category":  "Hazm qilish tizimi",
-        "image":  "images/schemes/image79.png",
+        "image":  "images/schemes/tooth_cap_stage_micro.jpg",
         "title":  "Tish kurtagi rivojlanishining qopqoqcha (shlyapka) bosqichi.",
         "title_uz":  "Tish kurtagi rivojlanishining qopqoqcha (shlyapka) bosqichi.",
         "title_cyr":  "Расмда тиш куртаги ривожланишининг қайси босқичи кўрсатилган? Тузилмаларни белгиланг.",
@@ -1395,9 +1395,9 @@ window.HISTO_SCHEMES = [
         "question_uz":  "Tish kurtagi rivojlanishining qaysi bosqichi berilgan (shlyapka/qopqoqcha) va uning tarkibiy qismlarini ayting.",
         "question_cyr":  "Тиш куртагининг қопқоқча (шляпка) босқичи тузилмаларини кўрсатинг.",
         "question_ru":  "Какая стадия развития зуба изображена (стадия \u0027шапочки\u0027)?",
-        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eTish kurtagi - Qopqoqcha (Shlyapka) bosqichi:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Emal a\u0027zosi:\u003c/b\u003e Jag\u0027 epitelial plastinkasidan o\u0027sib kirgan epitelial bo\u0027rtiq botiqlashib shlyapka shakliga kiradi.\u003cbr/\u003e• \u003cb\u003e2 - Tish so\u0027rg\u0027ichi:\u003c/b\u003e Emal a\u0027zosi ostidagi zich embrional mezenxima to\u0027plami (bo\u0027lg\u0027usi dentin va pulpa).\u003cbr/\u003e• \u003cb\u003e3 - Tish qopchasi:\u003c/b\u003e Kurtakni o\u0027rab turuvchi mezenxima qobig\u0027i (bo\u0027lg\u0027usi sement va periodont).\u003c/div\u003e",
-        "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eШляпка (қопқоқча) босқичи:\u003c/b\u003e\u003cbr/\u003e• 1 - Эмаль аъзоси.\u003cbr/\u003e• 2 - Тиш сўрғичи (дентин ва пульпа манбаи).\u003cbr/\u003e• 3 - Тиш қопчаси (цемент ва периодонт).\u003c/div\u003e",
-        "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСтадия \u0027шапочки\u0027:\u003c/b\u003e\u003cbr/\u003e• 1 - Эмалевый орган.\u003cbr/\u003e• 2 - Зубной сосочек (источник дентина и пульпы).\u003cbr/\u003e• 3 - Зубной мешочек (источник цемента и периодонта).\u003c/div\u003e",
+        "answer_uz":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eTish kurtagi - Qopqoqcha (Shlyapka) bosqichi:\u003c/b\u003e\u003cbr/\u003e• \u003cb\u003e1 - Emal a\u0027zosi:\u003c/b\u003e Jag\u0027 epitelial plastinkasidan o\u0027sib kirgan epitelial bo\u0027rtiq botiqlashib shlyapka shakliga kiradi.\u003cbr/\u003e• \u003cb\u003e2 - Tish so\u0027rg\u0027ichi:\u003c/b\u003e Emal a\u0027zosi ostidagi zich embrional mezenxima to\u0027plami (bo\u0027lg\u0027usi dentin va pulpa).\u003cbr/\u003e• \u003cb\u003e3 - Tish qopchasi:\u003c/b\u003e Kurtakni o\u0027rab turuvchi mezenxima qobig\u0027i (bo\u0027lg\u0027usi sement va periodont).\u003cbr/\u003e\u003csmall class=\u0027img-credit\u0027\u003e\u003ca href=\u0027https://commons.wikimedia.org/wiki/File:Capstage11-23-05.jpg\u0027 target=\u0027_blank\u0027 rel=\u0027noopener\u0027\u003eMikrofoto: Dozenist, Wikimedia Commons, CC BY-SA 3.0 (raqamlar qo\u0027shilgan).\u003c/a\u003e\u003c/small\u003e\u003c/div\u003e",
+        "answer_cyr":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eШляпка (қопқоқча) босқичи:\u003c/b\u003e\u003cbr/\u003e• 1 - Эмаль аъзоси.\u003cbr/\u003e• 2 - Тиш сўрғичи (дентин ва пульпа манбаи).\u003cbr/\u003e• 3 - Тиш қопчаси (цемент ва периодонт).\u003cbr/\u003e\u003csmall class=\u0027img-credit\u0027\u003e\u003ca href=\u0027https://commons.wikimedia.org/wiki/File:Capstage11-23-05.jpg\u0027 target=\u0027_blank\u0027 rel=\u0027noopener\u0027\u003eМикрофото: Dozenist, Wikimedia Commons, CC BY-SA 3.0 (рақамлар қўшилган).\u003c/a\u003e\u003c/small\u003e\u003c/div\u003e",
+        "answer_ru":  "\u003cdiv class=\u0027scheme-ans-content\u0027\u003e\u003cb\u003eСтадия \u0027шапочки\u0027:\u003c/b\u003e\u003cbr/\u003e• 1 - Эмалевый орган.\u003cbr/\u003e• 2 - Зубной сосочек (источник дентина и пульпы).\u003cbr/\u003e• 3 - Зубной мешочек (источник цемента и периодонта).\u003cbr/\u003e\u003csmall class=\u0027img-credit\u0027\u003e\u003ca href=\u0027https://commons.wikimedia.org/wiki/File:Capstage11-23-05.jpg\u0027 target=\u0027_blank\u0027 rel=\u0027noopener\u0027\u003eМикрофото: Dozenist, Wikimedia Commons, CC BY-SA 3.0 (добавлены цифры).\u003c/a\u003e\u003c/small\u003e\u003c/div\u003e",
         "notes":  "Rasmiy imtihon sxemasi. Barcha belgilangan raqam va tuzilmalarni aniqlang."
     },
     {

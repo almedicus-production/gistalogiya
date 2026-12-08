@@ -348,7 +348,7 @@ window.HISTO_Q_PART4 = [
 <ul>
 <li><b>Morfologik (o'simtalari soniga ko'ra):</b>
   <ul>
-  <li><i>Unipolyar (bir o'simtali):</i> Faqat bitta aksonga ega (katta yoshli odamda uchramaydi, faqat embrion neyroblastlarida).</li>
+  <li><i>Unipolyar (bir o'simtali):</i> Faqat bitta aksonga ega (asosan embrion neyroblastlariga xos; katta yoshli odamda deyarli uchramaydi).</li>
   <li><i>Bipolyar (ikki o'simtali):</i> Bitta akson va bitta dendrit tutadi (ko'z to'r pardasi, eshituv/muvozanat gangliylari, hidlov retseptorlari).</li>
   <li><i>Psevdounipolyar (yolg'on bir o'simtali):</i> Orqa miya va bosh miya sezuvchi tugunlarida joylashadi; tanadan umumiy o'simta chiqib, «T» shaklida bitta akson va bitta dendritga ajraladi.</li>
   <li><i>Multipolyar (ko'p o'simtali):</i> Bitta akson va ko'plab shoxlangan dendritlari bor — odam organizmida eng keng tarqalgan turi (shakli bo'yicha: piramidasimon, yulduzsimon, noksimon/Purkine, donacha va b.).</li>
@@ -418,7 +418,7 @@ window.HISTO_Q_PART4 = [
 <ul>
 <li><b>Joylashishi (sitotopografiyasi) bo'yicha:</b> Aksodendritik (akson-dendrit), aksosomatik (akson-tana), aksoaksonal (akson-akson).</li>
 <li><b>Impuls o'tkazish usuliga ko'ra:</b> <b>Kimyoviy</b> (mediator orqali — odamda asosiy, bir tomonlama o'tkazadi) va <b>Elektr</b> (tirqishsimon birikish — 2–4 nm bo'shliq orqali ionlar ikki tomonga o'tadi).</li>
-<li><b>Funksiyasiga ko'ra:</b> <b>Qo'zg'atuvchi</b> (ko'pchilik aksodendritik) va <b>Tormozlovchi</b> (ko'p aksosomatik, barcha aksoaksonal).</li>
+<li><b>Funksiyasiga ko'ra:</b> <b>Qo'zg'atuvchi</b> (ko'pchilik aksodendritik) va <b>Tormozlovchi</b> (ko'pchilik aksosomatik va aksoaksonal).</li>
 <li><b>Mediator turiga ko'ra:</b> Xolinergik (atsetilxolin), adrenergik/monoaminergik (noradrenalin, dofamin, serotonin), peptidergik (endorfin, enkefalin), purinergik (ATF), aminokislotali (glutamat, glitsin, GAMK).</li>
 </ul>
 <h4>2. Kimyoviy sinapsning tuzilishi</h4>
@@ -530,11 +530,11 @@ window.HISTO_Q_PART4 = [
 <h4>2. Asosiy turlari, joylashishi va vazifalari</h4>
 <table class="cmp-table">
 <tr><th>Nomi</th><th>Joylashishi</th><th>Tuzilish xususiyati</th><th>Vazifasi (sezadigan ta'sir)</th></tr>
-<tr><td><b>Fater-Pachini plastinkasimon tanachalari</b></td><td>Teri dermasining chuqur qavati (barmoqlar), ichki a'zolar, qorin parda</td><td>Yirik oval (1–3 mm). Ichki kolbada 80 tagacha yarim oysimon Shvann halqasi; tashqi kolbada 60 tagacha konsentrik kollagen-fibroblast plastinkalari.</td><td>Kuchli <b>bosim, vibratsiya</b> va og'riq</td></tr>
+<tr><td><b>Fater-Pachini plastinkasimon tanachalari</b></td><td>Teri dermasining chuqur qavati (barmoqlar), ichki a'zolar, qorin parda</td><td>Yirik oval (1–3 mm). Ichki kolbada 80 tagacha yarim oysimon Shvann halqasi; tashqi kolbada 60 tagacha konsentrik kollagen-fibroblast plastinkalari.</td><td>Kuchli <b>bosim va vibratsiya</b> (tez moslashuvchi mexanoretseptor)</td></tr>
 <tr><td><b>Meyssner (taktil) tanachalari</b></td><td>Derma so'rg'ichli qavati (barmoq uchlari, lab, qovoq, ko'krak so'rg'ichi)</td><td>Oval (50–100 mkm), teriga perpendikulyar. Ichida ko'ndalang qavatma-qavat Shvann (taktil) hujayralari, atrofida elastik tolali kapsula.</td><td>Nozik <b>taktil sezgi</b> (tegish, yengil bosim)</td></tr>
 <tr><td><b>Ruffini tanachalari</b></td><td>Dermada (tovon), bo'g'im kapsulalarida</td><td>Urchuqsimon (2 mm gacha), kollagen tolalar orasida shoxlangan terminallar va yupqa kapsula.</td><td><b>Mexanoretseptor</b> (cho'zilish) va <b>issiqlik</b></td></tr>
 <tr><td><b>Krauze kolbalari va Genital tanachalar</b></td><td>Qovoq shilliq pardasi, til, tashqi jinsiy a'zolar</td><td>Kichik dumaloq, yupqa kapsula ichida o'q silindr shoxchalari va glial hujayralar.</td><td>Mexanoretseptor (Krauze — shuningdek <b>sovuq</b>)</td></tr>
-<tr><td><b>Nerv-mushak va nerv-pay (Golji) urchug'lari</b></td><td>Skelet mushaklari va paylar</td><td>Kapsula ichida intrafuzal tolalar (yadro xaltali/zanjirli) va aylanaspiral/shingilsimon oxirlar; paylarda kollagen tutamlari.</td><td><b>Proprioretseptor</b> (mushak cho'zilishi va tarangligini boshqarish)</td></tr>
+<tr><td><b>Nerv-mushak urchug'lari va nerv-pay (Golji pay a'zolari)</b></td><td>Skelet mushaklari va paylar</td><td>Kapsula ichida intrafuzal tolalar (yadro xaltali/zanjirli) va aylanaspiral/shingilsimon oxirlar; paylarda kollagen tutamlari.</td><td><b>Proprioretseptor</b> (mushak cho'zilishi va tarangligini boshqarish)</td></tr>
 </table>
 </div>
     `
@@ -553,7 +553,7 @@ window.HISTO_Q_PART4 = [
 <tr><th>Mezon</th><th>Retseptor (sezuvchi / afferent) nerv oxirlari</th><th>Effektor (harakatlantiruvchi va sekretor / efferent) nerv oxirlari</th></tr>
 <tr><td><b>Kelib chiqishi</b></td><td>Sezuvchi (psevdounipolyar / bipolyar) neyronlarning <b>dendrit</b> oxirlari.</td><td>Harakatlantiruvchi (motoneyron) yoki vegetativ neyronlarning <b>akson</b> oxirlari.</td></tr>
 <tr><td><b>Impuls yo'nalishi</b></td><td>Periferiyadan (to'qima va a'zolardan) markazga (MNTga).</td><td>Markazdan (MNTdan) periferiyadagi ishchi hujayralarga (mushak, bez).</td></tr>
-<tr><td><b>Turlari</b></td><td>1) <b>Erkin</b> (og'riq, harorat, Merkel menisklari);<br>2) <b>Erkin bo'lmagan kapsulasiz</b>;<br>3) <b>Erkin bo'lmagan kapsulali</b> (Fater-Pachini, Meyssner, Ruffini, Krauze, nerv-mushak/pay urchug'lari).</td><td>1) <b>Harakatlantiruvchi</b> (skelet mushagida nerv-mushak sinapsi / motor blyashka; silliq mushakda varikoz kengaymalar);<br>2) <b>Sekretor</b> (ekzokrin bezlarda nerv-bez oxirlari).</td></tr>
+<tr><td><b>Turlari</b></td><td>1) <b>Erkin</b> (og'riq, harorat, Merkel menisklari);<br>2) <b>Erkin bo'lmagan kapsulasiz</b>;<br>3) <b>Erkin bo'lmagan kapsulali</b> (Fater-Pachini, Meyssner, Ruffini, Krauze, nerv-mushak urchug'lari, Golji pay a'zolari).</td><td>1) <b>Harakatlantiruvchi</b> (skelet mushagida nerv-mushak sinapsi / motor blyashka; silliq mushakda varikoz kengaymalar);<br>2) <b>Sekretor</b> (ekzokrin bezlarda nerv-bez oxirlari).</td></tr>
 <tr><td><b>Tuzilishi</b></td><td>Kapsulali xillarida o'q silindr + Shvann (ichki kolba) + biriktiruvchi to'qima kapsulasi bor; sinaptik pufakchalari yo'q.</td><td>Kimyoviy sinaps tuzilishida: presinaptik qutb (akson oxirida mediator pufakchalar — atsetilxolin yoki noradrenalin) + sinaps bo'shlig'i + postsinaptik membrana (mushak sarkolemmasi / bez membranasi).</td></tr>
 </table>
 </div>
