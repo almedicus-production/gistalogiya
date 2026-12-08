@@ -127,6 +127,9 @@
       microscopePhoto: "Mikroskop fotosurati",
       atlasDiagram: "Atlas sxemasi",
       prev: "Oldingi",
+      seqPrevQ: "Oldingi savol", seqNextQ: "Keyingi savol", seqPrevC: "Oldingi masala", seqNextC: "Keyingi masala",
+      jumpQ: "Savolga o'tish", jumpC: "Masalaga o'tish",
+      viewMicro: "Mikroskop", viewAtlas: "Atlas", noAtlas: "Bu preparatning atlas rasmi yo'q",
       next: "Keyingi",
       close: "Yopish",
       mastered: "O'zlashtirildi",
@@ -189,6 +192,9 @@
       microscopePhoto: "Микроскоп фотосурати",
       atlasDiagram: "Атлас схемаси",
       prev: "Олдинги",
+      seqPrevQ: "Олдинги савол", seqNextQ: "Кейинги савол", seqPrevC: "Олдинги масала", seqNextC: "Кейинги масала",
+      jumpQ: "Саволга ўтиш", jumpC: "Масалага ўтиш",
+      viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Бу препаратнинг атлас расми йўқ",
       next: "Кейинги",
       close: "Ёпиш",
       mastered: "Ўзлаштирилди",
@@ -251,6 +257,9 @@
       microscopePhoto: "Микрофотография",
       atlasDiagram: "Схема атласа",
       prev: "Предыдущий",
+      seqPrevQ: "Предыдущий вопрос", seqNextQ: "Следующий вопрос", seqPrevC: "Предыдущая задача", seqNextC: "Следующая задача",
+      jumpQ: "Перейти к вопросу", jumpC: "Перейти к задаче",
+      viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Для этого препарата нет рисунка из атласа",
       next: "Следующий",
       close: "Закрыть",
       mastered: "Освоено",
@@ -313,6 +322,9 @@
       microscopePhoto: "Micrograph Photo",
       atlasDiagram: "Atlas Diagram",
       prev: "Previous",
+      seqPrevQ: "Previous question", seqNextQ: "Next question", seqPrevC: "Previous case", seqNextC: "Next case",
+      jumpQ: "Go to question", jumpC: "Go to case",
+      viewMicro: "Microscope", viewAtlas: "Atlas", noAtlas: "No atlas drawing for this slide",
       next: "Next",
       close: "Close",
       mastered: "Mastered",
@@ -866,7 +878,8 @@
   };
 
   function hasAtlas(prepId) {
-    return (window.HISTO_ATLAS_IMAGES && !!window.HISTO_ATLAS_IMAGES[prepId]);
+    if (window.HISTO_ATLAS_IMAGES && window.HISTO_ATLAS_IMAGES[prepId]) return true;
+    return Array.isArray(window.HISTO_ATLAS_IDS) && window.HISTO_ATLAS_IDS.indexOf(Number(prepId)) !== -1;
   }
 
   // Answer container reveal helper
@@ -914,6 +927,69 @@
   // TAB 1: NAZARIY SAVOLLAR (THEORY QUESTIONS)
   // JAVOBLAR TO'LIQ VA ANIQ KO'RINADI, HECH QANDAY BUZILISHLARSIZ
   // --------------------------------------------------------
+  // --------------------------------------------------------
+  // SAVOL / MASALA KETMA-KETLIGI: raqam bilan o'tish va oldingi/keyingi tugmalari
+  // --------------------------------------------------------
+  function seqJumpHtml(kind, filtered) {
+    if (filtered.length < 2) return '';
+    const tab = kind === 'q' ? 'questions' : 'cases';
+    const label = t(kind === 'q' ? 'jumpQ' : 'jumpC');
+    return `<nav class="seq-jump" aria-label="${label}">
+        <span class="seq-jump-label">${label}:</span>
+        <div class="seq-jump-list">${filtered.map(it => `<button type="button" class="seq-jump-btn ${isMastered(tab, it.id) ? 'is-done' : ''}" data-seq-kind="${kind}" data-seq-id="${it.id}">${it.id}</button>`).join('')}</div>
+      </nav>`;
+  }
+
+  function seqNavHtml(kind, filtered, idx) {
+    const prev = filtered[idx - 1];
+    const next = filtered[idx + 1];
+    const prevLabel = t(kind === 'q' ? 'seqPrevQ' : 'seqPrevC');
+    const nextLabel = t(kind === 'q' ? 'seqNextQ' : 'seqNextC');
+    return `<nav class="seq-nav" aria-label="${prevLabel} / ${nextLabel}">
+        ${prev ? `<button type="button" class="seq-btn" data-seq-kind="${kind}" data-seq-id="${prev.id}">${ICONS.chevLeft}<span>${prevLabel}</span></button>` : '<span></span>'}
+        <span class="seq-pos">${idx + 1} / ${filtered.length}</span>
+        ${next ? `<button type="button" class="seq-btn seq-btn-next" data-seq-kind="${kind}" data-seq-id="${next.id}"><span>${nextLabel}</span>${ICONS.chevRight}</button>` : '<span></span>'}
+      </nav>`;
+  }
+
+  function goToSeqItem(kind, id) {
+    const sel = '#card-' + kind + '-' + id;
+    let el = document.querySelector(sel);
+    if (!el) {
+      const ids = (state.seqIds && state.seqIds[kind]) || [];
+      const pos = ids.indexOf(id);
+      if (pos < 0) return;
+      state.pageLimit = Math.ceil((pos + 1) / 25) * 25;
+      renderCurrentTab();
+      el = document.querySelector(sel);
+      if (!el) return;
+    }
+    const header = document.querySelector('.site-header');
+    const offset = (header ? header.getBoundingClientRect().bottom : 0) + 10;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const delta = el.getBoundingClientRect().top - offset;
+    // Uzoq sakrashlar bir zumda, qo'shni kartaga esa silliq o'tadi
+    const far = Math.abs(delta) > window.innerHeight * 2.5;
+    // Kartalar content-visibility:auto bilan chiziladi: balandliklar ko'ringanda aniqlashadi,
+    // shuning uchun joyni bir necha marta qayta o'lchab to'g'rilaymiz
+    const settle = (tries) => {
+      const d = el.getBoundingClientRect().top - offset;
+      if (Math.abs(d) <= 2 || tries <= 0) return;
+      window.scrollTo({ top: window.scrollY + d, behavior: 'instant' });
+      requestAnimationFrame(() => settle(tries - 1));
+    };
+    if (reduce || far) {
+      window.scrollTo({ top: window.scrollY + delta, behavior: 'instant' });
+      requestAnimationFrame(() => settle(8));
+    } else {
+      window.scrollTo({ top: window.scrollY + delta, behavior: 'smooth' });
+      setTimeout(() => settle(8), 650);
+    }
+    el.classList.remove('seq-flash');
+    void el.offsetWidth;
+    el.classList.add('seq-flash');
+  }
+
   function renderQuestions() {
     const list = window.HISTO_QUESTIONS || [];
     const filtered = list.filter(item => {
@@ -930,9 +1006,11 @@
     }
 
     const visibleItems = filtered.slice(0, state.pageLimit);
-    let html = `<div class="cards-grid">`;
+    state.seqIds = state.seqIds || {};
+    state.seqIds.q = filtered.map(x => x.id);
+    let html = seqJumpHtml('q', filtered) + `<div class="cards-grid">`;
 
-    visibleItems.forEach(item => {
+    visibleItems.forEach((item, idx) => {
       const isFav = (state.favorites.questions || []).includes(item.id);
       const isLearned = isMastered('questions', item.id);
       
@@ -957,10 +1035,10 @@
       const qCategory = localizeText(item.category);
 
       html += `
-        <div class="item-card ${isLearned ? 'mastered' : ''}" id="card-q-${item.id}">
+        <div class="item-card seq-card ${isLearned ? 'mastered' : ''}" id="card-q-${item.id}">
           <div class="card-header-bar">
             <div class="card-meta">
-              <span class="badge-id">#${qBadge} ${item.id}</span>
+              <span class="badge-id">${qBadge} ${item.id}</span>
               <span class="badge-cat">${qCategory}</span>
             </div>
             <div class="card-tools">
@@ -987,6 +1065,7 @@
               </button>
             </div>
           </div>
+          ${seqNavHtml('q', filtered, idx)}
         </div>
       `;
     });
@@ -1035,9 +1114,11 @@
     }
 
     const visibleItems = filtered.slice(0, state.pageLimit);
-    let html = `<div class="cards-grid">`;
+    state.seqIds = state.seqIds || {};
+    state.seqIds.c = filtered.map(x => x.id);
+    let html = seqJumpHtml('c', filtered) + `<div class="cards-grid">`;
 
-    visibleItems.forEach(item => {
+    visibleItems.forEach((item, idx) => {
       const isFav = (state.favorites.cases || []).includes(item.id);
       const isLearned = isMastered('cases', item.id);
       
@@ -1081,10 +1162,10 @@
       const caseCategory = localizeText(item.category || 'Klinik Masala');
 
       html += `
-        <div class="item-card ${isLearned ? 'mastered' : ''}" id="card-c-${item.id}">
+        <div class="item-card seq-card ${isLearned ? 'mastered' : ''}" id="card-c-${item.id}">
           <div class="card-header-bar">
             <div class="card-meta">
-              <span class="badge-id">#${caseBadge} ${item.id}</span>
+              <span class="badge-id">${caseBadge} ${item.id}</span>
               <span class="badge-cat">${caseCategory}</span>
             </div>
             <div class="card-tools">
@@ -1124,6 +1205,7 @@
               </button>
             </div>
           </div>
+          ${seqNavHtml('c', filtered, idx)}
         </div>
       `;
     });
@@ -2063,33 +2145,14 @@
           
           <!-- Desktop controls in header -->
           <div class="lightbox-tools-desktop">
-            <button class="lightbox-btn" id="btnPrevSlide" title="${t('prev')}">${ICONS.chevLeft} ${t('prev')}</button>
-            <span style="color:#94a3b8; font-size:0.85rem; font-weight:700;">${currentIdx + 1} / ${list.length}</span>
-            <button class="lightbox-btn" id="btnNextSlide" title="${t('next')}">${t('next')} ${ICONS.chevRight}</button>
-            <div style="width:1px; height:24px; background:rgba(255,255,255,0.15); margin:0 4px;"></div>
-            ${hasAt ? `
-            <button class="lightbox-btn" id="btnToggleMode" style="background:${currentMode === 'micro' ? '#0284c7' : '#10b981'}; font-weight:bold;">
-              ${currentMode === 'micro' ? `${ICONS.microscope} ${t('microscopePhoto')}` : `${ICONS.book} ${t('atlasDiagram')}`}
-            </button>
-            ` : ''}
-            <button class="lightbox-btn" id="btnZoomIn" title="${t('zoom')}">${ICONS.zoomIn}</button>
-            <button class="lightbox-btn" id="btnZoomOut" title="${t('zoomOut')}">${ICONS.zoomOut}</button>
-            <button class="lightbox-btn" id="btnZoomReset" title="${t('resetZoom')}">${ICONS.reset} <span id="desktopZoomPct">${Math.round(zoomLevel * 100)}%</span></button>
-            <button class="lightbox-btn" id="btnToggleInfo" style="background:${isInfoOpen ? '#0284c7' : 'rgba(255,255,255,0.1)'};">${ICONS.book} ${t('showDetails')}</button>
-            <button class="lightbox-btn" style="background:#ef4444; color:#fff;" id="btnCloseSlide">${ICONS.close}</button>
+            <button class="lightbox-btn lb-info ${isInfoOpen ? 'is-on' : ''}" id="btnToggleInfo" aria-pressed="${isInfoOpen}">${ICONS.book} ${t('showDetails')}</button>
+            <button class="lightbox-btn lb-close" id="btnCloseSlide" title="${t('close')}" aria-label="${t('close')}">${ICONS.close}</button>
           </div>
 
           <!-- Mobile controls in header -->
           <div class="lightbox-tools-mobile">
-            ${hasAt ? `
-            <button class="lightbox-btn" id="btnMobileToggleMode" style="background:${currentMode === 'micro' ? '#0284c7' : '#10b981'}; padding:6px 10px;" title="Rejim">
-              ${currentMode === 'micro' ? ICONS.microscope : ICONS.book}
-            </button>
-            ` : ''}
-            <button class="lightbox-btn" id="btnMobileZoomIn" style="background:#0284c7; color:#fff; padding:6px 10px;" title="${t('zoom')}">${ICONS.zoomIn}</button>
-            <button class="lightbox-btn" id="btnMobileZoomOut" style="background:rgba(255,255,255,0.12); color:#fff; padding:6px 10px;" title="${t('zoomOut')}">${ICONS.zoomOut}</button>
-            <button class="lightbox-btn" id="btnMobileToggleInfo" style="background:${isInfoOpen ? '#0284c7' : 'rgba(255,255,255,0.12)'}; padding:6px 10px;" title="Tavsif">${ICONS.book}</button>
-            <button class="lightbox-btn" style="background:#ef4444; color:#fff; padding:6px 10px;" id="btnMobileCloseSlide">${ICONS.close}</button>
+            <button class="lightbox-btn lb-info ${isInfoOpen ? 'is-on' : ''}" id="btnMobileToggleInfo" aria-pressed="${isInfoOpen}" title="${t('showDetails')}">${ICONS.book}<span class="lb-info-text">${t('showDetails')}</span></button>
+            <button class="lightbox-btn lb-close" id="btnMobileCloseSlide" title="${t('close')}" aria-label="${t('close')}">${ICONS.close}</button>
           </div>
         </div>
 
@@ -2124,21 +2187,21 @@
             ${ICONS.lightning} ${t('doubleTapHint')}
           </div>
 
-          <!-- Elevated Floating Glass Dock -->
+          <!-- Mikroskop / Atlas almashtirgich -->
+          <div class="lb-mode-seg" role="group" aria-label="${t('viewMicro')} / ${t('viewAtlas')}">
+            <button type="button" class="lb-mode-btn ${currentMode === 'micro' ? 'active' : ''}" id="btnModeMicro" aria-pressed="${currentMode === 'micro'}">${ICONS.microscope}<span>${t('viewMicro')}</span></button>
+            <button type="button" class="lb-mode-btn ${currentMode === 'atlas' ? 'active' : ''}" id="btnModeAtlas" aria-pressed="${currentMode === 'atlas'}" ${hasAt ? '' : `disabled title="${t('noAtlas')}"`}>${ICONS.book}<span>${t('viewAtlas')}</span></button>
+          </div>
+
+          <!-- Pastki boshqaruv paneli -->
           <div class="lightbox-floating-dock" id="lightboxDock">
-            <button class="lightbox-dock-btn" id="btnDockPrev" title="${t('prev')}">${ICONS.chevLeft}</button>
+            <button class="lightbox-dock-btn" id="btnDockPrev" title="${t('prev')}" aria-label="${t('prev')}">${ICONS.chevLeft}</button>
             <span class="lightbox-dock-indicator">${currentIdx + 1} / ${list.length}</span>
-            <button class="lightbox-dock-btn" id="btnDockNext" title="${t('next')}">${ICONS.chevRight}</button>
+            <button class="lightbox-dock-btn" id="btnDockNext" title="${t('next')}" aria-label="${t('next')}">${ICONS.chevRight}</button>
             <div class="lightbox-dock-divider"></div>
-            ${hasAt ? `
-            <button class="lightbox-dock-btn" id="btnDockToggleMode" title="Ko'rinish" style="width:auto; padding:0 12px; border-radius:20px; font-size:0.8rem; font-weight:700; background:${currentMode === 'micro' ? '#0284c7' : '#10b981'}; gap:5px;">
-              ${currentMode === 'micro' ? `${ICONS.microscope} Mikroskop` : `${ICONS.book} Atlas`}
-            </button>
-            <div class="lightbox-dock-divider"></div>
-            ` : ''}
-            <button class="lightbox-dock-btn" id="btnDockZoomIn" title="${t('zoom')}" style="background:#0284c7;">${ICONS.zoomIn}</button>
-            <button class="lightbox-dock-btn" id="btnDockZoomReset" title="${t('resetZoom')}" style="width:auto; padding:0 10px; border-radius:20px; font-size:0.78rem; font-weight:700; gap:4px;">${ICONS.reset} <span id="dockZoomPct">${Math.round(zoomLevel * 100)}%</span></button>
-            <button class="lightbox-dock-btn" id="btnDockZoomOut" title="${t('zoomOut')}">${ICONS.zoomOut}</button>
+            <button class="lightbox-dock-btn" id="btnDockZoomOut" title="${t('zoomOut')}" aria-label="${t('zoomOut')}">${ICONS.zoomOut}</button>
+            <button class="lightbox-dock-btn lb-zoom-pct" id="btnDockZoomReset" title="${t('resetZoom')}"><span id="dockZoomPct">${Math.round(zoomLevel * 100)}%</span></button>
+            <button class="lightbox-dock-btn" id="btnDockZoomIn" title="${t('zoom')}" aria-label="${t('zoom')}">${ICONS.zoomIn}</button>
           </div>
 
           <!-- Drawer panel -->
@@ -2227,6 +2290,8 @@
       bindBtn('btnToggleMode', toggleViewerMode);
       bindBtn('btnMobileToggleMode', toggleViewerMode);
       bindBtn('btnDockToggleMode', toggleViewerMode);
+      bindBtn('btnModeMicro', () => { if (currentMode !== 'micro') toggleViewerMode(); });
+      bindBtn('btnModeAtlas', () => { if (currentMode !== 'atlas' && hasAtlas(list[currentIdx].id)) toggleViewerMode(); });
 
       bindBtn('btnCloseSlide', closeViewer);
       bindBtn('btnMobileCloseSlide', closeViewer);
@@ -2520,8 +2585,7 @@
           drawer.classList.toggle('open', isInfoOpen);
         }
       }
-      if (btnDesk) btnDesk.style.background = isInfoOpen ? '#0284c7' : 'rgba(255,255,255,0.1)';
-      if (btnMob) btnMob.style.background = isInfoOpen ? '#0284c7' : 'rgba(255,255,255,0.12)';
+      [btnDesk, btnMob].forEach(b => { if (b) { b.classList.toggle('is-on', isInfoOpen); b.setAttribute('aria-pressed', String(isInfoOpen)); } });
     }
 
     function closeInfoDrawer() {
@@ -2538,8 +2602,7 @@
       }
       const btnDesk = modal.querySelector('#btnToggleInfo');
       const btnMob = modal.querySelector('#btnMobileToggleInfo');
-      if (btnDesk) btnDesk.style.background = 'rgba(255,255,255,0.1)';
-      if (btnMob) btnMob.style.background = 'rgba(255,255,255,0.12)';
+      [btnDesk, btnMob].forEach(b => { if (b) { b.classList.remove('is-on'); b.setAttribute('aria-pressed', 'false'); } });
     }
 
     function closeViewer() {
@@ -2963,6 +3026,14 @@
       switchTab(tab);
     });
   });
+
+  if (contentArea) {
+    contentArea.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-seq-id]');
+      if (!btn) return;
+      goToSeqItem(btn.getAttribute('data-seq-kind'), Number(btn.getAttribute('data-seq-id')));
+    });
+  }
 
   if (mainSearchInput) {
     let searchDebounceTimer = null;

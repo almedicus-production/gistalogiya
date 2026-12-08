@@ -924,3 +924,267 @@ main .btn-primary[style] { background: var(--ink) !important; color: var(--bg) !
 /* Tashqi rasm muallifi va litsenziyasi */
 .img-credit { display: block; margin-top: 10px; font-size: 12px; line-height: 1.4; color: var(--quiet); }
 .img-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Savol va masalalar: har biri alohida karta ---------- */
+.item-card.seq-card,
+.item-card.seq-card:hover {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0 16px;
+  margin: 0 0 16px;
+  overflow: hidden;
+}
+.item-card.seq-card:last-child { border-bottom: 1px solid var(--line); }
+
+/* boshi: rangli sarlavha qatori */
+.seq-card .card-header-bar {
+  margin: 0 -16px 14px;
+  padding: 10px 12px 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--hema) 7%, var(--bg));
+}
+body[data-tab="cases"] .seq-card .card-header-bar { background: color-mix(in srgb, var(--eosin) 7%, var(--bg)); }
+.seq-card .badge-id { font-family: var(--serif); font-size: 16px; letter-spacing: 0; }
+
+/* oxiri: oldingi / keyingi */
+.seq-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  margin: 16px -16px 0;
+  padding: 6px 8px;
+  border-top: 1px solid var(--line);
+}
+.seq-btn {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 40px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--hema);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.seq-btn-next { justify-self: end; }
+body[data-tab="cases"] .seq-btn { color: var(--eosin); }
+.seq-btn:hover { background: var(--fill); }
+.seq-btn svg { width: 18px; height: 18px; flex: none; }
+.seq-pos { font-size: 13px; color: var(--quiet); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* tepada: raqam bilan o'tish */
+.seq-jump { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; min-width: 0; }
+.seq-jump-label { flex: none; font-size: 13px; color: var(--quiet); }
+.seq-jump-list { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; min-width: 0; }
+.seq-jump-list::-webkit-scrollbar { display: none; }
+.seq-jump-btn {
+  flex: none;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.seq-jump-btn:hover { border-color: var(--hema); color: var(--hema); }
+body[data-tab="cases"] .seq-jump-btn:hover { border-color: var(--eosin); color: var(--eosin); }
+.seq-jump-btn.is-done { background: var(--fill); border-color: transparent; color: var(--ok); }
+.seq-btn:focus-visible,
+.seq-jump-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+.seq-flash { animation: seq-flash 1.4s var(--ease); }
+@keyframes seq-flash {
+  0%   { box-shadow: 0 0 0 3px color-mix(in srgb, var(--hema) 45%, transparent); }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+body[data-tab="cases"] .seq-flash { animation-name: seq-flash-c; }
+@keyframes seq-flash-c {
+  0%   { box-shadow: 0 0 0 3px color-mix(in srgb, var(--eosin) 45%, transparent); }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) { .seq-flash { animation: none; } }
+
+/* ---------- Kattalashtirish oynasi: mikroskop / atlas ---------- */
+.slide-lightbox-modal { height: 100dvh; }
+.slide-lightbox-modal .lightbox-header {
+  background: #0d0f12;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 14px;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.slide-lightbox-modal .lightbox-title h3 { font-family: var(--serif); font-size: 17px; font-weight: 600; color: #f3f4f6; }
+.slide-lightbox-modal .lightbox-title h3 svg { color: #d69a78; flex: none; }
+.slide-lightbox-modal .lightbox-title p { color: #9aa3ad; }
+
+.slide-lightbox-modal .lightbox-btn {
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #eef1f4;
+  font-size: 14px;
+  font-weight: 600;
+  transform: none;
+}
+.slide-lightbox-modal .lightbox-btn:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.3); transform: none; }
+.slide-lightbox-modal .lightbox-btn.is-on { background: #eef1f4; border-color: #eef1f4; color: #16202a; }
+.slide-lightbox-modal .lightbox-btn.lb-close { width: 38px; padding: 0; }
+.slide-lightbox-modal .lightbox-tools-mobile .lightbox-btn { width: 38px; padding: 0; }
+.lb-info-text { display: none; }
+
+.slide-lightbox-modal .modal-zoom-quickbar {
+  top: 12px;
+  padding: 4px;
+  gap: 2px;
+  border-radius: 999px;
+  background: rgba(18, 22, 28, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: none;
+}
+.slide-lightbox-modal .quick-zoom-btn {
+  background: transparent;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  color: #c4cad1;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.slide-lightbox-modal .quick-zoom-btn:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.slide-lightbox-modal .quick-zoom-btn.active { background: #eef1f4; color: #16202a; box-shadow: none; }
+
+.slide-lightbox-modal .lightbox-img { border-radius: 4px; box-shadow: none; }
+.slide-lightbox-modal .lightbox-hint { bottom: auto !important; top: 62px; background: rgba(18, 22, 28, 0.88); border-color: rgba(255, 255, 255, 0.1); color: #c4cad1; }
+
+.slide-lightbox-modal .lightbox-floating-dock {
+  padding: 5px 8px;
+  gap: 4px;
+  background: rgba(18, 22, 28, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.slide-lightbox-modal .lightbox-dock-btn {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 0;
+  color: #eef1f4;
+}
+.slide-lightbox-modal .lightbox-dock-btn:hover { background: rgba(255, 255, 255, 0.1); color: #fff; transform: none; }
+.slide-lightbox-modal .lb-zoom-pct {
+  width: auto;
+  min-width: 58px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.slide-lightbox-modal .lightbox-dock-indicator { min-width: 52px; text-align: center; color: #c4cad1; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.slide-lightbox-modal .lightbox-dock-divider { background: rgba(255, 255, 255, 0.14); }
+
+.lb-mode-seg {
+  position: absolute;
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-50%);
+  z-index: 10001;
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(18, 22, 28, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.lb-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #c4cad1;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.lb-mode-btn svg { width: 16px; height: 16px; pointer-events: none; }
+.lb-mode-btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.lb-mode-btn.active,
+.lb-mode-btn.active:hover { background: var(--orcein); color: #fff; }
+.lb-mode-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.slide-lightbox-modal .lightbox-btn:focus-visible,
+.slide-lightbox-modal .lightbox-dock-btn:focus-visible,
+.slide-lightbox-modal .quick-zoom-btn:focus-visible,
+.lb-mode-btn:focus-visible { outline: 2px solid #d69a78; outline-offset: 2px; }
+
+@media (max-width: 768px) {
+  .lb-mode-seg { bottom: 112px; }
+}
+
+/* Raqam bilan aniq sakrash uchun savol/masala kartalari doim to'liq chiziladi */
+.item-card.seq-card { content-visibility: visible; contain-intrinsic-size: none; }
+
+/* ---------- Sxema ko'rish oynasi: yon panel ilova ranglarida, tugmalar preparat oynasidek ---------- */
+.slide-lightbox-modal .scheme-side-panel {
+  background: var(--bg);
+  color: var(--ink);
+  border-left: 1px solid var(--line);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.slide-lightbox-modal .scheme-side-header,
+.slide-lightbox-modal .scheme-side-footer {
+  background: var(--bg);
+  border-color: var(--line);
+}
+.slide-lightbox-modal .scheme-side-title h4 { color: var(--ink); font-family: var(--serif); }
+.slide-lightbox-modal .scheme-task-card h5,
+.slide-lightbox-modal .scheme-answer-card h5 { text-transform: none; letter-spacing: 0; }
+.slide-lightbox-modal .scheme-task-card h5 { color: var(--toluidine); }
+.slide-lightbox-modal .scheme-task-card p { color: var(--ink); }
+.slide-lightbox-modal .scheme-answer-card h5 { color: var(--ok); }
+.slide-lightbox-modal .scheme-answer-list { color: var(--ink); }
+.slide-lightbox-modal .scheme-answer-list b { color: var(--ink); }
+.slide-lightbox-modal .scheme-side-panel .lightbox-btn,
+.slide-lightbox-modal .scheme-side-panel .lightbox-btn[style] {
+  background: transparent !important;
+  color: var(--ink) !important;
+  border-color: var(--line);
+}
+.slide-lightbox-modal .scheme-side-panel .lightbox-btn:hover { background: var(--fill) !important; }
+
+/* sarlavha va pastki paneldagi eski ichki ranglarni bekor qilish */
+.slide-lightbox-modal .lightbox-header .lightbox-btn[style],
+.slide-lightbox-modal .lightbox-floating-dock .lightbox-dock-btn[style] {
+  background: transparent !important;
+  color: #eef1f4 !important;
+}
+.slide-lightbox-modal .lightbox-floating-dock .lightbox-dock-btn[style] { border-radius: 999px; }
+.slide-lightbox-modal #btnToggleSidePanel[style],
+.slide-lightbox-modal #btnMobileToggleSide[style],
+.slide-lightbox-modal #btnDockToggleSide[style] {
+  background: var(--toluidine) !important;
+  border-color: var(--toluidine);
+  color: #fff !important;
+}
