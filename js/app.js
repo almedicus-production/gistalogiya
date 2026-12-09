@@ -24,6 +24,116 @@
   }
 
   // ========================================================
+  // PRO ACCESS: the bot decides (Telegram-signed initData -> /api/access).
+  // In paid mode users without PRO see only the free range of each section.
+  // ========================================================
+  const ACCESS_API = 'https://gistalogiya-bot.onrender.com/api/access';
+  const PRO_LINK = 'https://t.me/Gistalogiya_bot?start=pro';
+  let ACCESS = null;
+  try { ACCESS = JSON.parse(localStorage.getItem('histo_access') || 'null'); } catch (e) { ACCESS = null; }
+
+  function isLocked(kind, id) {
+    if (!ACCESS || ACCESS.full_access) return false;
+    const lim = Number((ACCESS.limits || {})[kind] || 0);
+    const n = Number(id);
+    return !(n >= 1 && n <= lim);
+  }
+
+  // Russian texts (js/data_ru.js); null when an item is not translated yet
+  function ruText(kind, id) {
+    if (state.lang !== 'ru') return null;
+    const r = window.HISTO_RU && window.HISTO_RU[kind];
+    return (r && r[id]) || null;
+  }
+
+  // Russian versions of whole items (fall back to the Uzbek item when not translated)
+  function ruCase(c) {
+    const r = c && ruText('c', c.id);
+    if (!r) return c;
+    return Object.assign({}, c, {
+      title: r.title || c.title,
+      case_text: r.text || c.case_text,
+      sub_questions: (Array.isArray(r.sub) && r.sub.length) ? r.sub : c.sub_questions,
+      solution: r.sol || c.solution
+    });
+  }
+  function ruPrep(p) {
+    const r = p && ruText('p', p.id);
+    if (!r) return p;
+    const a = r.atlas || {};
+    return Object.assign({}, p, {
+      staining: r.staining || p.staining,
+      diagnostic_key: r.diag || p.diagnostic_key,
+      layers_and_structure: r.layers || p.layers_and_structure,
+      exam_questions: r.qa || p.exam_questions,
+      atlas_fig: p.atlas_fig ? (a.fig || p.atlas_fig) : p.atlas_fig,
+      atlas_pointers: p.atlas_pointers ? (a.pointers || p.atlas_pointers) : p.atlas_pointers,
+      atlas_desc: p.atlas_desc ? (a.desc || p.atlas_desc) : p.atlas_desc
+    });
+  }
+  // Question title + answer HTML in the current language
+  function qTexts(q) {
+    const r = ruText('q', q.id);
+    if (r) return { title: r.q, answer: r.a };
+    if (state.lang === 'uz-cyr' || state.lang === 'ru') {
+      return { title: q.question || latToCyr(q.question_uz || ''), answer: convertHtml(q.answer || '', latToCyr) };
+    }
+    return { title: q.question_uz || cyrToLat(q.question || ''), answer: convertHtml(q.answer || '', cyrToLat) };
+  }
+
+  function openProLink() {
+    try {
+      if (TG && TG.openTelegramLink) { TG.openTelegramLink(PRO_LINK); return; }
+    } catch (e) { /* fall through */ }
+    window.open(PRO_LINK, '_blank', 'noopener');
+  }
+
+  async function refreshAccess() {
+    const ctrl = window.AbortController ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 25000) : null;
+    try {
+      const res = await fetch(ACCESS_API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ init_data: TG ? TG.initData : '' }),
+        signal: ctrl ? ctrl.signal : undefined,
+        cache: 'no-store'
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (!data || !data.ok) return;
+      const before = JSON.stringify(ACCESS);
+      ACCESS = data;
+      try { localStorage.setItem('histo_access', JSON.stringify(data)); } catch (e) { /* private mode */ }
+      if (before !== JSON.stringify(ACCESS) && typeof renderCurrentTab === 'function') renderCurrentTab();
+    } catch (e) {
+      console.warn('Access check failed:', e && e.message);
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
+  function lockedCardHtml(kind, item, badge, filtered, idx) {
+    const price = ACCESS && ACCESS.price ? ' · ' + ACCESS.price : '';
+    const nav = (kind === 'q' || kind === 'c') && filtered ? seqNavHtml(kind, filtered, idx) : '';
+    return `
+        <div class="item-card seq-card pro-locked" id="card-${kind}-${item.id}">
+          <div class="card-header-bar">
+            <div class="card-meta">
+              <span class="badge-id">${badge} ${item.id}</span>
+              <span class="badge-cat">PRO</span>
+            </div>
+          </div>
+          <div class="pro-lock-body">
+            <div class="pro-lock-icon" aria-hidden="true">🔒</div>
+            <p>${t('proLocked')}</p>
+            <button type="button" class="pro-lock-btn" data-pro-link>${t('proGet')}${price}</button>
+          </div>
+          ${nav}
+        </div>`;
+  }
+
+  // ========================================================
   // 1. ZAMONAVIY VEKTOR SVG IKONKALAR TIZIMI
   // ========================================================
   const ICONS = {
@@ -127,6 +237,7 @@
       microscopePhoto: "Mikroskop fotosurati",
       atlasDiagram: "Atlas sxemasi",
       prev: "Oldingi",
+      proLocked: "Bu bo'lim PRO foydalanuvchilar uchun. PRO bilan barcha savollar, masalalar, preparatlar va sxemalar ochiladi.", proGet: "💎 PRO olish",
       seqPrevQ: "Oldingi savol", seqNextQ: "Keyingi savol", seqPrevC: "Oldingi masala", seqNextC: "Keyingi masala",
       jumpQ: "Savolga o'tish", jumpC: "Masalaga o'tish",
       viewMicro: "Mikroskop", viewAtlas: "Atlas", noAtlas: "Bu preparatning atlas rasmi yo'q",
@@ -192,6 +303,7 @@
       microscopePhoto: "Микроскоп фотосурати",
       atlasDiagram: "Атлас схемаси",
       prev: "Олдинги",
+      proLocked: "Бу бўлим PRO фойдаланувчилар учун. PRO билан барча саволлар, масалалар, препаратлар ва схемалар очилади.", proGet: "💎 PRO олиш",
       seqPrevQ: "Олдинги савол", seqNextQ: "Кейинги савол", seqPrevC: "Олдинги масала", seqNextC: "Кейинги масала",
       jumpQ: "Саволга ўтиш", jumpC: "Масалага ўтиш",
       viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Бу препаратнинг атлас расми йўқ",
@@ -257,6 +369,7 @@
       microscopePhoto: "Микрофотография",
       atlasDiagram: "Схема атласа",
       prev: "Предыдущий",
+      proLocked: "Этот раздел доступен в PRO. PRO открывает все вопросы, задачи, препараты и схемы.", proGet: "💎 Получить PRO",
       seqPrevQ: "Предыдущий вопрос", seqNextQ: "Следующий вопрос", seqPrevC: "Предыдущая задача", seqNextC: "Следующая задача",
       jumpQ: "Перейти к вопросу", jumpC: "Перейти к задаче",
       viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Для этого препарата нет рисунка из атласа",
@@ -322,6 +435,7 @@
       microscopePhoto: "Micrograph Photo",
       atlasDiagram: "Atlas Diagram",
       prev: "Previous",
+      proLocked: "This item is for PRO users. PRO unlocks all questions, cases, slides and schemes.", proGet: "💎 Get PRO",
       seqPrevQ: "Previous question", seqNextQ: "Next question", seqPrevC: "Previous case", seqNextC: "Next case",
       jumpQ: "Go to question", jumpC: "Go to case",
       viewMicro: "Microscope", viewAtlas: "Atlas", noAtlas: "No atlas drawing for this slide",
@@ -489,9 +603,33 @@
     return parts.join('');
   }
 
+  const RU_CATEGORIES = {
+    "Sitologiya va Hujayra Biologiyasi": "Цитология и биология клетки",
+    "Umumiy Gistologiya Asoslari": "Основы общей гистологии",
+    "Epiteliy To'qimasi va Bezlar": "Эпителиальная ткань и железы",
+    "Qon va Qon Yaratilishi (Gemopoez)": "Кровь и кроветворение (гемопоэз)",
+    "Biriktiruvchi To'qima va Tog'ay": "Соединительная ткань и хрящ",
+    "Suyak To'qimasi va Osteogenez": "Костная ткань и остеогенез",
+    "Mushak To'qimalari": "Мышечные ткани",
+    "Nerv To'qimasi va Neyromorfologiya": "Нервная ткань и нейроморфология",
+    "Asab tizimi": "Нервная система",
+    "Qon va Limfa tizimi": "Кровь и лимфатическая система",
+    "Yurak-qon tomir tizimi": "Сердечно-сосудистая система",
+    "Teri va uning hosilalari": "Кожа и её производные",
+    "Nafas olish tizimi": "Дыхательная система",
+    "Endokrin tizimi": "Эндокринная система",
+    "Hazm qilish tizimi": "Пищеварительная система",
+    "Siydik-tanosil tizimi": "Мочеполовая система",
+    "Sezgi a'zolari": "Органы чувств",
+    "Tayanch-harakat tizimi": "Опорно-двигательная система",
+    "Umumiy gistologiya": "Общая гистология",
+    "Klinik Masala": "Клиническая задача"
+  };
+
   function localizeText(text, targetLang) {
     if (!text || typeof text !== 'string') return '';
     const lang = targetLang || state.lang;
+    if (lang === 'ru' && RU_CATEGORIES[text]) return RU_CATEGORIES[text];
     if (lang === 'uz-cyr' || lang === 'ru') {
       return /[а-яА-ЯёЁўЎғҒқҚҳҲ]/.test(text) ? text : latToCyr(text);
     }
@@ -509,7 +647,7 @@
 
   // State Management
   const state = {
-    lang: safeStorage.get('histo_lang', 'uz-lat'), // 'uz-lat', 'uz-cyr', 'ru', 'en'
+    lang: (safeStorage.get('histo_lang', 'uz-lat') === 'ru') ? 'ru' : 'uz-lat', // only Uzbek (Latin) and Russian are offered
     activeTab: 'questions',
     searchQuery: '',
     selectedCategory: 'all',
@@ -709,7 +847,7 @@
 
   // Switch Language
   window.switchLanguage = function (lang) {
-    if (!I18N[lang]) lang = 'uz-lat';
+    if (lang !== 'ru') lang = 'uz-lat';   // only Uzbek (Latin) and Russian are offered
     state.lang = lang;
     safeStorage.set('histo_lang', lang);
 
@@ -818,7 +956,7 @@
 
     cats.forEach(c => {
       const active = state.selectedCategory === c ? 'active' : '';
-      chipsHtml += `<button class="chip-btn ${active}" data-cat="${c}">${c}</button>`;
+      chipsHtml += `<button class="chip-btn ${active}" data-cat="${c}">${localizeText(c)}</button>`;
     });
 
     categoryChipsContainer.innerHTML = chipsHtml;
@@ -994,7 +1132,8 @@
     const list = window.HISTO_QUESTIONS || [];
     const filtered = list.filter(item => {
       const matchCat = state.selectedCategory === 'all' || item.category === state.selectedCategory;
-      const textToMatch = (item.question || '') + ' ' + (item.question_uz || '') + ' ' + (item.keywords || '') + ' ' + (item.answer || '');
+      const ruQ = window.HISTO_RU && window.HISTO_RU.q && window.HISTO_RU.q[item.id];
+      const textToMatch = (item.question || '') + ' ' + (item.question_uz || '') + ' ' + (item.keywords || '') + ' ' + (item.answer || '') + (ruQ ? ' ' + ruQ.q + ' ' + ruQ.a : '');
       return matchCat && matchesQuery(textToMatch, state.searchQuery);
     });
 
@@ -1011,6 +1150,10 @@
     let html = seqJumpHtml('q', filtered) + `<div class="cards-grid">`;
 
     visibleItems.forEach((item, idx) => {
+      if (isLocked('q', item.id)) {
+        html += lockedCardHtml('q', item, state.lang === 'uz-cyr' ? 'Савол' : (state.lang === 'ru' ? 'Вопрос' : (state.lang === 'en' ? 'Question' : 'Savol')), filtered, idx);
+        return;
+      }
       const isFav = (state.favorites.questions || []).includes(item.id);
       const isLearned = isMastered('questions', item.id);
       
@@ -1030,6 +1173,9 @@
       } else {
         qAnswer = convertHtml(rawAnswer, cyrToLat);
       }
+
+      const ruQ = ruText('q', item.id);
+      if (ruQ) { qTitle = ruQ.q || qTitle; qAnswer = ruQ.a || qAnswer; }
 
       const qBadge = state.lang === 'uz-cyr' ? 'Савол' : (state.lang === 'ru' ? 'Вопрос' : (state.lang === 'en' ? 'Question' : 'Savol'));
       const qCategory = localizeText(item.category);
@@ -1102,7 +1248,9 @@
     const filtered = list.filter(item => {
       const matchCat = state.selectedCategory === 'all' || !item.category || item.category === state.selectedCategory;
       const subQStr = Array.isArray(item.sub_questions) ? item.sub_questions.join(' ') : (item.question || '');
-      const textToMatch = (item.title || '') + ' ' + (item.title_uz || '') + ' ' + (item.case_text || '') + ' ' + subQStr + ' ' + (item.solution || item.answer || '');
+      const ruC = window.HISTO_RU && window.HISTO_RU.c && window.HISTO_RU.c[item.id];
+      const textToMatch = (item.title || '') + ' ' + (item.title_uz || '') + ' ' + (item.case_text || '') + ' ' + subQStr + ' ' + (item.solution || item.answer || '') +
+        (ruC ? ' ' + [ruC.title, ruC.text, (ruC.sub || []).join(' '), ruC.sol].join(' ') : '');
       return matchCat && matchesQuery(textToMatch, state.searchQuery);
     });
 
@@ -1119,6 +1267,11 @@
     let html = seqJumpHtml('c', filtered) + `<div class="cards-grid">`;
 
     visibleItems.forEach((item, idx) => {
+      if (isLocked('c', item.id)) {
+        html += lockedCardHtml('c', item, state.lang === 'uz-cyr' ? 'Масала' : (state.lang === 'ru' ? 'Задача' : (state.lang === 'en' ? 'Case' : 'Masala')), filtered, idx);
+        return;
+      }
+      item = ruCase(item);
       const isFav = (state.favorites.cases || []).includes(item.id);
       const isLearned = isMastered('cases', item.id);
       
@@ -1290,6 +1443,11 @@
       if (idx === nameHits.length && otherHits.length) {
         html += `<h4 class="prep-also-title">${t('prepAlsoMentioned')} (${otherHits.length})</h4>`;
       }
+      if (isLocked('p', item.id)) {
+        html += lockedCardHtml('p', item, state.lang === 'en' ? 'Slide' : (state.lang === 'uz-lat' ? 'Preparat' : 'Препарат'));
+        return;
+      }
+      item = ruPrep(item);
       const isFav = (state.favorites.preparations || []).includes(item.id);
       const isLearned = isMastered('preparations', item.id);
       const hasAt = hasAtlas(item.id);
@@ -1476,6 +1634,7 @@
       else sAnswer = item.answer_uz || convertHtml(item.answer_cyr, cyrToLat);
 
       const schemeBadge = state.lang === 'uz-cyr' ? 'Схема' : (state.lang === 'ru' ? 'Схема' : (state.lang === 'en' ? 'Scheme' : 'Sxema'));
+      if (isLocked('s', item.id)) { html += lockedCardHtml('s', item, schemeBadge); return; }
       const schemeCat = localizeText(item.category);
       const imgSrc = (window.HISTO_SCHEME_IMAGES && window.HISTO_SCHEME_IMAGES[item.id]) ? window.HISTO_SCHEME_IMAGES[item.id] : item.image;
 
@@ -1589,13 +1748,12 @@
 
     const tkt = state.currentTicket;
     const q = (window.HISTO_QUESTIONS || []).find(x => x.id === tkt.qId) || window.HISTO_QUESTIONS[0];
-    const c = (window.HISTO_CASES || []).find(x => x.id === tkt.cId) || window.HISTO_CASES[0];
-    const p = (window.HISTO_PREPARATIONS || []).find(x => x.id === tkt.pId) || window.HISTO_PREPARATIONS[0];
+    const c = ruCase((window.HISTO_CASES || []).find(x => x.id === tkt.cId) || window.HISTO_CASES[0]);
+    const p = ruPrep((window.HISTO_PREPARATIONS || []).find(x => x.id === tkt.pId) || window.HISTO_PREPARATIONS[0]);
     const prepTitle = getPrepName(p);
     
     // Localized Question
-    const qTitle = (state.lang === 'uz-cyr' || state.lang === 'ru') ? (q.question || latToCyr(q.question_uz || '')) : (q.question_uz || cyrToLat(q.question || ''));
-    const qAnswer = (state.lang === 'uz-cyr' || state.lang === 'ru') ? convertHtml(q.answer, latToCyr) : convertHtml(q.answer, cyrToLat);
+    const { title: qTitle, answer: qAnswer } = qTexts(q);
 
     // Localized Case
     const cText = (state.lang === 'uz-lat' || state.lang === 'en') ? cyrToLat(c.case_text || '') : (/[а-яА-Я]/.test(c.case_text || '') ? c.case_text : latToCyr(c.case_text || ''));
@@ -1702,9 +1860,9 @@
   }
 
   function generateNewTicket() {
-    const qList = window.HISTO_QUESTIONS || [];
-    const cList = window.HISTO_CASES || [];
-    const pList = window.HISTO_PREPARATIONS || [];
+    const qList = (window.HISTO_QUESTIONS || []).filter(x => !isLocked('q', x.id));
+    const cList = (window.HISTO_CASES || []).filter(x => !isLocked('c', x.id));
+    const pList = (window.HISTO_PREPARATIONS || []).filter(x => !isLocked('p', x.id));
 
     const randomQ = qList[Math.floor(Math.random() * qList.length)] || { id: 1 };
     const randomC = cList[Math.floor(Math.random() * cList.length)] || { id: 1 };
@@ -1945,9 +2103,9 @@
   // --------------------------------------------------------
   function renderFavorites() {
     statsSummary.textContent = t('tabFavorites');
-    const favQ = (window.HISTO_QUESTIONS || []).filter(q => (state.favorites.questions || []).includes(q.id));
-    const favC = (window.HISTO_CASES || []).filter(c => (state.favorites.cases || []).includes(c.id));
-    const favP = (window.HISTO_PREPARATIONS || []).filter(p => (state.favorites.preparations || []).includes(p.id));
+    const favQ = (window.HISTO_QUESTIONS || []).filter(q => (state.favorites.questions || []).includes(q.id) && !isLocked('q', q.id));
+    const favC = (window.HISTO_CASES || []).filter(c => (state.favorites.cases || []).includes(c.id) && !isLocked('c', c.id));
+    const favP = (window.HISTO_PREPARATIONS || []).filter(p => (state.favorites.preparations || []).includes(p.id) && !isLocked('p', p.id));
 
     const totalFav = favQ.length + favC.length + favP.length;
 
@@ -1964,7 +2122,8 @@
 
     let html = `<div class="cards-grid">`;
 
-    favP.forEach(p => {
+    favP.forEach(p0 => {
+      const p = ruPrep(p0);
       const prepTitle = getPrepName(p);
       const prepDiagKey = localizeText(p.diagnostic_key);
       const prepLayers = localizeHtml(p.layers_and_structure || p.atlas_desc || '');
@@ -2003,8 +2162,7 @@
     });
 
     favQ.forEach(q => {
-      const qTitle = (state.lang === 'uz-cyr' || state.lang === 'ru') ? (q.question || latToCyr(q.question_uz || '')) : (q.question_uz || cyrToLat(q.question || ''));
-      const qAnswer = (state.lang === 'uz-cyr' || state.lang === 'ru') ? convertHtml(q.answer, latToCyr) : convertHtml(q.answer, cyrToLat);
+      const { title: qTitle, answer: qAnswer } = qTexts(q);
       const qBadge = state.lang === 'uz-cyr' ? 'Савол' : (state.lang === 'ru' ? 'Вопрос' : (state.lang === 'en' ? 'Question' : 'Savol'));
 
       html += `
@@ -2025,7 +2183,8 @@
       `;
     });
 
-    favC.forEach(c => {
+    favC.forEach(c0 => {
+      const c = ruCase(c0);
       const cTitle = (state.lang === 'uz-lat' || state.lang === 'en') ? (c.title_uz ? c.title_uz : cyrToLat(c.title || `Masala #${c.id}`)) : (c.title ? c.title : latToCyr(c.title_uz || `Масала #${c.id}`));
       const cText = (state.lang === 'uz-lat' || state.lang === 'en') ? cyrToLat(c.case_text || '') : (/[а-яА-Я]/.test(c.case_text || '') ? c.case_text : latToCyr(c.case_text || ''));
       const cQ = (state.lang === 'uz-lat' || state.lang === 'en') ? cyrToLat(c.question || (c.sub_questions && c.sub_questions[0]) || '') : (c.question || (c.sub_questions && c.sub_questions[0]) || '');
@@ -2109,8 +2268,9 @@
   // TEZKOR QUICKBAR (100%, 200%, 250%, 300%), DOCK (+/-) VA DOUBLE-TAP
   // ========================================================
   window.openSlideViewer = function (prepId, initialMode = 'micro', autoZoom = false) {
+    if (isLocked('p', prepId)) { openProLink(); return; }
     if (!initialMode) initialMode = (state.cardModes && state.cardModes[prepId]) || 'micro';
-    const list = window.HISTO_PREPARATIONS || [];
+    const list = (window.HISTO_PREPARATIONS || []).filter(x => !isLocked('p', x.id));
     let currentIdx = list.findIndex(p => p.id === prepId);
     if (currentIdx === -1) currentIdx = 0;
 
@@ -2130,7 +2290,7 @@
     document.body.appendChild(modal);
 
     function renderSlideContent() {
-      const p = list[currentIdx];
+      const p = ruPrep(list[currentIdx]);
       const hasAt = hasAtlas(p.id);
       if (currentMode === 'atlas' && !hasAt) currentMode = 'micro';
       const imgSrc = currentMode === 'micro' ? getSlideImgSrc(p.id) : getAtlasImgSrc(p.id);
@@ -2629,7 +2789,8 @@
   // SXEMANI TO'LIQ EKRANDA VA KATTALASHTIRIB KO'RISH (SCHEME VIEWER)
   // --------------------------------------------------------
   window.openSchemeViewer = function (schemeId) {
-    const list = window.HISTO_SCHEMES || [];
+    if (isLocked('s', schemeId)) { openProLink(); return; }
+    const list = (window.HISTO_SCHEMES || []).filter(x => !isLocked('s', x.id));
     let currentIdx = list.findIndex(s => s.id === schemeId);
     if (currentIdx === -1) currentIdx = 0;
 
@@ -3029,6 +3190,7 @@
 
   if (contentArea) {
     contentArea.addEventListener('click', (e) => {
+      if (e.target.closest && e.target.closest('[data-pro-link]')) { openProLink(); return; }
       const btn = e.target.closest('[data-seq-id]');
       if (!btn) return;
       goToSeqItem(btn.getAttribute('data-seq-kind'), Number(btn.getAttribute('data-seq-id')));
@@ -3274,5 +3436,6 @@
   updateBadges();
   renderCategories();
   renderCurrentTab();
+  refreshAccess();
 
 })();

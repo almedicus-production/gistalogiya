@@ -1188,3 +1188,14 @@ body[data-tab="cases"] .seq-flash { animation-name: seq-flash-c; }
   border-color: var(--toluidine);
   color: #fff !important;
 }
+
+/* ---------- PRO-locked cards (paid mode, user without PRO) ---------- */
+.item-card.pro-locked { background: var(--bg-subtle); border-style: dashed; }
+.item-card.pro-locked .card-header-bar { background: transparent; }
+.item-card.pro-locked .badge-cat { color: var(--orcein); font-weight: 700; }
+.pro-lock-body { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 18px 20px; text-align: center; }
+.pro-lock-icon { font-size: 1.6rem; line-height: 1; }
+.pro-lock-body p { margin: 0; max-width: 38ch; color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; }
+.pro-lock-btn { border: 0; border-radius: 999px; padding: 10px 20px; background: var(--orcein); color: #fff; font: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+.pro-lock-btn:hover { filter: brightness(1.08); }
+.pro-lock-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
