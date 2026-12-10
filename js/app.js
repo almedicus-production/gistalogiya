@@ -1012,6 +1012,10 @@
   }
 
   function getAtlasImgSrc(prepId) {
+    // Russian: the Yushkantseva atlas page in Russian, when one matches this preparation.
+    if (state.lang === 'ru' && window.HISTO_ATLAS_RU && window.HISTO_ATLAS_RU[prepId]) {
+      return window.HISTO_ATLAS_RU[prepId];
+    }
     if (window.HISTO_ATLAS_IMAGES && window.HISTO_ATLAS_IMAGES[prepId]) {
       return window.HISTO_ATLAS_IMAGES[prepId];
     }
@@ -1036,6 +1040,7 @@
     tried.push(src);
     let next = IMG_PLACEHOLDER;
     if (id && src.indexOf('images/slides/') === 0) next = getAtlasImgSrc(id);
+    else if (id && src.indexOf('images/atlas_ru/') === 0) next = `images/atlas/atlas_${id}.png`;
     else if (id && src.indexOf('images/atlas/') === 0) next = getSlideImgSrc(id);
     if (tried.indexOf(next) !== -1) next = IMG_PLACEHOLDER;
     img.dataset.tried = tried.join('|');
