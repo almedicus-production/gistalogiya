@@ -31,6 +31,8 @@
   const PRO_LINK = 'https://t.me/Gistalogiya_bot?start=pro';
   let ACCESS = null;
   try { ACCESS = JSON.parse(localStorage.getItem('histo_access') || 'null'); } catch (e) { ACCESS = null; }
+  // First visit: no saved answer yet. Preparations and schemes wait for it, so their pictures load once.
+  let accessReady = !!ACCESS;
 
   function isLocked(kind, id) {
     if (!ACCESS || ACCESS.full_access) return false;
@@ -123,12 +125,17 @@
       if (!data || !data.ok) return;
       const before = JSON.stringify(ACCESS);
       ACCESS = data;
+      accessReady = true;
       try { localStorage.setItem('histo_access', JSON.stringify(data)); } catch (e) { /* private mode */ }
       if (before !== JSON.stringify(ACCESS) && typeof renderCurrentTab === 'function') renderCurrentTab();
     } catch (e) {
       console.warn('Access check failed:', e && e.message);
     } finally {
       if (timer) clearTimeout(timer);
+      if (!accessReady) {
+        accessReady = true;
+        if (typeof renderCurrentTab === 'function') renderCurrentTab();
+      }
     }
   }
 
@@ -1029,8 +1036,24 @@
     if (window.HISTO_ATLAS_IMAGES && window.HISTO_ATLAS_IMAGES[prepId]) {
       return window.HISTO_ATLAS_IMAGES[prepId];
     }
-    return `images/atlas/atlas_${prepId}.png`;
+    return webImg(`images/atlas/atlas_${prepId}.png`);
   }
+
+  // Light JPEG copy of a heavy PNG (js/data_img_web.js); 'thumb' for list cards. The original stays as fallback.
+  function webImg(path, size) {
+    const m = window.HISTO_IMG_WEB && window.HISTO_IMG_WEB[path];
+    if (!m) return path;
+    return (size === 'thumb' && m.thumb) || m.full || path;
+  }
+
+  // A light copy failed: show the original picture, then the "no picture" image.
+  window.histoWebFail = function (img) {
+    const orig = img.dataset.orig;
+    const src = img.getAttribute('src') || '';
+    if (orig && src !== orig) { img.src = orig; return; }
+    img.onerror = null;
+    img.src = 'images/preparatlar_royxati.jpg';
+  };
 
   // Rasm topilmasa: mikroskop -> atlas (yoki aksincha) -> neytral "rasm yo'q" belgisi.
   // Boshqa a'zoga tegishli tasodifiy rasm hech qachon ko'rsatilmaydi.
@@ -1050,7 +1073,8 @@
     tried.push(src);
     let next = IMG_PLACEHOLDER;
     if (id && src.indexOf('images/slides/') === 0) next = getAtlasImgSrc(id);
-    else if (id && src.indexOf('images/atlas_ru/') === 0) next = `images/atlas/atlas_${id}.png`;
+    else if (id && src.indexOf('images/atlas_ru/') === 0) next = webImg(`images/atlas/atlas_${id}.png`);
+    else if (id && src.indexOf('images/atlas_web/') === 0) next = `images/atlas/atlas_${id}.png`;
     else if (id && src.indexOf('images/atlas/') === 0) next = getSlideImgSrc(id);
     if (tried.indexOf(next) !== -1) next = IMG_PLACEHOLDER;
     img.dataset.tried = tried.join('|');
@@ -1701,7 +1725,7 @@
           <h3 class="card-title">${sTitle}</h3>
 
           <div class="scheme-card-image-wrap" onclick="window.openSchemeViewer(${item.id})">
-            <img src="${imgSrc}" alt="${sTitle}" class="scheme-card-image" loading="lazy" onerror="this.src='images/preparatlar_royxati.jpg';" />
+            <img src="${webImg(imgSrc, 'thumb')}" data-orig="${imgSrc}" alt="${sTitle}" class="scheme-card-image" loading="lazy" decoding="async" onerror="histoWebFail(this)" />
             <div class="prep-image-overlay" style="border-radius:0 0 12px 12px;">
               <span>${ICONS.book} #${item.id}</span>
               <span class="prep-zoom-pill">${ICONS.expand} ${t('zoom')}</span>
@@ -2317,6 +2341,11 @@
   function renderCurrentTab() {
     document.body.setAttribute('data-tab', state.activeTab);
     if (mainSearchInput) mainSearchInput.placeholder = t(state.activeTab === 'preparations' ? 'searchPrepPlaceholder' : 'searchPlaceholder');
+    if (!accessReady && (state.activeTab === 'preparations' || state.activeTab === 'schemes')) {
+      const msg = state.lang === 'ru' ? 'Загрузка…' : (state.lang === 'uz-cyr' ? 'Юкланмоқда…' : (state.lang === 'en' ? 'Loading…' : 'Yuklanmoqda…'));
+      contentArea.innerHTML = `<div class="access-wait" role="status"><span class="access-wait-dot"></span>${msg}</div>`;
+      return;
+    }
     switch (state.activeTab) {
       case 'questions': renderQuestions(); break;
       case 'cases': renderCases(); break;
@@ -2935,10 +2964,11 @@
               <img 
                 id="slideFullImg"
                 class="lightbox-img" 
-                src="${imgSrc}" 
+                src="${webImg(imgSrc, 'full')}" 
+                data-orig="${imgSrc}"
                 alt="${sTitle}" 
                 style="transform: translate3d(${panX}px, ${panY}px, 0) scale(${zoomLevel}); cursor: ${zoomLevel > 1 ? 'grab' : 'zoom-in'}; max-width:96%; max-height:96%; object-fit:contain;"
-                onerror="this.onerror=null; this.src='images/preparatlar_royxati.jpg';" 
+                onerror="histoWebFail(this)" 
               />
             </div>
 
@@ -3491,5 +3521,11 @@
   renderCategories();
   renderCurrentTab();
   refreshAccess();
+  // Do not keep a first-time visitor waiting if the server is slow to wake up.
+  setTimeout(() => {
+    if (accessReady) return;
+    accessReady = true;
+    renderCurrentTab();
+  }, 6000);
 
 })();
