@@ -57,6 +57,25 @@
       solution: r.sol || c.solution
     });
   }
+  // Extra study notes per slide (js/data_prep_extra.js): microscope steps, look-alikes, more questions
+  function prepExtra(id) {
+    const e = window.HISTO_PREP_EXTRA && window.HISTO_PREP_EXTRA[id];
+    if (!e) return null;
+    return (state.lang === 'ru' ? e.ru : e.uz) || null;
+  }
+  function prepExtraHtml(id) {
+    const e = prepExtra(id);
+    if (!e) return '';
+    let h = '';
+    if (e.steps) h += `<div class="prep-extra" style="margin-top:12px;"><h5 style="font-size:0.88rem; color:var(--primary); margin-bottom:6px;">${ICONS.microscope} ${t('microSteps')}:</h5><div style="font-size:0.88rem; line-height:1.5;">${e.steps}</div></div>`;
+    if (e.diff) h += `<div class="prep-extra" style="margin-top:12px;"><h5 style="font-size:0.88rem; color:var(--primary); margin-bottom:6px;">${ICONS.target} ${t('prepDiff')}:</h5><div style="font-size:0.88rem; line-height:1.5;">${e.diff}</div></div>`;
+    return h;
+  }
+  function prepExtraQA(id) {
+    const e = prepExtra(id);
+    return e && e.qa ? '<br>' + e.qa : '';
+  }
+
   function ruPrep(p) {
     const r = p && ruText('p', p.id);
     if (!r) return p;
@@ -226,6 +245,8 @@
       diagKey: "Diagnostik kalit",
       layers: "Qatlamlari va tuzilishi",
       examQA: "Imtihon savol-javoblari",
+      microSteps: "Mikroskopda qanday topiladi",
+      prepDiff: "O'xshash preparatlardan farqi",
       atlasPointers: "Atlas ko'rsatkichlari",
       showAnswer: "Javobni ko'rish",
       hideAnswer: "Javobni yashirish",
@@ -292,6 +313,8 @@
       diagKey: "Диагностик калит",
       layers: "Қатламлари ва тузилиши",
       examQA: "Имтиҳон савол-жавоблари",
+      microSteps: "Микроскопда қандай топилади",
+      prepDiff: "Ўхшаш препаратлардан фарқи",
       atlasPointers: "Атлас кўрсаткичлари",
       showAnswer: "Жавобни кўриш",
       hideAnswer: "Жавобни яшириш",
@@ -358,6 +381,8 @@
       diagKey: "Диагностический ключ",
       layers: "Слои и микроструктура",
       examQA: "Экзаменационные вопросы и ответы",
+      microSteps: "Как найти под микроскопом",
+      prepDiff: "Отличие от похожих препаратов",
       atlasPointers: "Указатели атласа",
       showAnswer: "Показать ответ",
       hideAnswer: "Скрыть ответ",
@@ -424,6 +449,8 @@
       diagKey: "Diagnostic Key",
       layers: "Layers & Microscopic Structure",
       examQA: "Exam Questions & Answers",
+      microSteps: "How to find it under the microscope",
+      prepDiff: "How it differs from similar slides",
       atlasPointers: "Atlas Pointers",
       showAnswer: "Show Answer",
       hideAnswer: "Hide Answer",
@@ -1542,9 +1569,10 @@
               <h5 style="font-size:0.88rem; color:var(--primary); margin-bottom:6px;">${ICONS.layers} ${t('layers')}:</h5>
               <div style="font-size:0.9rem; line-height:1.5;">${prepLayers}</div>
             </div>
+            ${prepExtraHtml(item.id)}
             <div class="prep-exam-qa" style="margin-top:12px; background:var(--bg-subtle); padding:10px 12px; border-radius:10px;">
               <h5 style="font-size:0.88rem; color:#d97706; margin-bottom:6px;">${ICONS.gradCap} ${t('examQA')}:</h5>
-              <div style="font-size:0.88rem; line-height:1.5;">${prepExamQA}</div>
+              <div style="font-size:0.88rem; line-height:1.5;">${prepExamQA}${prepExtraQA(item.id)}</div>
             </div>
             <div class="card-edit-bar">
               <button type="button" class="btn-card-edit-fix" onclick="window.openCorrectionModal('prep', ${item.id})">
@@ -1829,7 +1857,8 @@
           <button class="ans-toggle-btn" onclick="window.toggleCardAnswer(this)">${ICONS.eye} ${t('showDetails')}</button>
           <div class="answer-container hidden-answer">
             <div style="margin-top:10px;">${pLayers}</div>
-            <div class="prep-exam-qa" style="margin-top:10px;">${pExamQA}</div>
+            ${prepExtraHtml(p.id)}
+            <div class="prep-exam-qa" style="margin-top:10px;">${pExamQA}${prepExtraQA(p.id)}</div>
           </div>
         </div>
 
@@ -2155,7 +2184,8 @@
           <button class="ans-toggle-btn" onclick="window.toggleCardAnswer(this)">${ICONS.eye} ${t('showDetails')}</button>
           <div class="answer-container hidden-answer">
             <div>${prepLayers}</div>
-            <div class="prep-exam-qa" style="margin-top:10px;">${prepExamQA}</div>
+            ${prepExtraHtml(p.id)}
+            <div class="prep-exam-qa" style="margin-top:10px;">${prepExamQA}${prepExtraQA(p.id)}</div>
           </div>
         </div>
       `;

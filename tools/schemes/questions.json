@@ -1,0 +1,749 @@
+[
+ {
+  "id": 1,
+  "image": "images/schemes/image1.png",
+  "official_question": "Периферик нерв. Тузилмаларни белгиланг.",
+  "app_title_uz": "Periferik nerv. Tuzilmalarni belgilang.",
+  "app_question_uz": "Periferik nervning tuzilishini, qobiqlari va nerv tolalarini aniqlang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Periferik nerv tuzilmalari:</b><br/>• <b>1 - Epinevriy:</b> Butun nerv poyasini tashqi tomondan o'rab turuvchi zich tolali biriktiruvchi to'qima qobig'i (tarkibida qon tomirlar va yog' hujayralari bor).<br/>• <b>2 - Perinevriy:</b> Nerv tolalari tutamlarini alohida o'rab turuvchi qavat (kollagen tolalar va perinevrial hujayralar).<br/>• <b>3 - Endonevriy:</b> Har bir alohida nerv tolasi atrofidagi yupqa yumshoq biriktiruvchi to'qima qatlami.<br/>• <b>4 - Mielinli nerv tolasi:</b> Markazda akson (o'q silindr) va uni o'rab turuvchi Shvann hujayralari (mielin qobig'i).<br/>• <b>5 - Qon tomirlari (vasa nervorum):</b> Nerv to'qimasini oziqlantiruvchi kapillyarlar va arteriolalar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Обозначения структур периферического нерва:</b><br/>• <b>1 - Эпиневрий:</b> Наружная оболочка нерва из плотной волокнистой соединительной ткани с сосудами.<br/>• <b>2 - Периневрий:</b> Оболочка, окружающая отдельные пучки нервных волокон.<br/>• <b>3 - Эндоневрий:</b> Тонкие прослойки рыхлой соединительной ткани между отдельными волокнами.<br/>• <b>4 - Миелиновое нервное волокно:</b> Осевой цилиндр (аксон) и леммоциты (шванновские клетки).<br/>• <b>5 - Кровеносные сосуды (vasa nervorum):</b> Капилляры эндоневрия и периневрия.</div>"
+ },
+ {
+  "id": 2,
+  "image": "images/schemes/image2.png",
+  "official_question": "Рефлектор ёйнинг эффектор бўғини. Соматик нерв системасининг эффектор бўғинини белгиланг.",
+  "app_title_uz": "Reflektor yoyning effektor bo'g'ini. Somatik nerv sistemasi.",
+  "app_question_uz": "Somatik nerv sistemasining effektor bo'g'inini belgilang va tuzilishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Somatik reflektor yoyning effektor bo'g'ini:</b><br/>• <b>1 - Harakat neyroni tanasi:</b> Orqa miya oldingi shoxlarida (cornu anterius) joylashgan motor neyronlar (alfa va gamma motoneyronlar).<br/>• <b>2 - Efferent tola (Akson):</b> Oldingi ildizcha tarkibida chiqib, uzluksiz ravishda to'g'ridan-to'g'ri nishon organgacha boruvchi A-alfa mielinli nerv tolasi.<br/>• <b>3 - Nerv-muskul sinapsi (motor oxirgi plastinka):</b> Skelet mushagi tolasidagi xolinergik mionevral sinaps.<br/>• <b>4 - Ijrochi organ (Effektor):</b> Ko'ndalang-targ'il skelet mushagi tolalari. Somatik yoy bir neyronli efferent yo'lga ega.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Эффекторное звено соматической дуги:</b><br/>• <b>1 - Тело моторного нейрона:</b> В передних рогах серого вещества спинного мозга (альфа-мотонейроны).<br/>• <b>2 - Эфферентное волокно:</b> Миелиновое волокно типа А-альфа в составе переднего корешка.<br/>• <b>3 - Нервно-мышечный синапс:</b> Моторная бляшка на скелетном мышечном волокне.<br/>• <b>4 - Рабочий орган (эффектор):</b> Поперечнополосатая скелетная мускулатура.</div>"
+ },
+ {
+  "id": 3,
+  "image": "images/schemes/image2.png",
+  "official_question": "Рефлектор ёйнинг эффектор бўғини. Вегетатив нерв системасининг преганглионар  толаларини белгиланг.",
+  "app_title_uz": "Reflektor yoyning effektor bo'g'ini. Vegetativ nerv sistemasining preganglionar tolalari.",
+  "app_question_uz": "Vegetativ nerv sistemasining preganglionar tolalari qayerdan boshlanadi va qayerda tugaydi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Vegetativ preganglionar tola tuzilishi:</b><br/>• <b>1 - Preganglionar neyron tanasi:</b> Orqa miya yon shoxlarida (C8-L3 simpatik, S2-S4 parasimpatik) yoki miya ustunidagi kranial yadrolarda joylashadi.<br/>• <b>2 - Preganglionar nerv tolasi:</b> B-tipidagi yupqa mielinli tola bo'lib, oldingi ildiz orqali chiqadi va oq tutashtiruvchi shoxcha orqali vegetativ tugunga boradi.<br/>• <b>3 - Periferik vegetativ ganglion:</b> Preganglionar tola tugun ichidagi 2-efferent neyron dendritlari va tanasi bilan atsetilxolin vositasida sinaps hosil qilib tugaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Преганглионарные волокна ВНС:</b><br/>• <b>1 - Тела преганглионарных нейронов:</b> В боковых рогах спинного мозга или вегетативных ядрах ствола.<br/>• <b>2 - Преганглионарное волокно:</b> Тонкое миелиновое волокно типа B.<br/>• <b>3 - Вегетативный ганглий:</b> Синаптическое переключение на постганглионарные нейроны с выделением ацетилхолина.</div>"
+ },
+ {
+  "id": 4,
+  "image": "images/schemes/image3.png",
+  "official_question": "Вегетатив ва соматик нерв системалари рефлектор ёйлариининг эфферент бўғини. Уларнинг бир-биридан қандай фарқланишини тушунтиринг.",
+  "app_title_uz": "Vegetativ va somatik nerv sistemalari efferent bo'g'inining farqlari.",
+  "app_question_uz": "Vegetativ va somatik efferent bo'g'inlarining tuzilishi va bir-biridan asosiy farqlarini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Asosiy farqlar:</b><br/>• <b>1. Neyronlar soni:</b> Somatik efferent yo'l 1 ta neyrondan iborat; Vegetativ efferent yo'l doimo 2 ta neyrondan iborat (markaziy preganglionar + periferik postganglionar).<br/>• <b>2. Tola tuzilishi:</b> Somatik tola - qalin mielinli A-alfa tola; Vegetativ tola - preganglionar B tola va postganglionar mielinsiz yupqa C tola.<br/>• <b>3. Innervatsiya ob'ekti:</b> Somatik - skelet mushaklari; Vegetativ - ichki a'zolar, qon tomirlar, bezlar va silliq mushaklar.<br/>• <b>4. Tugunlar:</b> Somatik yo'lda periferik sinaptik tugunlar bo'lmaydi; Vegetativ yo'lda umurtqaoldi, umurtqa yonboshi yoki a'zo ichi ganglionlari mavjud.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Основные различия соматической и вегетативной дуг:</b><br/>• <b>1. Число нейронов в эфферентном звене:</b> Соматическая — 1 нейрон; Вегетативная — 2 нейрона (пре- и постганглионарный).<br/>• <b>2. Тип волокон:</b> Соматические — миелиновые типа А-альфа; Вегетативные постганглионарные — безмиелиновые типа С.<br/>• <b>3. Эффектор:</b> Соматическая — скелетная мускулатура (произвольно); Вегетативная — гладкие мышцы, железы, миокард.</div>"
+ },
+ {
+  "id": 5,
+  "image": "images/schemes/image4.png",
+  "official_question": "Лимфа тугунида лимфа оқимини қандай амалга ошишини тушунтиринг.",
+  "app_title_uz": "Limfa tugunida limfa oqimi yo'nalishi.",
+  "app_question_uz": "Limfa tuguni sinuslari orqali limfa oqimi ketma-ketligini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Limfa tugunida limfa oqimi ketma-ketligi:</b><br/>• <b>1 - Keltiruvchi limfa tomirlari (vasa afferentia):</b> Qavariq yuzasidan kiradi.<br/>• <b>2 - Kapsula osti (marginal/subkapsulyar) sinusi:</b> Kapsula ostidagi dastlabki filtrlovchi bo'shliq.<br/>• <b>3 - Po'stloq oraliq sinuslari:</b> Limfoid follikulalar va trabekulalar orasidan o'tuvchi oraliq yo'llar.<br/>• <b>4 - Mag'iz sinuslari:</b> Mag'iz iplari oralig'idagi keng sinusoidal yo'llar (makrofaglar tozalaydi).<br/>• <b>5 - Olib ketuvchi limfa tomiri (vas efferens):</b> Tugun darvozasidan (hilum) tozalangan limfani olib chiqadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Путь тока лимфы в лимфатическом узле:</b><br/>• <b>1 - Приносящие сосуды (vasa afferentia):</b> Впадают с выпуклой стороны.<br/>• <b>2 - Краевой (субкапсулярный) синус:</b> Под капсулой узла.<br/>• <b>3 - Промежуточные корковые синусы:</b> Вокруг узелков.<br/>• <b>4 - Мозговые синусы:</b> Между мозговыми тяжами (очищение макрофагами).<br/>• <b>5 - Выносящий сосуд (vas efferens):</b> Выходит в области ворот узла.</div>"
+ },
+ {
+  "id": 6,
+  "image": "images/schemes/image5.png",
+  "official_question": "Талоқда қон айланиши схемаси. Қизил пульпа тузилмаларини белгиланг.",
+  "app_title_uz": "Taloqda qon aylanishi. Qizil pulpa tuzilmalari.",
+  "app_question_uz": "Taloq qizil pulpasining tarkibiy tuzilmalarini va qon aylanish xususiyatini ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Taloq qizil pulpasi tuzilmalari:</b><br/>• <b>1 - Billrot iplari (pulpa iplari):</b> Retikulyar to'qima to'ri bo'lib, makrofaglar, eritrotsitlar va plazmositlar bilan to'lgan.<br/>• <b>2 - Venoz sinuslar:</b> Keng bo'shliqli, endoteliotsitlari orasida tirqishlari bor endoteliyga ega venoz kapillyarlar.<br/>• <b>3 - Qalamcha (penitsillyar) arteriolalari:</b> Pulpa arteriyalaridan tarmoqlanuvchi mayda arteriolalar.<br/>• <b>4 - Gilofli arteriolalar (ellipsoidlar):</b> Makrofaglar qini bilan o'ralgan kapillyaroldi tomirlari.<br/>• <b>5 - Ochiq qon aylanishi:</b> Qonning retikulyar stroma bo'shliqlariga quyilishi qarigan eritrotsitlarning utilizatsiyasini ta'minlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Структуры красной пульпы селезенки:</b><br/>• <b>1 - Селезеночные тяжи (Бильрота):</b> Ретикулярная строма с макрофагами и эритроцитами.<br/>• <b>2 - Венозные синусы:</b> Синусоидные сосуды с щелями между эндотелиоцитами.<br/>• <b>3 - Пенициллярные артериолы.</b><br/>• <b>4 - Эллипсоидные (гильзовые) капилляры:</b> Окружены муфтами из макрофагов.<br/>• <b>5 - Открытый кровоток:</b> Секвестрация старых эритроцитов.</div>"
+ },
+ {
+  "id": 7,
+  "image": "images/schemes/image5.png",
+  "official_question": "Талоқда қон айланиши схемаси. Оқ пульпа тузилмаларини белгиланг.",
+  "app_title_uz": "Taloqda qon aylanishi. Oq pulpa tuzilmalari.",
+  "app_question_uz": "Taloq oq pulpasining T- va B-zonalarini, markaziy arteriyani belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Taloq oq pulpasi tuzilmalari:</b><br/>• <b>1 - Markaziy arteriya (arteria centralis):</b> Oq pulpa ichidan o'tuvchi tomir.<br/>• <b>2 - Periarterial limfoid qin (PALS):</b> Markaziy arteriya atrofidagi T-bog'liq zona (T-limfotsitlar).<br/>• <b>3 - Taloq limfoid follikulasi:</b> B-bog'liq zona bo'lib, antigen ta'sirida rivojlanadi.<br/>• <b>4 - Reaktiv (germinativ) markaz:</b> B-limfoblastlar proliferatsiyasi sohasi.<br/>• <b>5 - Marginal (chekka) zona:</b> Oq va qizil pulpa orasidagi chegaraviy qatlam.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Структуры белой пульпы селезенки:</b><br/>• <b>1 - Центральная артерия.</b><br/>• <b>2 - Периартериальная лимфоидная муфта (ПАЛМ):</b> Т-зависимая зона.<br/>• <b>3 - Лимфоидный узелок:</b> В-зависимая зона.<br/>• <b>4 - Герминативный центр:</b> Пролиферация В-лимфобластов.<br/>• <b>5 - Маргинальная зона:</b> Переход к красной пульпе.</div>"
+ },
+ {
+  "id": 8,
+  "image": "images/schemes/image6.png",
+  "official_question": "Каплляр турларини аниқланг.",
+  "app_title_uz": "Kapillyar turlari va ularning tuzilishi.",
+  "app_question_uz": "Sxemadagi kapillyar turlarini (somatik, vitseral, sinusoidal) aniqlang va farqlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Kapillyar turlari:</b><br/>• <b>1 - Somatik (uzluksiz) kapillyar:</b> Endoteliy va bazal membrana butun va uzluksiz. Teri, skelet mushaklari, o'pka va bosh miyada uchraydi.<br/>• <b>2 - Vitseral (fenestratsiyalangan) kapillyar:</b> Endoteliyda mayda teshikchalar (fenestralar) bor, bazal membrana uzluksiz. Buyrak koptokchalari, ichak vorsinkalari, endokrin bezlarda joylashadi.<br/>• <b>3 - Sinusoidal (teshikli) kapillyar:</b> Endoteliyda keng yoriqlar, bazal membrana uzik-uzik yoki yo'q. Jigar, taloq, qizil suyak ko'migida bo'ladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Типы гемокапилляров:</b><br/>• <b>1 - Непрерывные (соматические):</b> Сплошной эндотелий и непрерывная базальная мембрана (мышцы, ЦНС, легкие).<br/>• <b>2 - Фенестрированные (висцеральные):</b> С порами (фенестрами) в эндотелии (почки, ворсинки кишки, эндокринные органы).<br/>• <b>3 - Синусоидные:</b> Межклеточные щели и прерывистая базальная мембрана (печень, селезенка, красный костный мозг).</div>"
+ },
+ {
+  "id": 9,
+  "image": "images/schemes/image7.png",
+  "official_question": "Қон томирларининг умумий тузилиши. Схемадаги қон томирларининг турларини аниқланг.",
+  "app_title_uz": "Qon tomirlarining umumiy tuzilishi. Arteriya va vena.",
+  "app_question_uz": "Sxemadagi qon tomir devorlarining qavatlari (intima, media, adventitsiya) va arteriya/vena farqlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Qon tomir devori qavatlari:</b><br/>• <b>1 - Tunica intima:</b> Endoteliy, endoteliyosti qavati va ichki elastik membrana.<br/>• <b>2 - Tunica media:</b> Silliq muskul miotsitlari va elastik tolalar (arteriyalarda juda qalin).<br/>• <b>3 - Tunica adventitia:</b> Biriktiruvchi to'qima, tomir tomirlari (vasa vasorum).<br/>• Arteriyalarda bo'shliq doimo dumaloq, devori qalin; venalarda devor yupqa, klapanlar mavjud.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Оболочки сосудистой стенки:</b><br/>• <b>1 - Tunica intima:</b> Эндотелий, подэндотелий, внутренняя эластическая мембрана.<br/>• <b>2 - Tunica media:</b> Гладкие миоциты и эластические волокна (у артерий развита мощно).<br/>• <b>3 - Tunica adventitia:</b> Рыхлая ткань с vasa vasorum.<br/>• У вен просвет спавшийся, стенка тонкая, имеются клапаны.</div>"
+ },
+ {
+  "id": 10,
+  "image": "images/schemes/image8.png",
+  "official_question": "Эпидермис. Кератиноцитлар дифферонига тегишли бўлмаган хужайраларни (рақамларини кўрсатинг) белгиланг ва номини айтинг.",
+  "app_title_uz": "Epidermis. Keratinotsitlar differoniga kirmaydigan hujayralar.",
+  "app_question_uz": "Epidermisdagi nokeratinotsit hujayralar (melanotsit, Langergans, Merkel) va ularning vazifalarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Keratinotsit bo'lmagan hujayralar:</b><br/>• <b>1 - Melanotsitlar:</b> Bazal qavatda yotadi; melanin pigmentini sintezlaydi va ultrabinafsha nurlardan himoya qiladi.<br/>• <b>2 - Langergans hujayralari:</b> Tikanaksimon qavatdagi antigen taqdim etuvchi makrofagal immun hujayralar.<br/>• <b>3 - Merkel hujayralari:</b> Bazal qavatda sezuvchi nerv tolasi bilan bog'langan taktil mexanoretseptorlar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Некератиноцитарные клетки эпидермиса:</b><br/>• <b>1 - Меланоциты:</b> Синтез меланина для защиты от ультрафиолета.<br/>• <b>2 - Клетки Лангерганса:</b> Внутриэпидермальные макрофаги, антигенпрезентирующие клетки.<br/>• <b>3 - Клетки Меркеля:</b> Тактильные механорецепторы базального слоя.</div>"
+ },
+ {
+  "id": 11,
+  "image": "images/schemes/image8.png",
+  "official_question": "Эпидермис. Эпидермиснинг қаватларини белгиланг.",
+  "app_title_uz": "Epidermis qavatlari (qalin teri).",
+  "app_question_uz": "Epidermisning 5 ta qavatini chuqurdan yuzaga qarab ko'rsating va ta'riflang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Epidermis qavatlari:</b><br/>• <b>1 - Bazal qavat (Stratum basale):</b> Poya hujayralari; doimiy mitoz bo'linish va regeneratsiyani ta'minlaydi.<br/>• <b>2 - Tikanaksimon qavat (Stratum spinosum):</b> Desmosomalar bilan bog'langan ko'pburchakli keratinotsitlar.<br/>• <b>3 - Donador qavat (Stratum granulosum):</b> Keratogialin donachalari to'plangan hujayralar.<br/>• <b>4 - Yaltiroq qavat (Stratum lucidum):</b> Faqat qalin terida (kaft, tovon) bo'ladi, eleidin oqsili saqlaydi.<br/>• <b>5 - Muguz qavat (Stratum corneum):</b> Keratin bilan to'lgan o'lik muguz tangachalari (mexanik himoya).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Слои эпидермиса толстой кожи:</b><br/>• <b>1 - Базальный (Stratum basale):</b> Стволовые делящиеся клетки.<br/>• <b>2 - Шиповатый (Stratum spinosum):</b> Десмосомы, тонофибриллы.<br/>• <b>3 - Зернистый (Stratum granulosum):</b> Гранулы кератогиалина.<br/>• <b>4 - Блестящий (Stratum lucidum):</b> Белок элеидин.<br/>• <b>5 - Роговой (Stratum corneum):</b> Роговые чешуйки с кератином.</div>"
+ },
+ {
+  "id": 12,
+  "image": "images/schemes/image9.png",
+  "official_question": "Соч тузилиши. 6 рақами билан нима белгиланган? Соч ўсишини таъминловчи тузилма қайси рақам билан белгиланган?",
+  "app_title_uz": "Soch tuzilishi va soch o'sishini ta'minlovchi tuzilmalar.",
+  "app_question_uz": "6 raqami bilan nima belgilangan? Soch o'sishini ta'minlovchi matriks qayerda joylashgan?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Sochning gistologik tuzilishi:</b><br/>• <b>6 raqami:</b> Sochni ko'taruvchi muskul (m. arrector pili) - silliq muskul tutami; qisqarganda sochni tikka qiladi va yog' bezi sekretini siqib chiqaradi. (Soch so'rg'ichi - papilla pili - 13 raqami bilan belgilangan: sochni oziqlantiruvchi tomirli biriktiruvchi to'qima.)<br/>• <b>Soch o'sishi:</b> Soch lampochkasi (bulbus pili) va uning <b>soch matritsasi (matrix pili)</b> poya hujayralari hisobiga ta'minlanadi.<br/>• Boshqa qismlar: soch poyasi (mag'iz, po'stloq, kutikula), ichki va tashqi epitelial ildiz qinlari va soch xaltachasi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Строение волосяного фолликула:</b><br/>• <b>Цифра 6:</b> Мышца, поднимающая волос (m. arrector pili) — пучок гладких миоцитов; при сокращении выпрямляет волос и выдавливает секрет сальной железы. (Волосяной сосочек — papilla pili — обозначен цифрой 13.)<br/>• <b>Рост волоса:</b> Обеспечивает матрикс волосяной луковицы (matrix pili) — зона делящихся камбиальных клеток.</div>"
+ },
+ {
+  "id": 13,
+  "image": "images/schemes/image10.png",
+  "official_question": "Ўпка альвеоласининг II тип пневмоцити. Тузилмаларни белгиланг.",
+  "app_title_uz": "O'pka alveolasi II tip pnevmotsiti (katta sekretor pnevmotsit).",
+  "app_question_uz": "II tip pnevmotsit tuzilishi, osmofil tanachalari va surfaktant ishlab chiqarishdagi rolini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>II tip pnevmotsit (Katta sekretor pnevmotsit):</b><br/>• <b>1 - Lamellyar (osmofil) tanachalar:</b> Sitoplazmada fosfolipidlar saqlovchi sekretor granulalar.<br/>• <b>2 - Surfaktant ajralishi:</b> Alveola yuzasiga chiqarilib, nafas chiqarganda alveolalarning yopishib qolishini oldini oladi.<br/>• <b>3 - Kambial vazifasi:</b> I tip pnevmotsitlar shikastlanganda ularning o'rnini to'ldiruvchi poya hujayrasi hisoblanadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Альвеолоцит II типа:</b><br/>• <b>1 - Пластинчатые (осмиофильные) тельца:</b> Содержат сурфактант.<br/>• <b>2 - Функция:</b> Секреция сурфактанта против спадения альвеол.<br/>• <b>3 - Регенерация:</b> Камбий для альвеолоцитов I типа.</div>"
+ },
+ {
+  "id": 14,
+  "image": "images/schemes/image11.png",
+  "official_question": "Ўпка ацинуси. Тузилмаларни белгиланг.",
+  "app_title_uz": "O'pka atsinusi (Acini pulmonares).",
+  "app_question_uz": "O'pka atsinusining tarkibiy qismlarini ketma-ketlikda aniqlang va ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>O'pka atsinusi tuzilmalari:</b><br/>• <b>1 - Terminal bronxiola:</b> Atsinus boshlanadigan soha.<br/>• <b>2 - Respirator bronxiolalar (1, 2, 3-tartibli):</b> Devorida birinchi alveolalar paydo bo'ladi.<br/>• <b>3 - Alveolyar yo'llar (Ductus alveolares):</b> Devori tutash alveolalardan iborat yo'laklar.<br/>• <b>4 - Alveolyar xaltachalar (Sacculi alveolares):</b> Alveolalar to'dalari.<br/>• <b>5 - Alveolalar (Alveoli):</b> Gaz almashinuvi sodir bo'ladigan yakuniy pufakchalar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Компоненты легочного ацинуса:</b><br/>• <b>1 - Терминальная бронхиола.</b><br/>• <b>2 - Респираторные бронхиолы (1, 2 и 3 порядков).</b><br/>• <b>3 - Альвеолярные ходы (ductus alveolares).</b><br/>• <b>4 - Альвеолярные мешочки (sacculi alveolares).</b><br/>• <b>5 - Альвеолы</b> (газообмен).</div>"
+ },
+ {
+  "id": 15,
+  "image": "images/schemes/image12.png",
+  "official_question": "Аэрогематик тўсиқ. Тузилмаларни белгиланг.",
+  "app_title_uz": "Aerogematik to'siq (Qon-havo baryeri).",
+  "app_question_uz": "Aerogematik to'siqning qatlamlarini (1 dan 4 gacha) sanab bering va vazifasini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Aerogematik to'siq qatlamlari:</b><br/>• <b>1 - Surfaktant qavati:</b> Alveola ichki yuzasidagi yupqa plyonka.<br/>• <b>2 - I tip pnevmotsit sitoplazmasi:</b> Yupqa yassi nafas epiteliyasi.<br/>• <b>3 - Birlashgan bazal membrana:</b> Epiteliy va kapillyar endoteliysining qo'shilgan bazal membranasi.<br/>• <b>4 - Kapillyar endoteliotsiti sitoplazmasi:</b> Qon tomiri devori.<br/>• <b>Vazifasi:</b> O2 va CO2 gazlarining tez passiv diffuziyasini ta'minlash.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Слои аэрогематического барьера:</b><br/>• <b>1 - Слой сурфактанта.</b><br/>• <b>2 - Цитоплазма альвеолоцита I типа.</b><br/>• <b>3 - Сросшаяся базальная мембрана.</b><br/>• <b>4 - Цитоплазма эндотелиоцита.</b><br/>• Толщина 0,2–0,5 мкм для диффузии кислорода и углекислого газа.</div>"
+ },
+ {
+  "id": 16,
+  "image": "images/schemes/image13.png",
+  "official_question": "Гипоталамо-гипофизар тизим. 2а ва 2в тузилмалар (номини айтинг) В тузилма (номини айтинг) билан қандай боғланган?",
+  "app_title_uz": "Gipotalamo-gipofizar tizim (Neyrogipofiz aloqasi).",
+  "app_question_uz": "2a va 2b tuzilmalar B tuzilma bilan qanday bog'langan va qanday gormonlar ajratadi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gipotalamo-neyrogipofizar tizim:</b><br/>• <b>2a - Supraoptik yadro:</b> <b>Vazopressin (ADH)</b> sintezlaydi.<br/>• <b>2b - Paraventrikulyar yadro:</b> <b>Oksitotsin</b> sintezlaydi.<br/>• <b>B - Neyrogipofiz (orqa bo'lak):</b> Gormonlar aksonlar bo'ylab Gerring tanachalari orqali neyrogipofizga tushadi va kapillyarlarga quyiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Гипоталамо-нейрогипофизарная система:</b><br/>• <b>2a - Супраоптическое ядро:</b> Вазопрессин (АДГ).<br/>• <b>2b - Паравентрикулярное ядро:</b> Окситоцин.<br/>• <b>B - Задняя доля гипофиза (нейрогипофиз):</b> Аксоны образуют тельца Херринга, выделяя гормоны в капилляры.</div>"
+ },
+ {
+  "id": 17,
+  "image": "images/schemes/image13.png",
+  "official_question": "Гипоталамо-гипофизар тизим. 2с тузилма (номини айтинг) А тузилма (номини айтинг) билан қандай боғланган? Қон айланишининг портал тизими (схемада кўрсатинг)қандай хосил бўлади?",
+  "app_title_uz": "Gipotalamo-adenogipofizar portal qon aylanishi.",
+  "app_question_uz": "2c tuzilma qanday gormonlar ajratadi? Gipofizning portal qon aylanishi qanday shakllanadi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gipotalamo-adenogipofizar portal tizim:</b><br/>• <b>2c - Gipotalamus mayda hujayrali yadrolari:</b> Liberinlar va statinlar ishlab chiqaradi.<br/>• <b>A - O'rta do'mbog'cha:</b> Birlamchi kapillyar to'ri joylashgan soha.<br/>• <b>Portal tizim:</b> Birlamchi kapillyar to'ri portal venulalarga yig'iladi va adenogipofizda ikkilamchi kapillyar to'riga tarmoqlanib, old bo'lak gormonlarini boshqaradi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Портальная система аденогипофиза:</b><br/>• <b>2c:</b> Мелкоклеточные ядра гипоталамуса (либерины и статины).<br/>• <b>A:</b> Первичная капиллярная сеть срединного возвышения.<br/>• Портальные вены несут кровь во вторичную синусоидную сеть передней доли гипофиза.</div>"
+ },
+ {
+  "id": 18,
+  "image": "images/schemes/image14.png",
+  "official_question": "Буйрак усти бези. Тузилмаларни белгиланг.",
+  "app_title_uz": "Buyrak usti bezi (Glandula suprarenalis) tuzilishi.",
+  "app_question_uz": "Buyrak usti bezining po'stloq qavatlari (koptokchasimon, tutamsimon, to'rsimon) va mag'iz qavatini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Buyrak usti bezi qavatlari va gormonlari:</b><br/>• <b>1 - Kapsula:</b> Biriktiruvchi to'qima qobig'i.<br/>• <b>2 - Koptokchasimon zona:</b> <b>Aldosteron (mineralokortikoidlar)</b> sintezlaydi.<br/>• <b>3 - Tutamsimon zona:</b> <b>Kortizol (glyukokortikoidlar)</b> ajratadi.<br/>• <b>4 - To'rsimon zona:</b> <b>Androgenlar (jinsiy gormonlar)</b> sintezlaydi.<br/>• <b>5 - Mag'iz qavati:</b> <b>Adrenalin va noradrenalin</b> ishlab chiqaradi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Зоны коры и мозговое вещество надпочечников:</b><br/>• <b>1 - Капсула.</b><br/>• <b>2 - Клубочковая зона:</b> Альдостерон.<br/>• <b>3 - Пучковая зона:</b> Кортизол.<br/>• <b>4 - Сетчатая зона:</b> Андрогены.<br/>• <b>5 - Мозговое вещество:</b> Адреналин и норадреналин.</div>"
+ },
+ {
+  "id": 19,
+  "image": "images/schemes/image15.png",
+  "official_question": "А ва В расмларда оғиз бўшлиғи шиллиқ пардасининг қайси турлари кўрсатилганини аниқланг . Тузилмаларни белгиланг.",
+  "app_title_uz": "Og'iz bo'shlig'i shilliq pardasi turlari (chaynash va qoplovchi).",
+  "app_question_uz": "A va B rasmlarda og'iz shilliq pardasining qaysi turlari berilgan va ularning epiteliy farqi nimada?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Og'iz shilliq pardasi turlari:</b><br/>• <b>A - Chaynash shilliq pardasi:</b> Qattiq tanglay va milkda; ko'p qavatli yassi muguzlanuvchi epiteliy, suyakka bevosita mahkam birikkan (shilliqosti qavati yo'q).<br/>• <b>B - Qoplovchi shilliq pardasi:</b> Lab, lunj, og'iz tubida; ko'p qavatli yassi muguzlanmaydigan epiteliy, harakatchan shilliqosti asosiga ega.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Типы слизистой оболочки полости рта:</b><br/>• <b>A - Жевательная (десна, твердое нёбо):</b> Многослойный плоский ороговевающий эпителий, неподвижно сращена с надкостницей.<br/>• <b>B - Выстилающая (губы, щеки, дно рта):</b> Многослойный плоский неороговевающий эпителий, подвижная подслизистая основа.</div>"
+ },
+ {
+  "id": 20,
+  "image": "images/schemes/image16.png",
+  "official_question": "Юмшоқ танглай. А ва В қисмларнинг тузилишини тушунтиринг.",
+  "app_title_uz": "Yumshoq tanglay (Palatum molle) gistologik tuzilishi.",
+  "app_question_uz": "Yumshoq tanglayning og'iz (A) va burun (B) yuzalarining epiteliy va bezlar tuzilishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Yumshoq tanglay:</b><br/>• <b>A - Og'iz yuzasi:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy va shilliq bezlari.<br/>• <b>B - Burun yuzasi:</b> Bir qavatli ko'p qatorli xilpillovchi (kiprikli) epiteliy va aralash bezlar.<br/>• O'rtada ko'ndalang-targ'il skelet muskullari joylashgan.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Строение мягкого нёба:</b><br/>• <b>A - Оральная поверхность:</b> Многослойный плоский неороговевающий эпителий, слизистые железы.<br/>• <b>B - Назальная поверхность:</b> Однослойный многорядный реснитчатый эпителий, смешанные железы.<br/>• В центре — скелетные мышцы.</div>"
+ },
+ {
+  "id": 21,
+  "image": "images/schemes/image17.png",
+  "official_question": "Тиш-милк боғланиши. Эпителий тузилишининг хусусиятларини тушунтиринг.",
+  "app_title_uz": "Tish-milk bog'lanishi (Birikuvchi epiteliy).",
+  "app_question_uz": "Tish-milk birikuvchi epiteliyining tuzilishi, hemidesmosomalari va himoya funksiyasini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tish-milk birikuvchi epiteliyi:</b><br/>• <b>Tuzilishi:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy bo'lib, milk egatchasi tubidan pastga qarab tishning emal kutikulasiga mahkam birikadi.<br/>• <b>Birikish mexanizmi:</b> Epiteliy hujayralari emal yuzasiga <b>gemidesmosomalar</b> va ichki bazal plastinka orqali birikadi.<br/>• <b>Himoya vazifasi:</b> Hujayralararo yoriqlari keng bo'lib, milk suyuqligi (leykotsitlar, IgA) sizib chiqib, tish atrofi to'qimalarini mikroblardan himoya qiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Зубодесневое соединение:</b><br/>• Прикрепляющийся эпителий выстилает дно десневой борозды и прикрепляется к кутикуле эмали <b>полудесмосомами</b>.<br/>• Высокая проницаемость обеспечивает ток десневой жидкости с нейтрофилами и антителами для защиты периодонта.</div>"
+ },
+ {
+  "id": 22,
+  "image": "images/schemes/image18.png",
+  "official_question": "Периодонт толаларининг асосий гурухларини жойлашиши. Толаларнинг йўналиши ва бирикиш сохаларини айтинг.",
+  "app_title_uz": "Periodont tolalari guruhlari va birikish sohalari.",
+  "app_question_uz": "Periodontning kollagen tolalari asosiy guruhlarini (alveolyar qirra, gorizontal, qiyshiq, apikal) ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Periodontning asosiy tolalari guruhlari:</b><br/>• <b>1 - Alveolyar qirra tolalari:</b> Tish bo'ynidan alveola suyagi cho'qqisiga boradi.<br/>• <b>2 - Gorizontal tolalar:</b> Sementdan alveola devoriga to'g'ri burchak ostida boradi; lateral harakatlarni cheklaydi.<br/>• <b>3 - Qiyshiq tolalar:</b> Eng katta guruh; sementga apikal yo'nalishda qiyshiq birikadi; chaynash bosimini suyakka uzatadi.<br/>• <b>4 - Apikal (uchki) tolalar:</b> Ildiz uchidan alveola tubiga radial yo'naladi.<br/>• <b>5 - Ildizlararo tolalar:</b> Ko'p ildizli tishlarning bifurkatsiya sohasida yotadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Группы волокон периодонта:</b><br/>• <b>1 - Волокна альвеолярного гребня.</b><br/>• <b>2 - Горизонтальные волокна.</b><br/>• <b>3 - Косые зубоальвеолярные волокна:</b> Трансформируют жевательное давление в натяжение кости.<br/>• <b>4 - Верхушечные волокна:</b> Защита сосудов апекса.<br/>• <b>5 - Межкорневые волокна.</b></div>"
+ },
+ {
+  "id": 23,
+  "image": "images/schemes/image19.png",
+  "official_question": "Дентин сезувчанлигининг теориялари. Хар бир теориянинг мохиятини қисқача тушунтиринг.",
+  "app_title_uz": "Dentin sezuvchanligi nazariyalari.",
+  "app_question_uz": "Dentin sezuvchanligining 3 ta nazariyasi (nerv, odontoblast, gidrodinamik) mohiyatini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Dentin sezuvchanligi nazariyalari:</b><br/>• <b>1 - To'g'ridan-to'g'ri innervatsiya nazariyasi:</b> Nerv tolalari dentin naychalari ichida bevosita qo'zg'aladi.<br/>• <b>2 - Odontoblast retseptor nazariyasi:</b> Odontoblastlar sensor retseptor bo'lib, impulslarni nerv tolalariga o'tkazadi.<br/>• <b>3 - Gidrodinamik nazariya (Brennstryom nazariyasi - asosiy):</b> Harorat va bosim ta'sirida dentin naychalaridagi suyuqlik oqimi pulpa chegarasidagi nerv oxirlarini mexanik qo'zg'atib, og'riq chaqiradi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Теории дентинной чувствительности:</b><br/>• <b>1 - Нервная теория.</b><br/>• <b>2 - Рецепторная теория одонтобластов.</b><br/>• <b>3 - Гидродинамическая теория Бреннстрёма:</b> Смещение дентинной жидкости раздражает нервные окончания сплетения Рашкова в пульпе.</div>"
+ },
+ {
+  "id": 24,
+  "image": "images/schemes/image20.png",
+  "official_question": "Эмаль чизиқлари ва эмаль тасмалари. Бу чизиқлар қандай хосил бўлади?",
+  "app_title_uz": "Emal chiziqlari (Retzius) va emal tasmalari (Ganter-Shreger).",
+  "app_question_uz": "Retzius chiziqlari va Ganter-Shreger tasmalari qanday hosil bo'ladi va farqlanadi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Emal chiziqlari va tasmalari:</b><br/>• <b>1 - Retzius chiziqlari:</b> Emalning ritmik o'sish va mineralizatsiya davriyligini ifodalaydi (ameloblastlarning davriy sekretor faolligi hisobiga hosil bo'ladi).<br/>• <b>2 - Ganter-Shreger tasmalari:</b> Emal prizmalari tutamlarining to'lqinsimon (S-simon) yo'nalishi va yorug'likning turli burchak ostida sinishi natijasida hosil bo'luvchi yorug' va qorong'i optik tasmalardir.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Линии Ретциуса и полосы Гунтера-Шрегера:</b><br/>• <b>Линии Ретциуса:</b> Отражают суточный ритм минерализации эмали амелобластами.<br/>• <b>Полосы Гунтера-Шрегера:</b> Оптическое чередование светлых и темных полос вследствие S-образного хода пучков эмалевых призм.</div>"
+ },
+ {
+  "id": 25,
+  "image": "images/schemes/image21.png",
+  "official_question": "Эмалнинг неонатал чизиғи. Бу чизиқ қачон ва қандай хосил бўлади? Тишнинг қайси қаттиқ тўқимасида худди шундай чизиқ бор?",
+  "app_title_uz": "Emalning neonatal chizig'i.",
+  "app_question_uz": "Neonatal chiziq qachon paydo bo'ladi? Yana qaysi qattiq to'qimada uchraydi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Neonatal chiziq:</b><br/>• <b>Hosil bo'lishi:</b> Chaqaloq tug'ilishi paytidagi oziqlanishning keskin o'zgarishi va metabolik stress natijasida ameloblastlar faoliyati sekinlashib hosil bo'ladi.<br/>• Barcha sut tishlarida va 1-doimiy molyarlarda uchraydi.<br/>• Xuddi shunday neonatal chiziq <b>Dentin</b> to'qimasida ham mavjud.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Неонатальная линия:</b><br/>• Формируется при рождении в момент перехода на энтеральное питание (утолщенная линия Ретциуса).<br/>• Имеется во всех молочных зубах и первых молярах.<br/>• Встречается также в <b>дентине</b>.</div>"
+ },
+ {
+  "id": 26,
+  "image": "images/schemes/image22.png",
+  "official_question": "Цемент жойлашиши. Хужайрали ва хужайрасиз цементнинг солиштирма тавсифини беринг. Тузилмаларни белгиланг.",
+  "app_title_uz": "Sement turlari: Hujayrali va hujayrasiz sement.",
+  "app_question_uz": "Hujayrasiz va hujayrali sementning lokalizatsiyasi, hujayraviy tarkibi va farqlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Sement turlari:</b><br/>• <b>1 - Hujayrasiz (birlamchi) sement:</b> Tish bo'yni va ildizning yuqori 2/3 qismida joylashadi; hujayralari bo'lmaydi, kalsiylangan kollagen tolalardan iborat.<br/>• <b>2 - Hujayrali (ikkilamchi) sement:</b> Ildiz uchida (apikal qismida) va bifurkatsiyalarda joylashadi; lakunalarda <b>sementotsitlar</b> saqlaydi va doimiy qalinlashib turadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Сравнение цемента:</b><br/>• <b>Бесклеточный:</b> Шейка и верхние 2/3 корня, не содержит клеток.<br/>• <b>Клеточный:</b> Верхушка корня, содержит <b>цементоциты</b> в лакунах.</div>"
+ },
+ {
+  "id": 27,
+  "image": "images/schemes/image23.png",
+  "official_question": "Дентин найчалари ва улар атрофидаги дентин. Тузилмаларни белгиланг. Дентин найчаларининг тузилиши ва вазифаларини тушунтиринг.",
+  "app_title_uz": "Dentin naychalari va peritubulyar/intertubulyar dentin.",
+  "app_question_uz": "Dentin naychasi tarkibi (Toms tolasi), peritubulyar va intertubulyar dentin xususiyatlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Dentin naychalari va turlari:</b><br/>• <b>1 - Dentin naychasi:</b> Pulpadan emalgacha boruvchi mikronaychalar.<br/>• <b>2 - Toms tolasi:</b> Odontoblast hujayrasining o'simtasi bo'lib, naycha ichida joylashadi.<br/>• <b>3 - Peritubulyar dentin:</b> Naycha devorini o'rab turuvchi gipermineralizatsiyalashgan qobiq.<br/>• <b>4 - Intertubulyar dentin:</b> Naychalar oralig'idagi asosiy kollagen tolalarga boy dentin massasi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Дентинные канальцы:</b><br/>• Внутри канальца проходит <b>отросток Томса</b> одонтобласта.<br/>• <b>Перитубулярный дентин:</b> Стенка канальца, сильно минерализован.<br/>• <b>Интертубулярный дентин:</b> Масса между канальцами, богата коллагеном I типа.</div>"
+ },
+ {
+  "id": 28,
+  "image": "images/schemes/image24.png",
+  "official_question": "Эмални секреция қилиш жараёни. Тузилмаларни белгиланг. Призмали эмалнинг хосил бўлишини тушунтиринг.",
+  "app_title_uz": "Emal sekretsiyasi jarayoni (Amelogenez).",
+  "app_question_uz": "Ameloblastlar tuzilishi, Toms o'simtasi va prizmali emal hosil bo'lishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Emal sekretsiyasi (Amelogenez):</b><br/>• <b>1 - Ameloblastlar:</b> Prizmatik sekretor hujayralar.<br/>• <b>2 - Toms o'simtasi:</b> Ameloblastning apikal uchidagi konussimon o'simta bo'lib, emal oqsillarini ajratadi.<br/>• Amelogenin va enamelin oqsillari kristallanib, <b>emal prizmalari</b>ni hosil qiladi. Tish chiqqach ameloblastlar nobud bo'ladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Амелогенез:</b><br/>• <b>Амелобласты и отросток Томса:</b> Секретируют белки эмали (амелогенины).<br/>• Кристаллы гидроксиапатита формируют эмалевые призмы.</div>"
+ },
+ {
+  "id": 29,
+  "image": "images/schemes/image25.png",
+  "official_question": "Пульпа тузилишининг схемаси. Пульпа қаватларининг тузилмаларини белгиланг.",
+  "app_title_uz": "Pulpa gistologik tuzilishi qavatlari.",
+  "app_question_uz": "Tish pulpasi qavatlarini (odontoblastlar, Veyl zonasi, hujayraga boy, markaziy) ko'rsating va ta'riflang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tish pulpasi qavatlari:</b><br/>• <b>1 - Odontoblastlar qavati:</b> Dentin hosil qiluvchi hujayralar qavati.<br/>• <b>2 - Veyl hujayrasiz zonasi:</b> Yupqa oraliq qatlam; unda Rashkov nerv chigali (subodontoblastik chigal) va kapillyarlar to'ri joylashadi.<br/>• <b>3 - Hujayralarga boy zona:</b> Zich fibroblastlar va poya hujayralar.<br/>• <b>4 - Markaziy pulpa:</b> Yirik qon tomirlar va nerv tutamlari.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Слои пульпы зуба:</b><br/>• 1 - Одонтобластический слой.<br/>• 2 - Бесклеточная зона Вейля (нервное сплетение Рашкова).<br/>• 3 - Клеточная зона.<br/>• 4 - Центральный слой с крупными сосудами и нервными стволиками.</div>"
+ },
+ {
+  "id": 30,
+  "image": "images/schemes/image26.png",
+  "official_question": "Эмаль ультраструктураси. Эмаль призмалари тузилишини тушунтиринг.",
+  "app_title_uz": "Emal ultrastrukturasi. Emal prizmalari tuzilishi.",
+  "app_question_uz": "Emal prizmasining shakli (kalit teshigi), kristallarning yo'nalishi va prizmalararo moddani tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Emal prizmasi:</b><br/>• <b>Shakli:</b> Ko'ndalang kesimda <b>'kalit teshigi'</b> shaklida (dumaloq boshcha va dum qismi).<br/>• Boshcha qismida kristallar bo'ylama o'qqa parallel, dum qismida esa burchak ostida yo'nalgan.<br/>• Prizmalararo modda prizmalarni o'zaro bog'laydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Эмалевая призма:</b><br/>• Форма 'замочной скважины'; в головке кристаллы параллельны оси, в хвосте ориентированы под углом.</div>"
+ },
+ {
+  "id": 31,
+  "image": "images/schemes/image27.png",
+  "official_question": "Тиш илдизи хосил бўлишини дастлабки босқичи. Тузилмаларни белгиланг. Эпителиал илдиз қинининг хосил бўлишида қайси хужайралар иштирок этади.",
+  "app_title_uz": "Tish ildizi hosil bo'lishining dastlabki bosqichi (Gertvig qini).",
+  "app_question_uz": "Gertvig qini qaysi hujayralardan hosil bo'ladi va ildiz rivojlanishidagi roli nima?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gertvig epitelial ildiz qini:</b><br/>• Ichki va tashqi emal epiteliyining birlashib chuqur o'sishidan hosil bo'ladi.<br/>• Tish so'rg'ichi hujayralarini odontoblastlarga aylantirib, ildiz dentini hosil bo'lishini induksiya qiladi.<br/>• So'ng parchalanib sementogenezga yo'l ochadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Влагалище Гертвига:</b><br/>• Слияние внутреннего и наружного эмалевого эпителия; индуцирует образование дентина корня.</div>"
+ },
+ {
+  "id": 32,
+  "image": "images/schemes/image28.png",
+  "official_question": "Расмда тиш куртаги ривожланишининг қайси босқичи кўрсатилган? Тузилмаларни белгиланг.",
+  "app_title_uz": "Tish kurtagi rivojlanishining qo'ng'iroq bosqichi.",
+  "app_question_uz": "Tish kurtagi qo'ng'iroq bosqichi qismlarini (emal a'zosi, tish so'rg'ichi, qopchasi) ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tish kurtagi - Qo'ng'iroq bosqichi:</b><br/>• <b>1 - Tashqi emal epiteliyi.</b><br/>• <b>2 - Emal a'zosi pulpasi (yulduzsimon retikulum).</b><br/>• <b>3 - Oraliq qatlam.</b><br/>• <b>4 - Ichki emal epiteliyi (ameloblastlar).</b><br/>• <b>5 - Tish so'rg'ichi:</b> Dentin va pulpa manbai.<br/>• <b>6 - Tish qopchasi:</b> Sement va periodont manbai.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Стадия колокола:</b><br/>• 1 - Наружный эмалевый эпителий.<br/>• 2 - Звездчатый ретикулум.<br/>• 3 - Внутренний эмалевый эпителий (амелобласты).<br/>• 4 - Зубной сосочек (дентин и пульпа).<br/>• 5 - Зубной мешочек (цемент и периодонт).</div>"
+ },
+ {
+  "id": 33,
+  "image": "images/schemes/image30.png",
+  "official_question": "Сўлак безининг бўлакчалар ичи чиқарув найларини хужайралари. Ушбу хужайралар қайси чиқарув найига тегишли? Тузилмаларни белгиланг.",
+  "app_title_uz": "So'lak bezi bo'lakcha ichi naylari hujayralari (Chiziqli nay).",
+  "app_question_uz": "Ushbu hujayralar qaysi nayga tegishli? Bazal chiziqlilikning tuzilishi va vazifasini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Chiziqli chiqaruv nayi (Ductus striatus):</b><br/>• Prizmatik hujayralar; bazal qismida chuqur plazmolemma burmalari va vertikal mitoxondriyalar ustunlari yotadi (bazal chiziqlilik).<br/>• Na+ va Cl- ni qayta so'rib, K+ va HCO3- ni ajratadi, so'lakni gipotonik qiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Исчерченный проток слюнной железы:</b><br/>• Инвагинации цитолеммы с цепочками митохондрий (базальная исчерченность).<br/>• Реабсорбция Na+ и Cl-, секреция K+ и гидрокарбоната.</div>"
+ },
+ {
+  "id": 34,
+  "image": "images/schemes/image31.png",
+  "official_question": "Сўлак безлари тузилишининг умумий кўриниши.  Тузилмаларни белгиланг.",
+  "app_title_uz": "So'lak bezlari tuzilishining umumiy ko'rinishi (Atsinuslar va naylar).",
+  "app_question_uz": "So'lak bezining sekretor bo'limlari (seroz, mukoz, aralash) va chiqaruv naylari ketma-ketligini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>So'lak bezlari arxitekturasi:</b><br/>• <b>1 - Seroz (oqsil) atsinus:</b> Piramidasimon serotsitlar (suyuq fermentli sekret).<br/>• <b>2 - Mukoz (shilliq) atsinus:</b> Mukotsitlar (qovushqoq shilliq).<br/>• <b>3 - Aralash atsinus:</b> Jannutsi seroz yarim oylari bilan.<br/>• <b>4 - Mioepitelial hujayralar:</b> Sekretni siqib chiqaradi.<br/>• <b>Naylar:</b> Oraliq nay -> Chiziqli nay -> Bo'laklararo nay.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Строение слюнной железы:</b><br/>• 1 - Белковые ацинусы.<br/>• 2 - Слизистые ацинусы.<br/>• 3 - Смешанные ацинусы с полулуниями Джаннуцци.<br/>• 4 - Миоэпителиоциты.<br/>• Протоки: вставочный -> исчерченный -> междольковый.</div>"
+ },
+ {
+  "id": 35,
+  "image": "images/schemes/image32.png",
+  "official_question": "Қизилўнгачнинг кўндаланг кесими. Унинг пардалари ва қаватларини белгиланг. Қизилўнгачнинг хусусий безлари қайси пардада жойлашган?",
+  "app_title_uz": "Qizilo'ngach ko'ndalang kesimi pardalari va qavatlari.",
+  "app_question_uz": "Qizilo'ngach pardalari va qavatlarini ayting. Xususiy bezlar qaysi pardada joylashgan?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Qizilo'ngach pardalari:</b><br/>• <b>1 - Shilliq parda:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy, muskul plastinkasi.<br/>• <b>2 - Shilliqosti pardasi:</b> <b>Qizilo'ngachning xususiy bezlari shilliqostida joylashgan</b> (mukoz bezlar).<br/>• <b>3 - Muskul pardasi:</b> Ichki sirkulyar va tashqi bo'ylama qavat.<br/>• <b>4 - Adventitsiya</b> (diafragma ostida seroza).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Оболочки пищевода:</b><br/>• 1 - Слизистая оболочка (многослойный плоский неороговевающий).<br/>• 2 - <b>Подслизистая основа:</b> Содержит собственные железы пищевода.<br/>• 3 - Мышечная оболочка.<br/>• 4 - Адвентициальная оболочка.</div>"
+ },
+ {
+  "id": 36,
+  "image": "images/schemes/image33.png",
+  "official_question": "Меъданинг фундал бези. Унинг бўлимлари ва хужайраларини белгиланг.",
+  "app_title_uz": "Me'daning fundal (xususiy) bezi bo'limlari va hujayralari.",
+  "app_question_uz": "Fundal bezning bo'limlari va 5 xil hujayralarini (parietal, bosh, shilliq, endokrin, kambial) ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Me'da fundal bezi hujayralari:</b><br/>• <b>1 - Parietal hujayralar:</b> HCl (xlorid kislota) va ichki Kastl omilini sintezlaydi.<br/>• <b>2 - Bosh hujayralar:</b> Pepsinogen fermentini ajratadi.<br/>• <b>3 - Shilliq bo'yin hujayralari:</b> Mutsinga boy himoya shillig'i ishlab chiqaradi.<br/>• <b>4 - Endokrin hujayralar:</b> Gastrin, gistamin, serotonin, somatostatin ajratadi.<br/>• <b>5 - Bo'yin kambial hujayralari:</b> Epiteliy regeneratsiyasini ta'minlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Клетки собственной железы желудка:</b><br/>• 1 - Париетальные: HCl и фактор Кастла.<br/>• 2 - Главные: Пепсиноген.<br/>• 3 - Шеечные слизистые: Слизь.<br/>• 4 - Эндокриноциты: Гастрин, серотонин.<br/>• 5 - Камбиальные клетки.</div>"
+ },
+ {
+  "id": 37,
+  "image": "images/schemes/image34.png",
+  "official_question": "Меъда. Мушак парда тузилишидаги хусусиятларини айтинг. Мушак парданинг қайси қаватини йўғонлашиши хисобига пилорик сфинктер хосил бўлади? Ауэрбах нерв чигали қаерда жойлашган?",
+  "app_title_uz": "Me'da muskul pardasi, pilorik sfinkter va Auerbax nerv chigali.",
+  "app_question_uz": "Pilorik sfinkter muskul pardasining qaysi qavatidan hosil bo'ladi va Auerbax chigali qayerda joylashgan?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Me'da muskul pardasi:</b><br/>• 3 ta qavatdan iborat: ichki qiyshiq, o'rta sirkulyar va tashqi bo'ylama.<br/>• <b>Pilorik sfinkter:</b> <b>O'rta sirkulyar qavatning kuchli qalinlashishi</b> hisobiga hosil bo'ladi.<br/>• <b>Auerbax nerv chigali:</b> O'rta sirkulyar va tashqi bo'ylama muskul qavatlari oralig'ida joylashadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Мышечная оболочка желудка:</b><br/>• <b>Пилорический сфинктер:</b> Утолщение <b>среднего циркулярного слоя</b>.<br/>• <b>Сплетение Ауэрбаха:</b> Расположено между циркулярным и продольным мышечными слоями.</div>"
+ },
+ {
+  "id": 38,
+  "image": "images/schemes/image35_36.png",
+  "official_question": "Меъданинг 2та турли қисмлари. Ушбу қисмларни фарқланг. Жавобингизни асослаб беринг.",
+  "app_title_uz": "Me'daning fundal va pilorik qismlari solishtirma tavsifi.",
+  "app_question_uz": "Me'daning fundal va pilorik qismlarini chuqurchalar va bezlariga qarab qanday farqlanadi?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Me'da qismlari farqlari:</b><br/>• <b>Fundal qism:</b> Chuqurchalari <b>sayoz</b> (1/4 qalinlikda), bezlari to'g'ri naysimon, parietal va bosh hujayralari juda ko'p.<br/>• <b>Pilorik qism:</b> Chuqurchalari <b>juda chuqur</b> (1/2 qalinlikda), bezlari kuchli shoxlangan, faqat shilliq va endokrin hujayralardan iborat.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Различия отделов желудка:</b><br/>• <b>Фундальный:</b> Ямочки мелкие (до 1/4 слизистой), железы прямые, много париетальных и главных клеток.<br/>• <b>Пилорический:</b> Ямочки глубокие (до 1/2 слизистой), железы разветвленные слизистые.</div>"
+ },
+ {
+  "id": 39,
+  "image": "images/schemes/image37.png",
+  "official_question": "Қизилўнгачнинг  шиллиқ ва шиллиқ ости пардалари. Тузилмаларни белгиланг.",
+  "app_title_uz": "Qizilo'ngachning shilliq va shilliqosti pardalari tuzilmalari.",
+  "app_question_uz": "Qizilo'ngach shilliq pardasi (epiteliy, xususiy plastinka, muskul plastinka) va shilliqostini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Qizilo'ngach shilliq qavatlari:</b><br/>• <b>1 - Epiteliy:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy.<br/>• <b>2 - Xususiy plastinka:</b> Biriktiruvchi to'qimali so'rg'ichlar.<br/>• <b>3 - Muskul plastinkasi:</b> Bo'ylama silliq muskul tolalari.<br/>• <b>4 - Shilliqosti pardasi:</b> Qizilo'ngachning xususiy shilliq bezlari joylashadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Слои пищевода:</b><br/>• 1 - Многослойный плоский неороговевающий эпителий.<br/>• 2 - Собственная пластинка.<br/>• 3 - Мышечная пластинка слизистой.<br/>• 4 - Подслизистая основа с собственными железами.</div>"
+ },
+ {
+  "id": 40,
+  "image": "images/schemes/image38_39.png",
+  "official_question": "Схемада ингичка ичакнинг 2та турли қисмлари берилган. Ушбу қисмларни аниқланг. Жавобингизни асослаб беринг.",
+  "app_title_uz": "Ingichka ichak qismlari (12 barmoqli ichak va Yonbosh ichak).",
+  "app_question_uz": "12 barmoqli ichak (Brunner bezlari) va Yonbosh ichak (Peyer pilakchalari) farqlarini asoslang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Ingichka ichak bo'limlari:</b><br/>• <b>A - 12 barmoqli ichak (Duodenum):</b> Shilliqosti pardasida (submucosa) shoxlangan shilliq <b>Brunner bezlari</b> mavjudligi bilan farqlanadi.<br/>• <b>B - Yonbosh ichak (Ileum):</b> Shilliq pardaning xususiy plastinkasi va submukozasida ulkan <b>Peyer pilakchalari (yirik limfoid follikulalar)</b> mavjud, Brunner bezlari bo'lmaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Дифференциальная диагностика тонкой кишки:</b><br/>• <b>12-перстная кишка:</b> В подслизистой основе лежат сложные <b>железы Бруннера</b>.<br/>• <b>Подвздошная кишка:</b> Содержит скопления узелков — <b>Пейеровы бляшки</b>; дуоденальные железы отсутствуют.</div>"
+ },
+ {
+  "id": 41,
+  "image": "images/schemes/image40.png",
+  "official_question": "Йўғон ичак. Хамма хужайралар ва тузилмаларни белгиланг.",
+  "app_title_uz": "Yo'g'on ichak (Intestinum crassum) gistologik tuzilishi.",
+  "app_question_uz": "Yo'g'on ichak shilliq pardasi xususiyatlari (vorsinkalar yo'qligi, chuqur kriptalar, qadaxsimon hujayralar)ni ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Yo'g'on ichak tuzilish xususiyatlari:</b><br/>• <b>1 - Vorsinkalarning bo'lmasligi:</b> Shilliq pardada vorsinkalar mutlaqo yo'q, yuzasi silliq.<br/>• <b>2 - Liberkyun kriptalari:</b> To'g'ri, juda chuqur va zich joylashgan naysimon botib kirishlar.<br/>• <b>3 - Qadaxsimon hujayralar:</b> Epiteliyda juda ko'p miqdorda bo'lib, axlat massalari siljishi uchun mo'l-ko'l shilliq ajratadi.<br/>• <b>4 - Taenia coli:</b> Muskul pardasining tashqi bo'ylama qavati 3 ta alohida bo'ylama tasma hosil qiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Особенности толстой кишки:</b><br/>• 1 - Отсутствие ворсинок.<br/>• 2 - Глубокие параллельные крипты Либеркюна.<br/>• 3 - Резкое преобладание бокаловидных экзокриноцитов (слизь).<br/>• 4 - Наружный мышечный слой образует 3 ленты (taeniae coli).</div>"
+ },
+ {
+  "id": 42,
+  "image": "images/schemes/image41.png",
+  "official_question": "Жигарнинг 3та гистофункционал бирликларини солиштирма тавсифини беринг. Тузилмаларни белгиланг.",
+  "app_title_uz": "Jigarning 3 ta gistofunksional birligi taqqoslanishi.",
+  "app_question_uz": "Klassik bo'lakcha, portal bo'lakcha va Rappaport atsinusining markazi va chegaralarini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Jigarning 3 ta modeli:</b><br/>• <b>1 - Klassik jigar bo'lakchasi:</b> Oltiburchakli prizma; markazida markaziy vena yotadi, burchaklarida triadalar joylashgan.<br/>• <b>2 - Portal bo'lakcha:</b> Uchburchak shaklda; markazida jigar triadasi, uchlarida 3 ta markaziy vena yotadi.<br/>• <b>3 - Rappaport atsinusi:</b> Rombsimon; terminal tomirlar o'qi bo'ylab O2 ta'minotiga ko'ra 1, 2, 3 funksional zonalarga bo'linadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Три единицы печени:</b><br/>• 1 - Классическая долька: Гексагональная, в центре — центральная вена, по углам триады.<br/>• 2 - Портальная долька: Треугольная, в центре — триада, по углам три центральные вены.<br/>• 3 - Ацинус Раппапорта: Ромбовидный, делится на 3 зоны по градиенту кислорода.</div>"
+ },
+ {
+  "id": 43,
+  "image": "images/schemes/image42.png",
+  "official_question": "Меъда ости бези. А харфи билан белгиланган тузилманиниг номини айтинг.  1, 2, 3 ва 4 рақамлари билан белгиланган тузилмаларни қандай эпителий қоплаб туради?",
+  "app_title_uz": "Me'da osti bezining ekzokrin qismi (Pankreatik atsinus).",
+  "app_question_uz": "A - Pankreatik atsinus. Atsinar, sentroatsinar va chiqaruv naylari epiteliysini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Me'da osti bezi ekzokrin qismi (A - Atsinus):</b><br/>• <b>1 - Atsinar hujayralar:</b> Bazal gomogen va apikal zimogen zonaga ega (hazm fermentlari sintezlaydi).<br/>• <b>2 - Sentroatsinar hujayralar:</b> Atsinus ichiga kirib turuvchi oraliq nay boshlang'ich hujayralari.<br/>• <b>3 - Oraliq chiqaruv nayi:</b> Bir qavatli yassi/past kubsimon epiteliy (bikarbonatlar ajratadi).<br/>• <b>4 - Bo'laklararo nay:</b> Bir qavatli prizmatik epiteliy.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Экзокринная часть поджелудочной железы:</b><br/>• Структура А: Ацинус.<br/>• 1 - Ациноциты (гранулы зимогена: трипсиноген, липаза).<br/>• 2 - Центроацинозные клетки.<br/>• 3 - Вставочные протоки (плоский/кубический эпителий, секреция HCO3-).<br/>• 4 - Междольковые протоки (призматический эпителий).</div>"
+ },
+ {
+  "id": 44,
+  "image": "images/schemes/image43.png",
+  "official_question": "Жигар бўлакчасининг фрагменти. Тузилмаларни белгиланг. 6 рақами билан белгиланган тузилманинг тузилишини тушунтиринг.",
+  "app_title_uz": "Jigar bo'lakchasi fragmenti. Disse bo'shlig'i.",
+  "app_question_uz": "Jigar sinusoidi, gepatotsitlar va 6 raqamidagi Disse bo'shlig'i tuzilishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Jigar sinusoidi va Disse bo'shlig'i (6):</b><br/>• <b>Disse perisinusoidal bo'shlig'i:</b> Sinusoid endoteliysi bilan gepatotsitlarning mikrovorsinkali plazmolemmasi orasidagi mikrotirqish.<br/>• Qon plazmasi gepatotsitlar bilan bevosita almashinadi.<br/>• Tarkibida <b>Ito hujayralari (A vitamini deposi va kollagen manbai)</b>, Pit-hujayralar va retikulyar tolalar yotadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Пространство Диссе (6):</b><br/>• Субмикроскопическое пространство между синусоидным эндотелием и микроворсинками гепатоцитов.<br/>• Содержит клетки Ито (депо витамина А), ретикулярные волокна и плазму крови.</div>"
+ },
+ {
+  "id": 45,
+  "image": "images/schemes/image42.png",
+  "official_question": "Меъда ости бези. В харфи билан белгиланган тузилманиниг номини айтинг. Бу тузилмани қайси хужайралар хосил қилади?",
+  "app_title_uz": "Me'da osti bezining endokrin qismi (Langergans orolchasi).",
+  "app_question_uz": "B - Langergans orolchasi. Uni hosil qiluvchi hujayralar (A, B, D, PP) va ularning gormonlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Langergans orolchasi (B) hujayralari:</b><br/>• <b>B-hujayralar (70-75%):</b> Markazda; <b>insulin</b> ishlab chiqaradi (qonda glyukozani pasaytiradi).<br/>• <b>A-hujayralar (20-25%):</b> Periferiyada; <b>glyukagon</b> ishlab chiqaradi (qonda glyukozani oshiradi).<br/>• <b>D-hujayralar (5-10%):</b> <b>Somatostatin</b> ajratadi.<br/>• <b>PP-hujayralar:</b> <b>Pankreatik polipeptid</b> sintezlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Островок Лангерганса (В):</b><br/>• B-клетки (70-75%): Инсулин.<br/>• A-клетки (20-25%): Глюкагон.<br/>• D-клетки (5-10%): Соматостатин.<br/>• PP-клетки (2-5%): Панкреатический полипептид.</div>"
+ },
+ {
+  "id": 46,
+  "image": "images/schemes/image44.png",
+  "official_question": "Буйрак таначасининг тузилиши.  Буйрак таначасининг қайси тузилмасини тузилишидаги хусусиятлар плазма фильтрацияси учун имконият яратади?",
+  "app_title_uz": "Buyrak tanachasi (Malpigi tanachasi) va filtratsiya mexanizmi.",
+  "app_question_uz": "Buyrak tanachasi tuzilishi va plazma filtratsiyasini ta'minlovchi omillarni ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Buyrak tanachasi va filtratsiya:</b><br/>• <b>Tuzilishi:</b> Fenestratsiyalangan koptokcha kapillyarlari va Shumlanskiy-Boumen kapsulasidan iborat.<br/>• <b>Filtratsiya omillari:</b> Keltiruvchi arteriolaning olib ketuvchi arterioladan kengligi hisobiga yuqori gidrostatik bosim (50-55 mm sim.ust.) va uch qavatli filtratsion to'siq (endoteliy, bazal membrana, podotsitlar) orqali birlamchi siydik filtrlanadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Почечное тельце:</b><br/>• Сосудистый клубочек и капсула Боумена.<br/>• Фильтрация обеспечивается высоким давлением (приносящая шире выносящей) и 3-слойным почечным фильтром (эндотелий, базальная мембрана, подоциты).</div>"
+ },
+ {
+  "id": 47,
+  "image": "images/schemes/image45.png",
+  "official_question": "Гепатоцит ультраструктураси. Тузилмаларни белгиланг. Ўт капилляри қандай хосил бўлишини тушунтиринг.",
+  "app_title_uz": "Gepatotsit ultrastrukturasi va o't kapillyari hosil bo'lishi.",
+  "app_question_uz": "Gepatotsit organellalari va qo'shni gepatotsitlar o'rtasida o't kapillyari qanday hosil bo'lishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gepatotsit va o't kapillyari:</b><br/>• Gepatotsitda donador EPS (oqsil sintezi), silliq EPS (detoksikatsiya va glikogen) va mitoxondriyalar ko'p.<br/>• <b>O't kapillyari:</b> O'z xususiy devoriga ega emas; <b>ikki qo'shni gepatotsitning apikal membranalaridagi egatchalar birlashishidan</b> hosil bo'ladi va qirralari zich tutashuvlar (zonula occludens) bilan germetik berkitilgan bo'ladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Желчный капилляр:</b><br/>• Не имеет собственной стенки; образован обращенными друг к другу желобками плазмолеммы соседних гепатоцитов, герметизирован плотными контактами (zonula occludens).</div>"
+ },
+ {
+  "id": 48,
+  "image": "images/schemes/image46.png",
+  "official_question": "Буйракда қон айланиши. Томирларни белгиланг. “Ажойиб тўр”нинг шаклланиши қайси рақамдан бошланади ва қайси рақам билан тугайди?",
+  "app_title_uz": "Buyrakda qon aylanishi va 'Ajoyib tomirlar to'ri' (Rete mirabile).",
+  "app_question_uz": "Buyrak tomirlari ketma-ketligi va 'Ajoyib to'r' qaysi tomirlar oralig'ida joylashganini ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Buyrakda 'Ajoyib to'r' (Rete mirabile):</b><br/>• <b>Boshlanishi:</b> Keltiruvchi arteriola (vas afferens);<br/>• <b>Koptokcha kapillyarlari</b>da plazma filtratsiyasi kechadi;<br/>• <b>Tugashi:</b> Olib ketuvchi arteriola (vas efferens).<br/>• Ikkita arteriola o'rtasida kapillyarlar joylashgani uchun 'ajoyib to'r' deb ataladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Чудесная сеть почки (Rete mirabile):</b><br/>• Начинается с <b>приносящей артериолы</b>, образует капилляры клубочка и заканчивается <b>выносящей артериолой</b>.</div>"
+ },
+ {
+  "id": 49,
+  "image": "images/schemes/image47.png",
+  "official_question": "Нефрон. 2, 3, 4 ва 5 рақамлари билан белгиланган тузилмаларни қандай эпителий қоплаб туради? Уларнинг тузилмаларини белгиланг.",
+  "app_title_uz": "Nefron naychalari epiteliy turlari.",
+  "app_question_uz": "Nefronning 2, 3, 4, 5 qismlari epiteliy turlarini (cho'tkasimon kubsimon, yassi, kubsimon) ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Nefron naychalari epiteliysi:</b><br/>• <b>2 - Proksimal naycha:</b> Bir qavatli kubsimon <b>cho'tkasimon hoshiyali</b> epiteliy (glyukoza va suv obligat reabsorbsiyasi).<br/>• <b>3 - Genle halqasi ingichka qismi:</b> Bir qavatli <b>yassi</b> epiteliy.<br/>• <b>4 - Genle halqasi qalin qismi:</b> Bir qavatli <b>kubsimon</b> epiteliy.<br/>• <b>5 - Distal naycha:</b> Bir qavatli kubsimon <b>cho'tkasiz</b> epiteliy (fakultativ reabsorbsiya).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Эпителий отделов нефрона:</b><br/>• 2 - Проксимальный: кубический со щеточной каемкой.<br/>• 3 - Тонкий отдел петли Генле: плоский.<br/>• 4 - Толстый отдел петли Генле: кубический.<br/>• 5 - Дистальный: кубический без каемки.</div>"
+ },
+ {
+  "id": 50,
+  "image": "images/schemes/image48.png",
+  "official_question": "Буйрак таначасининг тузилиши. Юкстагломеруляр аппаратнинг тузилмаларини белгиланг.",
+  "app_title_uz": "Yukstaglomerulyar apparat (YuGA) tuzilmalari.",
+  "app_question_uz": "Yukstaglomerulyar apparat tarkibiy qismlari (YuG hujayralari, zich dog', Gyormagtig hujayralari)ni ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Yukstaglomerulyar apparat (YuGA):</b><br/>• <b>1 - Yukstaglomerulyar (YuG) hujayralar:</b> Keltiruvchi arteriola devorida; qon bosimi tushganda <b>renin</b> ishlab chiqaradi.<br/>• <b>2 - Zich dog' (Macula densa):</b> Distal naycha devoridagi Na+ xemoretseptor hujayralari.<br/>• <b>3 - Gyormagtig (yukstavaskulyar) hujayralari:</b> Arteriola va zich dog' orasidagi oraliq hujayralar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Структуры ЮГА:</b><br/>• 1 - Юкстагломерулярные клетки (секреция ренина).<br/>• 2 - Плотное пятно (Macula densa) — хеморецептор Na+.<br/>• 3 - Клетки Гурмагтига (внеклубочковый мезангий).</div>"
+ },
+ {
+  "id": 51,
+  "image": "images/schemes/image49.png",
+  "official_question": "Нефрон. Фильтрацион тўсиқнинг тузилмаларини белгиланг.",
+  "app_title_uz": "Nefron filtratsion to'sig'i (Buyrak filtri) ultrastrukturasi.",
+  "app_question_uz": "Nefron filtratsion to'sig'ining 3 ta qatlamini ko'rsating va vazifasini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Filtratsion to'siq:</b><br/>• <b>1 - Fenestratsiyalangan endoteliy:</b> Qon hujayralarini tutib qoladi.<br/>• <b>2 - Uch qavatli bazal membrana:</b> O'lchamli to'siq va manfiy zaryadli geparan sulfat orqali oqsillarni qaytaradi.<br/>• <b>3 - Podotsitlar filtratsion tirqish diafragmasi:</b> Nefrin va podotsin oqsillari bilan mayda molekulalargacha filtrlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Фильтрационный барьер почки:</b><br/>• 1 - Фенестрированный эндотелий капилляров.<br/>• 2 - Трехслойная базальная мембрана с гепарансульфатом.<br/>• 3 - Щелевые диафрагмы между ножками подоцитов (нефрин, подоцин).</div>"
+ },
+ {
+  "id": 52,
+  "image": "images/schemes/image50.png",
+  "official_question": "Эгри-бугри уруғ найлари деворининг тузилиши. Гематотестикуляр тўсиқ тузилмаларини белгиланг.",
+  "app_title_uz": "Egri-bugri urug' naychalari devori va Gematotestikulyar to'siq.",
+  "app_question_uz": "Gematotestikulyar to'siq qanday hosil bo'ladi va spermatogenezdagi ahamiyati nima?",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gematotestikulyar to'siq:</b><br/>• Qo'shni <b>Sertoli tayanch hujayralari</b> orasidagi <b>zich tutashuvlar (zonula occludens)</b> orqali hosil bo'ladi.<br/>• Nay devorini bazal va adlyuminal qismlarga ajratadi.<br/>• Gaploid jinsiy hujayralarni autoimmun antitanachalar hujumidan saqlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Гематотестикулярный барьер:</b><br/>• Образован плотными контактами между клетками Сертоли.<br/>• Защищает гаплоидные сперматогенные клетки от аутоиммунной агрессии.</div>"
+ },
+ {
+  "id": 53,
+  "image": "images/schemes/image51.png",
+  "official_question": "Простата безини тузилишининг схемаси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Prostata bezi tuzilish sxemasi va zonalari.",
+  "app_question_uz": "Prostata bezi zonalari (periferik, markaziy, o'tish), fibromuskulyar stromasi va amiloid tanachalarni ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Prostata bezi:</b><br/>• <b>Fibromuskulyar stroma:</b> Silliq muskul va kollagen to'qima.<br/>• <b>Zonalar:</b> Periferik (70%, saraton eng ko'p uchraydi), markaziy (25%), o'tish zonasi (5%, xavfsiz adenoma rivojlanadi).<br/>• <b>Corpora amylacea:</b> Qatlamli amiloid tanachalar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Строение предстательной железы:</b><br/>• Фибромускулярная строма с гладкими миоцитами.<br/>• Зоны: периферическая (70%), центральная (25%), переходная (5%).<br/>• Простатические тельца (Corpora amylacea).</div>"
+ },
+ {
+  "id": 54,
+  "image": "images/schemes/image52.png",
+  "official_question": "Овариал-менструал циклнинг гормонал бошқаруви. Гипофиз (А, В) ва тухумдон (C,D) гормонларини, уларнинг таъсири остида фаолият кўрсатувчи органларни (I,II), эндометрий қаватларини (1,2) хамда менструал циклнинг  даврларини(а,б,в) белгиланг.",
+  "app_title_uz": "Ovarial-menstrual siklning gormonal boshqaruvi.",
+  "app_question_uz": "Gipofiz (A, B) va tuxumdon (C, D) gormonlari, endometriy qavatlari va davrlarini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gormonal boshqaruv:</b><br/>• <b>Gipofiz:</b> A - FSH (follikulalarni o'stiradi), B - LH (ovulyatsiya va sariq tana).<br/>• <b>Tuxumdon:</b> C - Estrogenlar (proliferatsiya chaqiradi), D - Progesteron (sekretsiyani ta'minlaydi).<br/>• <b>Endometriy:</b> 1 - Funksional qavat, 2 - Bazal qavat.<br/>• <b>Davrlar:</b> a - Menstrual, b - Proliferativ, c - Sekretor.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Гормональная регуляция:</b><br/>• А — ФСГ, В — ЛГ.<br/>• С — Эстрогены, D — Прогестерон.<br/>• 1 — Функциональный слой, 2 — Базальный слой.<br/>• а — Десквамация, б — Пролиферация, в — Секреция.</div>"
+ },
+ {
+  "id": 55,
+  "image": "images/schemes/image53.png",
+  "official_question": "Овариал цикл.  Турли типдаги фолликулаларнинг тузилмаларини белгиланг.",
+  "app_title_uz": "Ovarial sikl: Follikulalarning rivojlanish bosqichlari.",
+  "app_question_uz": "Follikulogenez bosqichlarini (primordial, birlamchi, ikkilamchi, Graaf pufakchasi, sariq tana) ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Follikulogenez bosqichlari:</b><br/>• <b>1 - Primordial:</b> 1 qator yassi hujayrali.<br/>• <b>2 - Birlamchi:</b> Zona pellucida va ko'p qatorli granulyoza.<br/>• <b>3 - Ikkilamchi:</b> Suyuqlikli bo'shliq va teka qobig'i.<br/>• <b>4 - Graaf pufakchasi:</b> Tuxum do'mbog'chasi va nurlik toj.<br/>• <b>5 - Sariq tana:</b> Progesteron sintezlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Стадии фолликулов:</b><br/>• 1 - Примордиальный, 2 - Первичный, 3 - Вторичный, 4 - Граафов пузырек, 5 - Желтое тело.</div>"
+ },
+ {
+  "id": 56,
+  "image": "images/schemes/image54.png",
+  "official_question": "Сут бези альвеоласининг тузилиши. Тузилмаларни белгиланг.",
+  "app_title_uz": "Sut bezi alveolasi tuzilishi va sekretsiya mexanizmi.",
+  "app_question_uz": "Sut bezi alveolasi laktotsitlari, mioepitelial hujayralari va sut sekretsiyasi turlarini (apokrin, merokrin) ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Sut bezi alveolasi:</b><br/>• <b>1 - Laktotsitlar:</b> Oqsillar merokrin yo'l bilan, yog' tomchilari esa <b>apokrin usulda</b> ajraladi.<br/>• <b>2 - Mioepitelial hujayralar:</b> Oksitotsin ta'sirida qisqarib, sutni chiqaruv naylariga haydaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Альвеола молочной железы:</b><br/>• Белки секретируются мерокриново, липиды — апокриново.<br/>• Миоэпителиоциты сокращаются под влиянием окситоцина.</div>"
+ },
+ {
+  "id": 57,
+  "image": "images/schemes/image55.png",
+  "official_question": "Эндометрий. Менструал циклнинг А, В ва С босқичларини айтинг. Тузилмаларни белгиланг.",
+  "app_title_uz": "Endometriy: Menstrual sikl bosqichlari (A, B, C).",
+  "app_question_uz": "Endometriyning A, B, C bosqichlari (deskvamatsiya, proliferativ, sekretor) bezlari va tomirlari o'zgarishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Endometriy fazalari:</b><br/>• <b>A - Menstrual (deskvamatsiya):</b> Funksional qavat ko'chib tushadi.<br/>• <b>B - Proliferativ:</b> Estrogenlar ta'sirida qalinlashadi, bezlar to'g'ri naysimon bo'ladi.<br/>• <b>C - Sekretor:</b> Progesteron ta'sirida bezlar arra tishli buramalangan bo'lib kengayadi, glikogen to'planadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Фазы эндометрия:</b><br/>• А — Десквамация (отторжение).<br/>• В — Пролиферация (прямые железы под действием эстрогенов).<br/>• С — Секреция (извитые пилообразные железы с гликогеном под влиянием прогестерона).</div>"
+ },
+ {
+  "id": 58,
+  "image": "images/schemes/image56.png",
+  "official_question": "Мияча нейронларининг ўзаро боғланишлари. Тузилмаларни белгиланг.",
+  "app_title_uz": "Miyacha po'stlog'i neyronlari va afferent tolalari aloqasi.",
+  "app_question_uz": "Miyachaning 3 qavati neyronlari (Purkinye, savatsimon, donador) va tolalari (lianasimon, yo'sinmon) aloqasini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Miyacha neyronlari va tolalari:</b><br/>• <b>Purkinye hujayralari:</b> Yagona efferent tormozlovchi neyronlar.<br/>• <b>Savatsimon hujayralar:</b> Purkinye tanasi atrofida savat hosil qilib tormozlaydi.<br/>• <b>Donador hujayralar:</b> Parallel tolalar orqali Purkinyeni qo'zg'atadi.<br/>• <b>Lianasimon tolalar:</b> To'g'ridan-to'g'ri Purkinye dendritlariga keladi.<br/>• <b>Yo'sinmon tolalar:</b> Donador hujayralar orqali ta'sir qiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Связи коры мозжечка:</b><br/>• Клетки Пуркинье — единственный тормозной выход коры.<br/>• Корзинчатые клетки тормозят тела Пуркинье.<br/>• Лазящие волокна идут прямо к дендритам Пуркинье; моховидные — к клеткам-зернам.</div>"
+ },
+ {
+  "id": 59,
+  "image": "images/schemes/image57.png",
+  "official_question": "Марказий нерв системасининг нейроглияси.  Тузилмаларни белгиланг.",
+  "app_title_uz": "Markaziy nerv sistemasining neyrogliyasi turlari.",
+  "app_question_uz": "MNS neyrogliyasi turlari (astrositlar, oligodendrotsitlar, mikrogliya, ependimotsitlar) va vazifalarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>MNS neyrogliyasi:</b><br/>• <b>1 - Astrositlar (protoplazmatik va tolali):</b> Gematoensefalik to'siqni hosil qiladi, tayanch va trofik vazifa.<br/>• <b>2 - Oligodendrotsitlar:</b> MNS da mielin qobig'ini hosil qiladi.<br/>• <b>3 - Ependimotsitlar:</b> Qorinchalarni astarlovchi kiprikli hujayralar (likvor aylanishi).<br/>• <b>4 - Mikrogliya:</b> MNS makrofaglari (fagotsitoz).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Глия ЦНС:</b><br/>• 1 - Астроциты (ГЭБ и трофика).<br/>• 2 - Олигодендроциты (миелинизация).<br/>• 3 - Эпендимоциты (выстилка желудочков).<br/>• 4 - Микроглия (фагоцитоз).</div>"
+ },
+ {
+  "id": 60,
+  "image": "images/schemes/image58.png",
+  "official_question": "Мия пардалари. Тузилмаларни белгиланг.",
+  "app_title_uz": "Miya pardalari (Meninges) gistologik tuzilishi.",
+  "app_question_uz": "Bosh va orqa miya pardalarini (qattiq, to'r, yumshoq) va subaraxnoidal bo'shliqni belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Miya pardalari:</b><br/>• <b>1 - Qattiq parda (Dura mater):</b> Zich biriktiruvchi to'qima, venoz sinuslar saqlaydi.<br/>• <b>2 - To'r parda (Arachnoidea):</b> Tomirsiz parda.<br/>• <b>3 - Subaraxnoidal bo'shliq:</b> Likvor (orqa miya suyuqligi) aylanish bo'shlig'i.<br/>• <b>4 - Yumshoq parda (Pia mater):</b> Qon tomirlarga boy, miya egatlarigacha kiradi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Оболочки мозга:</b><br/>• 1 - Твердая (Dura mater).<br/>• 2 - Паутинная (Arachnoidea).<br/>• 3 - Субарахноидальное пространство (ликвор).<br/>• 4 - Мягкая (Pia mater) с сосудами.</div>"
+ },
+ {
+  "id": 61,
+  "image": "images/schemes/image59.png",
+  "official_question": "Бош мия ярим шарлари пўстлоғининг цитоархитектоникаси.",
+  "app_title_uz": "Bosh miya yarim sharlari po'stlog'ining tsitoarxitektonikasi.",
+  "app_question_uz": "Bosh miya po'stlog'ining 6 ta qavatini ketma-ketlikda ayting va piramidal neyronlarni ta'riflang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Bosh miya po'stlog'ining 6 qavati:</b><br/>• <b>I - Molekulyar qavat:</b> Mayda gorizontal neyronlar va nerv tolalari to'ri.<br/>• <b>II - Tashqi donador qavat:</b> Mayda piramidal va yulduzsimon assotsiativ neyronlar.<br/>• <b>III - Tashqi piramidal qavat:</b> O'rta va kichik piramidalar (komissural tolalar).<br/>• <b>IV - Ichki donador qavat:</b> Asosiy afferent sezuvchi impulslar kelib tushadigan qavat.<br/>• <b>V - Ichki piramidal (ganglionar) qavat:</b> Yirik <b>Bets gigant piramidalari</b> (ixtiyoriy harakat piramidal yo'llari boshlanadi).<br/>• <b>VI - Polimorf qavat:</b> Turli shakldagi neyronlar.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>6 слоев коры больших полушарий:</b><br/>• I - Молекулярный; II - Наружный зернистый; III - Наружный пирамидный; IV - Внутренний зернистый; V - Ганглионарный (гигантские клетки Беца); VI - Полиморфный.</div>"
+ },
+ {
+  "id": 62,
+  "image": "images/schemes/image60.png",
+  "official_question": "Кўз тўр пардаси нейронларининг  ўзаро боғланишининг схемаси. Фақат нейронларни белгиланг. Бу нейронлар қандай алоқаларни таъминлаб беради?",
+  "app_title_uz": "Ko'z to'r pardasi neyronlarining o'zaro bog'lanishi.",
+  "app_question_uz": "To'r pardaning 3 asosiy neyron zanjiri (fotoretseptor, bipolyar, ganglionar) va oraliq neyronlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>To'r parda neyronlari zanjiri:</b><br/>• <b>Vertikal yo'nalish:</b> 1 - Fotoretseptorlar (tayoqcha va kolbachalar) -> 2 - Bipolyar neyronlar -> 3 - Ganglionar neyronlar (aksonlari ko'ruv nervini hosil qiladi).<br/>• <b>Lateral yo'nalish:</b> Gorizontal va amakrin neyronlar (yonma-yon neyronlarni tormozlab, tasvir aniqligi va kontrastini oshiradi).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Нейроны сетчатки:</b><br/>• Радиальная цепь: фоторецепторы -> биполяры -> ганглионарные клетки (зрительный нерв).<br/>• Горизонтальные и амакриновые клетки обеспечивают латеральное торможение и контраст.</div>"
+ },
+ {
+  "id": 63,
+  "image": "images/schemes/image61.png",
+  "official_question": "Киприкли тана. Тузилмаларни белгиланг.",
+  "app_title_uz": "Kiprikli tana (Corpus ciliare) tuzilishi va vazifalari.",
+  "app_question_uz": "Kiprikli so'rg'ichlar, ikki qavatli epiteliy va kiprikli muskulning vazifasini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Kiprikli tana:</b><br/>• <b>1 - Kiprikli so'rg'ichlar:</b> Ikki qavatli epiteliy bilan qoplangan; <b>ko'z ichki suyuqligini (humor aquosus)</b> ishlab chiqaradi.<br/>• <b>2 - Kiprikli (siliyar) muskul:</b> Silliq muskul tutamlari Tsinn boylami orqali gavharning egriligini o'zgartirib, <b>akkomodatsiyani</b> ta'minlaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Цилиарное тело:</b><br/>• Отростки с двухслойным эпителием продуцируют водянистую влагу камер глаза.<br/>• Цилиарная мышца обеспечивает аккомодацию через натяжение цинновой связки.</div>"
+ },
+ {
+  "id": 64,
+  "image": "images/schemes/image62.png",
+  "official_question": "Таёқчасимон ва колбачасимон хужайраларнинг ультраструктураси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Tayoqchasimon va kolbachasimon fotoretseptorlar ultrastrukturasi.",
+  "app_question_uz": "Fotoretseptorlarning tashqi segmenti, bog'lovchi kiprikchasi, ichki segmenti va sinapsini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tayoqcha va kolbachalar:</b><br/>• <b>1 - Tashqi segment:</b> Tayoqchalarda membranali disklar va <b>rodopsin</b> (oq-qora g'ira-shira ko'rish); kolbachalarda membranali yarim disklar va <b>yodopsin</b> (kunduzgi rangli ko'rish).<br/>• <b>2 - Bog'lovchi kiprikcha:</b> Mikronaychali tutashtiruvchi qism.<br/>• <b>3 - Ichki segment:</b> Mitoxondriyalar to'plangan ellipsoid va oqsil sintezlovchi mioid sohalari.<br/>• <b>4 - Sinaptik terminal:</b> Sferula va pedikula.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Ультраструктура фоторецепторов:</b><br/>• Наружный сегмент: диски с родопсином (палочки, сумеречное зрение) и складки с йодопсином (колбочки, цветовое зрение).<br/>• Внутренний сегмент: эллипсоид (митохондрии) и миоид (синтез опсинов).<br/>• Синаптическое окончание (сферула/ножка).</div>"
+ },
+ {
+  "id": 65,
+  "image": "images/schemes/image63.png",
+  "official_question": "Мугуз парда. 1-5 рақамлар билан мугуз парданинг қайси тузилмалари белгиланган?",
+  "app_title_uz": "Ko'z muguz pardasi (Cornea) 5 ta qavati.",
+  "app_question_uz": "Muguz pardaning 5 ta qavatini ketma-ketlikda ayting va uning shaffoflik sabablarini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Muguz parda (Cornea)ning 5 qavati:</b><br/>• <b>1 - Oldingi epiteliy:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy.<br/>• <b>2 - Boumen membranasi:</b> Oldingi chegaraviy membrana.<br/>• <b>3 - Xususiy stroma:</b> Qat'iy parallel kollagen plastinkalari; qon tomirlari yo'q (90% qalinlik).<br/>• <b>4 - Desemet membranasi:</b> Orqa elastik membrana.<br/>• <b>5 - Orqa endoteliy:</b> Bir qavatli yassi epiteliy (stromani suvsizlantirib shaffoflikni saqlaydi).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>5 слоев роговицы:</b><br/>• 1 - Передний многослойный плоский неороговевающий эпителий.<br/>• 2 - Боуменова мембрана.<br/>• 3 - Собственное вещество (параллельные пластинки коллагена I типа, нет сосудов).<br/>• 4 - Десцеметова оболочка.<br/>• 5 - Задний эндотелий (откачивает воду для прозрачности).</div>"
+ },
+ {
+  "id": 66,
+  "image": "images/schemes/image60.png",
+  "official_question": "Кўз тўр пардасининг қаватларини белгиланг.",
+  "app_title_uz": "Ko'z to'r pardasi (Retina)ning 10 ta qavati.",
+  "app_question_uz": "To'r pardaning tashqaridan ichkariga qarab 10 ta qavatini sanab bering.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>To'r pardaning 10 qavati:</b><br/>• 1 - Pigment qavati.<br/>• 2 - Fotoretseptor qavati (tayoqcha, kolbacha).<br/>• 3 - Tashqi chegaraviy membrana.<br/>• 4 - Tashqi yadro qavati.<br/>• 5 - Tashqi to'rsimon qavat.<br/>• 6 - Ichki yadro qavati.<br/>• 7 - Ichki to'rsimon qavat.<br/>• 8 - Ganglionar qavat.<br/>• 9 - Nerv tolalari qavati.<br/>• 10 - Ichki chegaraviy membrana.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>10 слоев сетчатки:</b><br/>• 1 - Пигментный, 2 - Фотосенсорный, 3 - Наружная пограничная мембрана, 4 - Наружный ядерный, 5 - Наружный сетчатый, 6 - Внутренний ядерный, 7 - Внутренний сетчатый, 8 - Ганглионарный, 9 - Слой нервных волокон, 10 - Внутренняя пограничная мембрана.</div>"
+ },
+ {
+  "id": 67,
+  "image": "images/schemes/image64.png",
+  "official_question": "Кўз гавхари. Тузилмаларни белгиланг.  Кўз гавхарининг қайси тузилмаларидаги (рақамини кўрсатинг) ўзгаришлар катарактага олиб келади?",
+  "app_title_uz": "Ko'z gavhari (Lens cristallina) va katarakta patologiyasi.",
+  "app_question_uz": "Ko'z gavhari tuzilishi (kapsula, epiteliy, tolalar) va qaysi o'zgarishlar kataraktaga olib kelishini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Ko'z gavhari va katarakta:</b><br/>• <b>1 - Kapsula:</b> Qalin elastik qobiq.<br/>• <b>2 - Oldingi epiteliy:</b> Ekvator sohasida tolalar hosil qiluvchi o'sish zonasi.<br/>• <b>3 - Gavhar tolalari:</b> Shaffof kristallin oqsillari bilan to'lgan hujayralar.<br/>• <b>Katarakta:</b> Gavhar tolalari tarkibidagi <b>kristallin oqsillarining denaturatsiyasi va agregatsiyasi</b> natijasida tolalar xiralashadi va nur o'tkazmay qoladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Строение хрусталика и катаракта:</b><br/>• 1 - Капсула; 2 - Передний эпителий; 3 - Хрусталиковые волокна с кристаллинами.<br/>• <b>Катаракта:</b> Денатурация и агрегация кристаллинов хрусталиковых волокон ведет к помутнению хрусталика.</div>"
+ },
+ {
+  "id": 68,
+  "image": "images/schemes/image65.png",
+  "official_question": "Корти аъзоси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Eshituv a'zosi: Spiral (Korti) a'zosi gistologik tuzilishi.",
+  "app_question_uz": "Korti a'zosi tuzilmalari (tukli hujayralar, ustun hujayralari, Deyters, tektorial membrana)ni belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Korti a'zosi tuzilmalari:</b><br/>• <b>1 - Bazilyar membrana:</b> Rezonans beruvchi asosiy plastinka.<br/>• <b>2 - Ustun hujayralari:</b> Ichki Korti tunelini hosil qiladi.<br/>• <b>3 - Ichki tukli hujayralar (1 qator):</b> Asosiy eshituv mexanoretseptorlari.<br/>• <b>4 - Tashqi tukli hujayralar (3-5 qator):</b> Tovush kuchaytirgichlari.<br/>• <b>5 - Deyters falanga tayanch hujayralari.</b><br/>• <b>6 - Tektorial (qoplovchi) membrana:</b> Tebranishda tukchalarni bukib impuls hosil qiladi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Орган Корти:</b><br/>• 1 - Базилярная пластинка; 2 - Клетки-столбы и туннель; 3 - Внутренние волосковые клетки (1 ряд); 4 - Наружные волосковые клетки (3-5 рядов); 5 - Клетки Дейтерса; 6 - Текториальная мембрана.</div>"
+ },
+ {
+  "id": 69,
+  "image": "images/schemes/image66.png",
+  "official_question": "Эшитув қирраси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Vestibulyar tizim: Eshituv qirrasi (Crista ampullaris).",
+  "app_question_uz": "Crista ampullaris tuzilishi (tukli hujayralar, kupula) va burchakli tezlanishni qabul qilishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Ampulyar qirra (Crista ampullaris):</b><br/>• Yarim doira naylari ampulalarida joylashgan.<br/>• I va II tip tukli sensor hujayralar (stereotsiliya va kinotsiliya) hamda jelatinsimon <b>kupula (gumbaz)</b>dan iborat.<br/>• Endolimfa oqimi kupulani egib, <b>boshning burchakli tezlanishi va aylanishini</b> sezadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Ампулярный гребешок:</b><br/>• Сенсорные волосковые клетки типов I и II и желатинозный купол (купула).<br/>• Рецепция <b>углового ускорения</b> при смещении купола током эндолимфы.</div>"
+ },
+ {
+  "id": 70,
+  "image": "images/schemes/image67.png",
+  "official_question": "Таъм билиши пиёзчаси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Ta'm bilish piyozchasi (Caliculus gustatorius) tuzilishi.",
+  "app_question_uz": "Ta'm piyozchasi hujayralari (sensor, tayanch, bazal), ta'm g'ovagi va ta'm sezish mexanizmini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Ta'm bilish piyozchasi:</b><br/>• <b>Ta'm g'ovagi:</b> Moddalar kiradigan teshikcha.<br/>• <b>Sensor ta'm hujayralari:</b> Mikrovorsinkalarida ta'm retseptorlari joylashgan; nerv tolalari bilan sinaps hosil qiladi.<br/>• <b>Tayanch hujayralar.</b><br/>• <b>Bazal hujayralar:</b> Kambial bo'lib, har 10-14 kunda ta'm hujayralarini yangilab turadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Вкусовая почка:</b><br/>• Вкусовая пора, рецепторные вкусовые клетки с микроворсинками, поддерживающие клетки и базальный камбий.</div>"
+ },
+ {
+  "id": 71,
+  "image": "images/schemes/image68.png",
+  "official_question": "Эшитув доғи. Унинг рецептор хужайраларини белгиланг. Бу хужайралар қандай турларга бўлинади? Тузилмаларни белгиланг.",
+  "app_title_uz": "Vestibulyar tizim: Eshituv dog'i (Macula utriculi et sacculi).",
+  "app_question_uz": "Daxliz dog'i (Makula) retseptor hujayralari (I va II tip), otolit membranasi va tortishish kuchini sezishini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Muvozanat dog'lari (Makulalar):</b><br/>• I va II tip tukli sensor hujayralardan iborat.<br/>• <b>Otolit membranasi:</b> Kalsiy karbonat kristallaridan iborat <b>otolitlar (statokoniyalar)</b> saqlaydi.<br/>• <b>Gravitatsiya (tortishish kuchi)</b> va <b>to'g'ri chiziqli tezlanish</b>ni sezadi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Пятна мешочков (Maculae):</b><br/>• Волосковые клетки типов I и II.<br/>• Отолитовая мембрана с кристаллами карбоната кальция.<br/>• Рецепция <b>линейного ускорения</b> и <b>гравитации</b>.</div>"
+ },
+ {
+  "id": 72,
+  "image": "images/schemes/image69.png",
+  "official_question": "Найсимон суякнинг тузилиши. Тузилмаларни белгиланг.",
+  "app_title_uz": "Naysimon suyak diafizi gistologik tuzilishi.",
+  "app_question_uz": "Naysimon suyak diafizining 3 qavatini (tashqi bosh, osteonlar, ichki bosh plastinkalar) va periostni ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Naysimon suyak diafizi:</b><br/>• <b>1 - Periost (suyak usti pardasi):</b> Tomirlar va osteogen osteoblastlar (suyakning eniga o'sishi).<br/>• <b>2 - Tashqi umumiy (bosh) plastinkalar qavati.</b><br/>• <b>3 - Osteonlar qavati:</b> Osteonlar (Gavers kanali va konsentrik suyak plastinkalari) hamda oraliq plastinkalar.<br/>• <b>4 - Ichki umumiy plastinkalar qavati.</b><br/>• <b>5 - Endoost</b> va ilik bo'shlig'i.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Диафиз трубчатой кости:</b><br/>• 1 - Периост (надкостница).<br/>• 2 - Наружные генеральные пластинки.<br/>• 3 - Слой остеонов (остеоны с каналами Гаверса) и вставочные пластинки.<br/>• 4 - Внутренние генеральные пластинки.<br/>• 5 - Эндост.</div>"
+ },
+ {
+  "id": 73,
+  "image": "images/schemes/image70.png",
+  "official_question": "Скелет мушак толасининг тузилишини тушунтиринг. Тузилмаларни белгиланг.",
+  "app_title_uz": "Skelet muskul tolasining ultrastrukturasi va sarkomer tuzilishi.",
+  "app_question_uz": "Sarkomer (Z-chiziq, A-disk, I-disk, H-zona), T-naychalar va triada tuzilishini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Sarkomer va triada:</b><br/>• <b>Sarkomer:</b> Ikki Z-chiziq orasidagi qisqaruvchi birlik.<br/>• <b>I-disk:</b> Yupqa aktin filamentlari.<br/>• <b>A-disk:</b> Qalin miozin va aktin tolalari ustma-ust tushgan qism; markazida H-zona va M-chiziq.<br/>• <b>Triada:</b> 1 ta T-naycha va 2 ta terminal sisterna; Ca2+ ionlarini ajratib muskulni qisqartiradi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Саркомер и триада:</b><br/>• Участок между Z-линиями. I-диск (актин), A-диск (актин + миозин), H-зона.<br/>• Триада: Т-трубочка + 2 терминальные цистерны (выброс Ca2+ для сокращения).</div>"
+ },
+ {
+  "id": 74,
+  "image": "images/schemes/image71.png",
+  "official_question": "Микроциркулятор тизим. Тузилмаларни белгиланг.",
+  "app_title_uz": "Mikrotsirkulyator tomirlar to'shagi tuzilishi.",
+  "app_question_uz": "Mikrotsirkulyator o'zanning bo'g'inlarini (arteriola, metarteriola, kapillyarlar, venula, AVA) ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Mikrotsirkulyator o'zan:</b><br/>• 1 - Arteriola (rezistiv tomir).<br/>• 2 - Metarteriola va prekapillyar sfinkterlar.<br/>• 3 - Haqiqiy kapillyarlar to'ri (modda almashinuvi).<br/>• 4 - Postkapillyar venula (leykotsitlar migratsiyasi).<br/>• 5 - Muskulli venulalar.<br/>• 6 - Arteriolo-venulyar anastomozlar (shuntlar).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Микроциркуляторное русло:</b><br/>• 1 - Артериола; 2 - Метартериола со сфинктерами; 3 - Истинные капилляры; 4 - Посткапиллярная венула; 5 - Венулы; 6 - Артериоло-венозные анастомозы.</div>"
+ },
+ {
+  "id": 75,
+  "image": "images/schemes/image72.png",
+  "official_question": "А ва В схемалардаги гемоцитопоэз    турини аниқланг. 1-4 хужайраларини белгиланг.",
+  "app_title_uz": "Gemotsitopoez: Eritropoez va Granulotsitopoez sxemasi.",
+  "app_question_uz": "A (Eritropoez) va B (Granulotsitopoez) bosqichlaridagi hujayralar ketma-ketligini aniqlang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Gemotsitopoez:</b><br/>• <b>A - Eritropoez:</b> Proeritroblast -> Bazofil eritroblast -> Polixromatofil eritroblast -> Oksifil eritroblast (yadro chiqariladi) -> Retikulotsit -> Yetuk eritrotsit.<br/>• <b>B - Granulotsitopoez:</b> Miyeloblast -> Promiyelotsit -> Miyelotsit -> Metamiyelotsit -> Tayoqcha yadroli -> Segment yadroli granulotsit.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Гемоцитопоэз:</b><br/>• А - Эритропоэз: Проэритробласт -> Базофильный -> Полихроматофильный -> Оксифильный нормоцит -> Ретикулоцит -> Эритроцит.<br/>• В - Гранулоцитопоэз: Миелобласт -> Промиелоцит -> Миелоцит -> Метамиелоцит -> Палочкоядерный -> Сегментоядерный.</div>"
+ },
+ {
+  "id": 76,
+  "image": "images/schemes/image73.png",
+  "official_question": "Танглай муртаги.  Тузилмаларни белгиланг.",
+  "app_title_uz": "Tanglay murtagi (Tonsilla palatina) gistologik tuzilishi.",
+  "app_question_uz": "Tanglay murtagi epiteliysi, kriptalari, limfoid follikulalari va gemikapsulasini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tanglay murtagi:</b><br/>• <b>1 - Epiteliy:</b> Ko'p qavatli yassi muguzlanmaydigan epiteliy; chuqur <b>kriptalarni</b> hosil qiladi.<br/>• <b>2 - Kripta epiteliysi:</b> Limfotsitlar bilan kuchli infiltratsiyalangan.<br/>• <b>3 - Limfoid follikulalar:</b> Reaktiv markazli B-hujayra to'plamlari.<br/>• <b>4 - Yarim kapsula:</b> Murtakni chuqur to'qimalardan ajratib turuvchi zich qobiq.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Небная миндалина:</b><br/>• 1 - Многослойный плоский неороговевающий эпителий с криптами.<br/>• 2 - Инфильтрированный лимфоцитами эпителий крипт.<br/>• 3 - Лимфоидные узелки с герминативными центрами.<br/>• 4 - Соединительнотканная псевдокапсула.</div>"
+ },
+ {
+  "id": 77,
+  "image": "images/schemes/image74.png",
+  "official_question": "Плацента. Тузилмаларни белгиланг.",
+  "app_title_uz": "Yo'ldosh (Placenta) tuzilishi va Gematoplasentar to'siq.",
+  "app_question_uz": "Plasentaning homila (xorion) va ona (bazal plastinka) qismlari hamda to'sig'ini belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Platsenta (Gemoxorial a'zo):</b><br/>• <b>Homila qismi:</b> Xorial plastinka va daraxtsimon xorion vorsinkalari.<br/>• <b>Ona qismi:</b> Asosiy tushuvchi parda (Decidua basalis - desidual hujayralar) va ona qoni bilan to'lgan vorsinkalararo lakunalar.<br/>• <b>Gematoplasentar to'siq:</b> Sinsitiotrofoblast, sitotrofoblast, bazal membrana va homila kapillyar endoteliysi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Плацента:</b><br/>• Плодная часть: хориальная пластинка и ворсинки хориона.<br/>• Материнская часть: Decidua basalis и лакуны с материнской кровью.<br/>• Гематоплацентарный барьер: синцитиотрофобласт, базальная мембрана, эндотелий капилляра плода.</div>"
+ },
+ {
+  "id": 78,
+  "image": "images/schemes/image75.png",
+  "official_question": "Ичак ворсикаси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Ingichka ichak vorsinkasi (Villus intestinalis) gistologik tuzilishi.",
+  "app_question_uz": "Ichak vorsinkasining epiteliysi va stromasi (limfa sinusi, kapillyar, muskul)ni ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Ichak vorsinkasi:</b><br/>• <b>1 - Epiteliy:</b> Cho'tkasimon hoshiyali enterotsitlar (so'rilish) va qadaxsimon hujayralar (shilliq).<br/>• <b>2 - Markaziy limfa sinusi (sutsimon limfa kapillyari):</b> Yog'lar (xilomikronlar) so'riladi.<br/>• <b>3 - Fenestratsiyalangan qon kapillyarlari:</b> Aminokislotalar va monosaxaridlar (oqsil va uglevodlarning parchalanish mahsulotlari) so'riladi.<br/>• <b>4 - Silliq muskul tolalari:</b> Vorsinkani qisqartirib, suyuqlikni haydaydi.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Кишечная ворсинка:</b><br/>• Каемчатые энтероциты и бокаловидные клетки.<br/>• Центральный млечный синус (всасывание липидов).<br/>• Сеть гемокапилляров (аминокислоты, глюкоза).<br/>• Гладкие миоциты стромы.</div>"
+ },
+ {
+  "id": 79,
+  "image": "images/schemes/axoneme_9x2_2.svg",
+  "official_question": "Расмдаги тузилмани     аниқланг. Унинг таркибий қисмларини рақамлари билан айтинг.",
+  "app_title_uz": "Kiprikcha (Aksonema) ultrastrukturasi.",
+  "app_question_uz": "Aksonemaning mikronaychalar formulasi (9x2+2), dinein tutqichlari va harakat mexanizmini tushuntiring.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Aksonema (Kiprikcha skeleti):</b><br/>• <b>Formulasi:</b> <b>(9 x 2) + 2</b>.<br/>• <b>1 - Periferik 9 ta dublet mikronaychalar:</b> A-subnaycha va B-subnaychadan iborat.<br/>• <b>2 - Markaziy juft mikronaycha.</b><br/>• <b>3 - Dinein tutqichlari:</b> <b>ATFaza</b> fermentiga ega; ATF energiyasi hisobiga mikronaychalarni bir-biriga sirpantirib, kiprikchaning urish harakatini ta'minlaydi.<br/>• <b>4 - Radial spitsalar va neksin ko'prikchalari.</b></div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Аксонема реснички:</b><br/>• Формула: (9х2) + 2.<br/>• 9 дублетов микротрубочек по периферии и пара в центре.<br/>• <b>Динеиновые ручки</b> обладают АТФазной активностью и обеспечивают биение за счет скольжения дублетов.<br/>• Радиальные спицы и нексин.</div>"
+ },
+ {
+  "id": 80,
+  "image": "images/schemes/image77.png",
+  "official_question": "Қалқонсимон безнинг бўлакчаси. Тузилмаларни белгиланг.",
+  "app_title_uz": "Qalqonsimon bez (Glandula thyroidea) bo'lakchasi va follikulalari.",
+  "app_question_uz": "Follikula devori (tirotsitlar), kolloid va parafollikulyar K-hujayralarni (kalsitonin) belgilang.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Qalqonsimon bez bo'lakchasi:</b><br/>• <b>1 - Follikulalar:</b> Bezning asosiy birligi.<br/>• <b>2 - Tirotsitlar:</b> Bir qavatli kubsimon epiteliy; <b>T3 (triyodtironin) va T4 (tiroksin)</b> sintezlaydi.<br/>• <b>3 - Kolloid:</b> Tiroglobulin oqsilining zaxira deposi.<br/>• <b>4 - Parafollikulyar K-hujayralar (C-cells):</b> <b>Kalsitonin</b> gormoni ishlab chiqaradi (qonda Ca2+ miqdorini pasaytiradi).</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Щитовидная железа:</b><br/>• 1 - Фолликулы.<br/>• 2 - Тироциты: однослойный кубический эпителий (синтез Т3 и Т4).<br/>• 3 - Коллоид (тиреоглобулин).<br/>• 4 - С-клетки (кальцитониноциты): синтез кальцитонина.</div>"
+ },
+ {
+  "id": 81,
+  "image": "images/schemes/image78.png",
+  "official_question": "Трахея девори. Трахея пардалари (А-D) ва уларнинг тузилмаларини белгиланг.",
+  "app_title_uz": "Traxeya devorining gistologik tuzilishi qavatlari (A-D).",
+  "app_question_uz": "Traxeya devorining A, B, C, D qavatlari (shilliq, shilliqosti, fibroz-tog'ay, adventitsiya)ni ko'rsating.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Traxeya devori qavatlari:</b><br/>• <b>A - Shilliq parda:</b> Bir qavatli ko'p qatorli xilpillovchi (kiprikli) epiteliy.<br/>• <b>B - Shilliqosti pardasi:</b> Traxeyaning murakkab aralash (oqsil-shilliq) bezlari joylashadi.<br/>• <b>C - Fibroz-tog'ay pardasi:</b> Gialin tog'aydan iborat C-simon taqasimon yarim halqalar; orqa devorida silliq muskul tolalari yotadi.<br/>• <b>D - Adventitsial parda:</b> Siyrak tolali biriktiruvchi to'qima.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Оболочки трахеи:</b><br/>• А - Слизистая оболочка (многорядный реснитчатый эпителий).<br/>• В - Подслизистая основа со смешанными железами.<br/>• С - Волокнисто-хрящевая (С-образные кольца гиалинового хряща).<br/>• D - Адвентиция.</div>"
+ },
+ {
+  "id": 82,
+  "image": "images/schemes/tooth_cap_stage_micro.jpg",
+  "official_question": "Расмда тиш куртаги ривожланишининг қайси босқичи кўрсатилган? Тузилмаларни белгиланг.",
+  "app_title_uz": "Tish kurtagi rivojlanishining qopqoqcha (shlyapka) bosqichi.",
+  "app_question_uz": "Tish kurtagi rivojlanishining qaysi bosqichi berilgan (shlyapka/qopqoqcha) va uning tarkibiy qismlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Tish kurtagi - Qopqoqcha (Shlyapka) bosqichi:</b><br/>• <b>1 - Emal a'zosi:</b> Jag' epitelial plastinkasidan o'sib kirgan epitelial bo'rtiq botiqlashib shlyapka shakliga kiradi.<br/>• <b>2 - Tish so'rg'ichi:</b> Emal a'zosi ostidagi zich embrional mezenxima to'plami (bo'lg'usi dentin va pulpa).<br/>• <b>3 - Tish qopchasi:</b> Kurtakni o'rab turuvchi mezenxima qobig'i (bo'lg'usi sement va periodont).<br/><small class='img-credit'><a href='https://commons.wikimedia.org/wiki/File:Capstage11-23-05.jpg' target='_blank' rel='noopener'>Mikrofoto: Dozenist, Wikimedia Commons, CC BY-SA 3.0 (raqamlar qo'shilgan).</a></small></div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Стадия 'шапочки':</b><br/>• 1 - Эмалевый орган.<br/>• 2 - Зубной сосочек (источник дентина и пульпы).<br/>• 3 - Зубной мешочек (источник цемента и периодонта).<br/><small class='img-credit'><a href='https://commons.wikimedia.org/wiki/File:Capstage11-23-05.jpg' target='_blank' rel='noopener'>Микрофото: Dozenist, Wikimedia Commons, CC BY-SA 3.0 (добавлены цифры).</a></small></div>"
+ },
+ {
+  "id": 83,
+  "image": "images/schemes/image80.png",
+  "official_question": "Гипофиз. Гипофизнинг олдинги бўлагининг тузилмаларини белгиланг.",
+  "app_title_uz": "Gipofiz oldingi bo'lagi (Adenogipofiz) hujayraviy tarkibi.",
+  "app_question_uz": "Adenogipofizning xromofob va xromofil (atsidofil va bazofil) hujayralari va gormonlarini ayting.",
+  "current_answer_uz": "<div class='scheme-ans-content'><b>Adenogipofiz hujayralari:</b><br/>• <b>1 - Xromofoblar (~50%):</b> Bo'yalmaydigan poya kambial hujayralar yoki sekretini chiqargan hujayralar.<br/>• <b>2 - Atsidofil (oksifil) adenotsitlar (~35-40%):</b><br/>- <i>Somatotropotsitlar:</i> <b>STG (o'sish gormoni)</b>;<br/>- <i>Laktotropotsitlar:</i> <b>Prolaktin</b> (sut bezlari laktatsiyasi).<br/>• <b>3 - Bazofil adenotsitlar (~10%):</b><br/>- <i>Tireotropotsitlar:</i> <b>TSH (tireotrop gormon)</b>;<br/>- <i>Gonadotropotsitlar:</i> <b>FSH va LH</b> (follikulastimullovchi va lyuteinlovchi);<br/>- <i>Kortikotropotsitlar:</i> <b>ACTH (adrenokortikotrop gormon)</b>.</div>",
+  "current_answer_ru": "<div class='scheme-ans-content'><b>Клетки аденогипофиза:</b><br/>• 1 - Хромофобы (~50%): камбий или дегранулированные клетки.<br/>• 2 - Ацидофилы (~35-40%): соматотрофы (СТГ), лактотрофы (пролактин).<br/>• 3 - Базофилы (~10%): тиреотрофы (ТТГ), гонадотрофы (ФСГ, ЛГ), кортикотрофы (АКТГ).</div>"
+ }
+]
