@@ -132,6 +132,16 @@
     }
   }
 
+  // Removes a full-screen layer without letting the closing tap reach the page under it.
+  function dismissModal(el) {
+    if (!el || el.dataset.closing) return;
+    el.dataset.closing = '1';
+    el.removeAttribute('id');
+    el.style.transition = 'opacity 0.15s ease';
+    el.style.opacity = '0';
+    setTimeout(() => el.remove(), 350);
+  }
+
   function lockedCardHtml(kind, item, badge, filtered, idx) {
     const price = ACCESS && ACCESS.price ? ' · ' + ACCESS.price : '';
     const nav = (kind === 'q' || kind === 'c') && filtered ? seqNavHtml(kind, filtered, idx) : '';
@@ -144,7 +154,7 @@
             </div>
           </div>
           <div class="pro-lock-body">
-            <div class="pro-lock-icon" aria-hidden="true">🔒</div>
+            <div class="pro-lock-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"></rect><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"></path><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"></circle></svg></div>
             <p>${t('proLocked')}</p>
             <button type="button" class="pro-lock-btn" data-pro-link>${t('proGet')}${price}</button>
           </div>
@@ -258,7 +268,7 @@
       microscopePhoto: "Mikroskop fotosurati",
       atlasDiagram: "Atlas sxemasi",
       prev: "Oldingi",
-      proLocked: "Bu bo'lim PRO foydalanuvchilar uchun. PRO bilan barcha savollar, masalalar, preparatlar va sxemalar ochiladi.", proGet: "💎 PRO olish",
+      proLocked: "Bu bo'lim PRO foydalanuvchilar uchun. PRO bilan barcha savollar, masalalar, preparatlar va sxemalar ochiladi.", proGet: "PRO olish",
       seqPrevQ: "Oldingi savol", seqNextQ: "Keyingi savol", seqPrevC: "Oldingi masala", seqNextC: "Keyingi masala",
       jumpQ: "Savolga o'tish", jumpC: "Masalaga o'tish",
       viewMicro: "Mikroskop", viewAtlas: "Atlas", noAtlas: "Bu preparatning atlas rasmi yo'q",
@@ -326,7 +336,7 @@
       microscopePhoto: "Микроскоп фотосурати",
       atlasDiagram: "Атлас схемаси",
       prev: "Олдинги",
-      proLocked: "Бу бўлим PRO фойдаланувчилар учун. PRO билан барча саволлар, масалалар, препаратлар ва схемалар очилади.", proGet: "💎 PRO олиш",
+      proLocked: "Бу бўлим PRO фойдаланувчилар учун. PRO билан барча саволлар, масалалар, препаратлар ва схемалар очилади.", proGet: "PRO олиш",
       seqPrevQ: "Олдинги савол", seqNextQ: "Кейинги савол", seqPrevC: "Олдинги масала", seqNextC: "Кейинги масала",
       jumpQ: "Саволга ўтиш", jumpC: "Масалага ўтиш",
       viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Бу препаратнинг атлас расми йўқ",
@@ -394,7 +404,7 @@
       microscopePhoto: "Микрофотография",
       atlasDiagram: "Схема атласа",
       prev: "Предыдущий",
-      proLocked: "Этот раздел доступен в PRO. PRO открывает все вопросы, задачи, препараты и схемы.", proGet: "💎 Получить PRO",
+      proLocked: "Этот раздел доступен в PRO. PRO открывает все вопросы, задачи, препараты и схемы.", proGet: "Получить PRO",
       seqPrevQ: "Предыдущий вопрос", seqNextQ: "Следующий вопрос", seqPrevC: "Предыдущая задача", seqNextC: "Следующая задача",
       jumpQ: "Перейти к вопросу", jumpC: "Перейти к задаче",
       viewMicro: "Микроскоп", viewAtlas: "Атлас", noAtlas: "Для этого препарата нет рисунка из атласа",
@@ -462,7 +472,7 @@
       microscopePhoto: "Micrograph Photo",
       atlasDiagram: "Atlas Diagram",
       prev: "Previous",
-      proLocked: "This item is for PRO users. PRO unlocks all questions, cases, slides and schemes.", proGet: "💎 Get PRO",
+      proLocked: "This item is for PRO users. PRO unlocks all questions, cases, slides and schemes.", proGet: "Get PRO",
       seqPrevQ: "Previous question", seqNextQ: "Next question", seqPrevC: "Previous case", seqNextC: "Next case",
       jumpQ: "Go to question", jumpC: "Go to case",
       viewMicro: "Microscope", viewAtlas: "Atlas", noAtlas: "No atlas drawing for this slide",
@@ -1928,6 +1938,14 @@
   // TAB 6: SHAXSIY PROFIL VA YUTUQLAR (PERSONAL PROFILE & MASTERY)
   // (MUTLAQO SOXTA ISMLARSIZ, 100% SHAXSIY NATIJALAR)
   // --------------------------------------------------------
+  function themeBtnText() {
+    const dark = state.theme === 'dark';
+    if (state.lang === 'ru') return dark ? 'Дневной режим' : 'Ночной режим';
+    if (state.lang === 'uz-cyr') return dark ? 'Кундузги режим' : 'Тунги режим';
+    if (state.lang === 'en') return dark ? 'Light mode' : 'Dark mode';
+    return dark ? 'Kunduzgi rejim' : 'Tungi rejim';
+  }
+
   function renderProfile() {
     statsSummary.textContent = t('profileTitle');
     const p = state.profile;
@@ -2091,6 +2109,9 @@
           <button class="btn-secondary" id="btnEditProfile" style="display:inline-flex; align-items:center; gap:6px;">
             ${ICONS.edit} ${t('editProfile')}
           </button>
+          <button class="btn-secondary" id="btnThemeToggle" style="display:inline-flex; align-items:center; gap:6px;">
+            ${state.theme === 'dark' ? ICONS.sun : ICONS.moon} ${themeBtnText()}
+          </button>
           <button class="btn-secondary" id="btnResetProgress" style="display:inline-flex; align-items:center; gap:6px; color:var(--danger); border-color:rgba(239,68,68,0.3);">
             ${ICONS.trash} ${t('resetProgress')}
           </button>
@@ -2111,6 +2132,16 @@
           saveProfile();
           renderProfile();
         }
+      });
+    }
+
+    const btnTheme = document.getElementById('btnThemeToggle');
+    if (btnTheme) {
+      btnTheme.addEventListener('click', () => {
+        state.theme = state.theme === 'light' ? 'dark' : 'light';
+        safeStorage.set('histo_theme', state.theme);
+        applyTheme();
+        renderProfile();
       });
     }
 
@@ -2802,7 +2833,7 @@
 
     function closeViewer() {
       document.removeEventListener('keydown', handleKeyDown);
-      modal.remove();
+      dismissModal(modal);
     }
 
     function handleKeyDown(e) {
@@ -2829,7 +2860,7 @@
     let currentIdx = list.findIndex(s => s.id === schemeId);
     if (currentIdx === -1) currentIdx = 0;
 
-    let zoomLevel = 2.0;
+    let zoomLevel = 1.0;
     let panX = 0;
     let panY = 0;
     let lastDoubleZoomTime = 0;
@@ -2865,6 +2896,7 @@
       const schemeBadge = state.lang === 'uz-cyr' ? 'Схема' : (state.lang === 'ru' ? 'Схема' : (state.lang === 'en' ? 'Scheme' : 'Sxema'));
       const hideTxt = state.lang === 'uz-cyr' ? 'Ён панелни яшириш' : (state.lang === 'ru' ? 'Скрыть панель' : (state.lang === 'en' ? 'Hide Panel' : 'Yon panelni yashirish'));
       const showTxt = t('showStructures');
+      const answerTxt = state.lang === 'uz-cyr' ? 'Жавоб' : (state.lang === 'ru' ? 'Ответ' : (state.lang === 'en' ? 'Answer' : 'Javob'));
       const sidePanelTxt = state.lang === 'uz-cyr' ? 'Ён панел' : (state.lang === 'ru' ? 'Панель' : (state.lang === 'en' ? 'Side Panel' : 'Yon panel'));
 
       modal.innerHTML = `
@@ -2890,10 +2922,8 @@
           </div>
 
           <div class="lightbox-tools-mobile">
-            <button class="lightbox-btn" id="btnMobileToggleSide" style="background:#059669; color:#fff; padding:6px 10px;" title="${t('schemeAnswer')}">${ICONS.target}</button>
-            <button class="lightbox-btn" id="btnMobileZoomIn" style="background:#0284c7; color:#fff; padding:6px 10px;" title="${t('zoom')}">${ICONS.zoomIn}</button>
-            <button class="lightbox-btn" id="btnMobileZoomOut" style="background:rgba(255,255,255,0.12); color:#fff; padding:6px 10px;" title="${t('zoomOut')}">${ICONS.zoomOut}</button>
-            <button class="lightbox-btn" style="background:#ef4444; color:#fff; padding:6px 10px;" id="btnMobileCloseSlide">${ICONS.close}</button>
+            <button class="lightbox-btn lb-answer-toggle ${isSidePanelOpen ? 'is-on' : ''}" id="btnMobileToggleSide" aria-pressed="${isSidePanelOpen}" title="${t('schemeAnswer')}">${ICONS.target}<span>${answerTxt}</span></button>
+            <button class="lightbox-btn lb-close" id="btnMobileCloseSlide" title="${t('close')}" aria-label="${t('close')}">${ICONS.close}</button>
           </div>
         </div>
 
@@ -2901,20 +2931,13 @@
           
           <!-- LEFT / MAIN: Diagram Canvas Pane -->
           <div class="scheme-diagram-pane" id="schemeCanvasPane">
-            <div class="modal-zoom-quickbar">
-              <button class="quick-zoom-btn ${Math.abs(zoomLevel - 1.0) < 0.1 ? 'active' : ''}" data-zoom="1.0">100%</button>
-              <button class="quick-zoom-btn ${Math.abs(zoomLevel - 2.0) < 0.1 ? 'active' : ''}" data-zoom="2.0">200%</button>
-              <button class="quick-zoom-btn ${Math.abs(zoomLevel - 2.5) < 0.1 ? 'active' : ''}" data-zoom="2.5">250%</button>
-              <button class="quick-zoom-btn ${Math.abs(zoomLevel - 3.0) < 0.1 ? 'active' : ''}" data-zoom="3.0">300%</button>
-            </div>
-
             <div class="lightbox-content-wrap" id="slideImgWrap" style="flex:1; touch-action:none; width:100%; height:100%; display:flex; align-items:center; justify-content:center;">
               <img 
                 id="slideFullImg"
                 class="lightbox-img" 
                 src="${imgSrc}" 
                 alt="${sTitle}" 
-                style="transform: translate3d(${panX}px, ${panY}px, 0) scale(${zoomLevel}); cursor: ${zoomLevel > 1 ? 'grab' : 'zoom-in'}; max-width:94%; max-height:86vh; object-fit:contain;"
+                style="transform: translate3d(${panX}px, ${panY}px, 0) scale(${zoomLevel}); cursor: ${zoomLevel > 1 ? 'grab' : 'zoom-in'}; max-width:96%; max-height:96%; object-fit:contain;"
                 onerror="this.onerror=null; this.src='images/preparatlar_royxati.jpg';" 
               />
             </div>
@@ -2926,16 +2949,13 @@
             </div>
 
             <div class="lightbox-floating-dock" id="lightboxDock">
-              <button class="lightbox-dock-btn" id="btnDockPrev" title="${t('prev')}">${ICONS.chevLeft}</button>
+              <button class="lightbox-dock-btn" id="btnDockPrev" title="${t('prev')}" aria-label="${t('prev')}">${ICONS.chevLeft}</button>
               <span class="lightbox-dock-indicator">${currentIdx + 1} / ${list.length}</span>
-              <button class="lightbox-dock-btn" id="btnDockNext" title="${t('next')}">${ICONS.chevRight}</button>
+              <button class="lightbox-dock-btn" id="btnDockNext" title="${t('next')}" aria-label="${t('next')}">${ICONS.chevRight}</button>
               <div class="lightbox-dock-divider"></div>
-              <button class="lightbox-dock-btn" id="btnDockToggleSide" title="${t('schemeAnswer')}" style="background:#059669; width:auto; padding:0 12px; border-radius:20px; font-size:0.78rem; font-weight:700; gap:5px;">
-                ${ICONS.target} <span id="dockSideToggleText">${isSidePanelOpen ? sidePanelTxt : showTxt}</span>
-              </button>
-              <button class="lightbox-dock-btn" id="btnDockZoomIn" title="${t('zoom')}" style="background:#0284c7;">${ICONS.zoomIn}</button>
-              <button class="lightbox-dock-btn" id="btnDockZoomReset" title="${t('resetZoom')}" style="width:auto; padding:0 10px; border-radius:20px; font-size:0.78rem; font-weight:700; gap:4px;">${ICONS.reset} <span id="dockZoomPct">${Math.round(zoomLevel * 100)}%</span></button>
-              <button class="lightbox-dock-btn" id="btnDockZoomOut" title="${t('zoomOut')}">${ICONS.zoomOut}</button>
+              <button class="lightbox-dock-btn" id="btnDockZoomOut" title="${t('zoomOut')}" aria-label="${t('zoomOut')}">${ICONS.zoomOut}</button>
+              <button class="lightbox-dock-btn lb-zoom-pct" id="btnDockZoomReset" title="${t('resetZoom')}"><span id="dockZoomPct">${Math.round(zoomLevel * 100)}%</span></button>
+              <button class="lightbox-dock-btn" id="btnDockZoomIn" title="${t('zoom')}" aria-label="${t('zoom')}">${ICONS.zoomIn}</button>
             </div>
           </div>
 
@@ -3024,11 +3044,9 @@
       bindBtn('btnDockNext', goNext);
 
       bindBtn('btnZoomIn', () => doZoom(0.4));
-      bindBtn('btnMobileZoomIn', () => doZoom(0.4));
       bindBtn('btnDockZoomIn', () => doZoom(0.4));
 
       bindBtn('btnZoomOut', () => doZoom(-0.4));
-      bindBtn('btnMobileZoomOut', () => doZoom(-0.4));
       bindBtn('btnDockZoomOut', () => doZoom(-0.4));
 
       bindBtn('btnZoomReset', resetZoom);
@@ -3050,13 +3068,14 @@
 
         if (deskBtnTxt) deskBtnTxt.textContent = isSidePanelOpen ? hTxt : sTxt;
         if (dockBtnTxt) dockBtnTxt.textContent = isSidePanelOpen ? spTxt : sTxt;
+        const mobBtn = modal.querySelector('#btnMobileToggleSide');
+        if (mobBtn) { mobBtn.classList.toggle('is-on', isSidePanelOpen); mobBtn.setAttribute('aria-pressed', String(isSidePanelOpen)); }
 
         setTimeout(applyTransform, 50);
       }
 
       bindBtn('btnToggleSidePanel', toggleSidePanel);
       bindBtn('btnMobileToggleSide', toggleSidePanel);
-      bindBtn('btnDockToggleSide', toggleSidePanel);
       bindBtn('btnSidePanelCollapse', toggleSidePanel);
       bindBtn('btnSideFooterPrev', goPrev);
       bindBtn('btnSideFooterNext', goNext);
@@ -3083,7 +3102,7 @@
       let initialScale = 1.0;
 
       function onPointerDown(e) {
-        if (e.target.closest('.lightbox-floating-dock') || e.target.closest('.modal-zoom-quickbar')) return;
+        if (e.target.closest('.lightbox-floating-dock')) return;
         isDragging = true;
         startX = e.clientX - panX;
         startY = e.clientY - panY;
@@ -3173,13 +3192,13 @@
 
     function goPrev() {
       currentIdx = (currentIdx - 1 + list.length) % list.length;
-      zoomLevel = 2.0; panX = 0; panY = 0;
+      zoomLevel = 1.0; panX = 0; panY = 0;
       renderSchemeContent();
     }
 
     function goNext() {
       currentIdx = (currentIdx + 1) % list.length;
-      zoomLevel = 2.0; panX = 0; panY = 0;
+      zoomLevel = 1.0; panX = 0; panY = 0;
       renderSchemeContent();
     }
 
@@ -3196,7 +3215,7 @@
 
     function closeViewer() {
       document.removeEventListener('keydown', handleKey);
-      modal.remove();
+      dismissModal(modal);
     }
 
     function handleKey(e) {
